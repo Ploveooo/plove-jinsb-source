@@ -86,6 +86,57 @@
    "sha256": "b4a98d2dfcaa501a40752da088e03a7eb285a1ab1d5663ee9d8d7c06ea1733dc"
   },
   {
+   "id": "com.adnan120hz.dockfrosted",
+   "name": "Dock毛玻璃",
+   "version": "1.0.17-plove1",
+   "author": "Adnan (adnan120hz) · plove 汉化整合",
+   "description": "关闭 Solarium（液态玻璃）后，Dock 和主屏幕搜索按钮变成深色毛玻璃，不再是纯白。图标不受影响。",
+   "section": "Dock",
+   "file": "packages/com.adnan120hz.dockfrosted-1.0.17-plove1.json",
+   "sha256": "730ce0d29e9a0f354adc37331e8696532706d29195206e88d1f28e7dd48f9b49"
+  },
+  {
+   "id": "com.houdini27.dockglass",
+   "name": "Dock玻璃效果",
+   "version": "1.0-zh1-plove1",
+   "author": "Houdini27 · 007over汉化 · plove 汉化整合",
+   "description": "⚠️实验性 · 自定义 Dock 的透明度、模糊和圆角。同类 Dock 背景插件勿同时启用。",
+   "section": "Dock",
+   "file": "packages/com.houdini27.dockglass-1.0-zh1-plove1.json",
+   "sha256": "ac2860688fe554d4f2ce63351eff5833d2d60eebaf3ff62676a500c00eddf9e2"
+  },
+  {
+   "id": "com.mingzi.dockfade",
+   "name": "Dock背景淡化",
+   "version": "1.0-zh1-plove1",
+   "author": "mingzi、mingzi88066 · 007over汉化 · plove 汉化整合",
+   "description": "调节 Dock 背景浓度：0 = 完全透明，100 = 保持原样。同类 Dock 透明背景插件勿同时启用。",
+   "section": "Dock",
+   "only": "bar",
+   "file": "packages/com.mingzi.dockfade-1.0-zh1-plove1.json",
+   "sha256": "84f5b7c0781caf71f8b362bbe44444b464c44781cff8afa6045971f6be0e4bd1"
+  },
+  {
+   "id": "com.houdini27.dockcustomizer",
+   "name": "Dock背景调节",
+   "version": "1.0-zh1-plove1",
+   "author": "Houdini27 · 007over汉化 · plove 汉化整合",
+   "description": "⚠️实验性 · 调节 Dock 背景模糊/不透明度和圆角。同类 Dock 背景插件勿同时启用。",
+   "section": "Dock",
+   "file": "packages/com.houdini27.dockcustomizer-1.0-zh1-plove1.json",
+   "sha256": "ada90886c593567f41b129ea13387999c07940946719fc56ad9e08004bcddf05"
+  },
+  {
+   "id": "aoiw.dockalpha",
+   "name": "Dock透明度",
+   "version": "1.1-zh1-plove1",
+   "author": "Aoiw · 007over汉化 · plove 汉化整合",
+   "description": "滑杆调节 Dock 透明度。同类 Dock 透明背景插件勿同时启用。",
+   "section": "Dock",
+   "file": "packages/aoiw.dockalpha-1.1-zh1-plove1.json",
+   "sha256": "b365f32b5f8088ac465a1e34e7c9800388b284189faf37520961d49e39568b64"
+  },
+  {
    "id": "com.34306.fbpluslite",
    "name": "Facebook精简增强",
    "version": "1.1-zh1-plove1",
@@ -375,6 +426,26 @@
    "sha256": "3488ba54d217a343e2d897b1b9c83b0965eed8daa6797d397cb75a9d00848f59"
   },
   {
+   "id": "com.lober26.controlcenter27",
+   "name": "iOS15风格控制中心",
+   "version": "1.0.0-zh1-plove1",
+   "author": "Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化 · plove 汉化整合",
+   "description": "在 iOS 27 上呈现 iOS 15 风格圆形瓷砖控制中心，可隐藏模块标签，背景可选玻璃或无背景。同类控制中心样式勿同时启用。",
+   "section": "控制中心",
+   "file": "packages/com.lober26.controlcenter27-1.0.0-zh1-plove1.json",
+   "sha256": "888df007eb2c40965fc8ecc72a92522208f50ad0dc702df292505eaf14305a84"
+  },
+  {
+   "id": "com.urzex.classiccc16",
+   "name": "iOS16风格控制中心",
+   "version": "1.0.4-zh1-plove1",
+   "author": "urzex-cool · 007over汉化 · plove 汉化整合",
+   "description": "iOS 16 风格控制中心（iOS 27.0–27.2.x）：模块瓷砖和按钮恢复圆角方形，去掉液态玻璃边框和高光，模块下方加深色模糊。只改现有控制中心视图，不加覆盖窗口、不挡屏幕。同类控制中心样式勿同时启用。",
+   "section": "控制中心",
+   "file": "packages/com.urzex.classiccc16-1.0.4-zh1-plove1.json",
+   "sha256": "a0ba4fcbb627a825c8833b3a6b3d33b13550682e1459a106c2f1b5cfdcd0ff2b"
+  },
+  {
    "id": "com.urzex.controlcenter18",
    "name": "iOS18风格控制中心",
    "version": "2.0.0-zh1-plove1",
@@ -415,6 +486,16 @@
    "sha256": "48c31855541e58641ff213500f3c733975de5470070d876ff15f010a8b62809f"
   },
   {
+   "id": "fr.yv5b0.toutfermer",
+   "name": "一键关闭液态玻璃版",
+   "version": "1.8-plove1",
+   "author": "YV5B0 · plove 汉化整合",
+   "description": "在 App 切换器里加一个液态玻璃按钮，一键关闭全部 App。支持 17 种语言。与源里「一键关闭全部应用」同类，二选一。",
+   "section": "多任务",
+   "file": "packages/fr.yv5b0.toutfermer-1.8-plove1.json",
+   "sha256": "6957ee19c53f0c733b9ba9c574987ad68b8d9dbb7b5d79f1c59bd99a4f79b1c0"
+  },
+  {
    "id": "com.jq.qimaolite",
    "name": "七猫小说净化",
    "version": "1.2-zh1-plove1",
@@ -423,7 +504,7 @@
    "section": "国产App",
    "app": "com.yueyou.cyreader",
    "file": "packages/com.jq.qimaolite-1.2-zh1-plove1.json",
-   "sha256": "20d8101b7108005e35e77be6dc1036ed1f4b01eb9326027cce8a85096002bd74"
+   "sha256": "ddbcc29f96da48c5becafae31cacc73cb9ff14d03733b5a32c9375b445f5fc4d"
   },
   {
    "id": "com.urzex.splitscreen",
@@ -774,6 +855,16 @@
    "sha256": "5aceec5e1d7a7be4cad1cfbecada5a8f2252e884427616bb116481caad454b5d"
   },
   {
+   "id": "io.github.mattisklein.appinfo",
+   "name": "应用信息液态玻璃卡",
+   "version": "0.2.1-zh1-plove1",
+   "author": "mattisklein · 007over汉化 · plove 汉化整合",
+   "description": "⚠️注意 · 在 App 图标上上滑，弹出液态玻璃卡片：App 详情、存储占用，以及打开、分享、复制等操作。同类插件勿同时启用。",
+   "section": "主屏幕",
+   "file": "packages/io.github.mattisklein.appinfo-0.2.1-zh1-plove1.json",
+   "sha256": "e7a56e7d62d61277880498c262a0b7f75e250ab4a32b4e8afa25abd8094b82fe"
+  },
+  {
    "id": "com.nightvibes33.cranelite",
    "name": "应用多开容器",
    "version": "1.0.13-zh1-plove1",
@@ -782,6 +873,16 @@
    "section": "系统",
    "file": "packages/com.nightvibes33.cranelite-1.0.13-zh1-plove1.json",
    "sha256": "f17fa87e5a20a134e7b3853987ced217bc902315b4e907402eeb0ba28fce2990"
+  },
+  {
+   "id": "com.nightvibes33.appdata",
+   "name": "应用数据液态玻璃版",
+   "version": "1.2.7-zh1-plove1",
+   "author": "ZYN · 007over汉化 · plove 汉化整合",
+   "description": "iOS 27 液态玻璃版 AppData：长按 App 图标打开 UIGlassEffect 浮动面板（无模糊），可清角标、清数据、重置权限、卸载 App，并查看版本、URL Scheme、权限、容器和 App Group。与源里「应用数据面板」同类，二选一。",
+   "section": "主屏幕",
+   "file": "packages/com.nightvibes33.appdata-1.2.7-zh1-plove1.json",
+   "sha256": "4472e703f509e934deec6c280565c6ed8d07571d12c552a00bb2afb7e8746799"
   },
   {
    "id": "com.ting.appdata-zh",
@@ -900,6 +1001,17 @@
    "sha256": "996fbaa530e0ae42592266f964a56a1de70b58fd106f51304d608fa0be0eb154"
   },
   {
+   "id": "com.34306.wechat-lite",
+   "name": "微信液态玻璃增强",
+   "version": "1.0-zh1-plove1",
+   "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） · 007over汉化 · plove 汉化整合",
+   "description": "⚠️实验性 · 微信 Duo 液态玻璃界面、大标题导航栏、Duo 风格搜索；防撤回为实验功能，默认关闭，微信 8.0.81 是否有对应方法未确认。未真机验证。",
+   "section": "微信",
+   "app": "com.tencent.xin",
+   "file": "packages/com.34306.wechat-lite-1.0-zh1-plove1.json",
+   "sha256": "e70ef88b5b54d424733d719801770cabc9e2cad250b83cae48a459ab7e6947e0"
+  },
+  {
    "id": "com.ajie.cask3.wechat",
    "name": "微信滚动动画",
    "version": "1.0.6-plove1",
@@ -995,6 +1107,28 @@
    "sha256": "0e22caefa3fb7f35784dc1fa2d328a7d9f42106b31333dd572825b37e8d9697f"
   },
   {
+   "id": "com.dyyy.lite",
+   "name": "抖音净化DYYY版",
+   "version": "3.0.2-lite.1-plove1",
+   "author": "huami1314、cz2028 · plove 汉化整合",
+   "description": "DYYY（huami1314/DYYY，MIT）jinsb 移植版：去广告、屏蔽更新/青少年弹窗、隐藏热点/锚点/共创/话题贴纸等一大票入口，直播真实人数、评论具体时间、评论弹幕常显。只移植了开关型 hook，下载/长按面板/悬浮按钮未移植。与「抖音增强」「抖音去水印精简版」hook 有重叠，勿同时全开，二选一或逐项关掉重复项。",
+   "section": "国产App",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.dyyy.lite-3.0.2-lite.1-plove1.json",
+   "sha256": "56b9486cf74fbf223bda8d42ec9d95c4b7a3df18355c53976d86edcea289c59f"
+  },
+  {
+   "id": "com.jq.douyinlite",
+   "name": "抖音净化全能版",
+   "version": "3.3-zh1-plove1",
+   "author": "JQ · 007over汉化 · plove 汉化整合",
+   "description": "抖音净化全能包：去开屏/信息流广告、顶部/底部/评论区净化、隐藏点赞分享、长按倍速、图文自动播放、后台播放、自动连播、跳过片尾/已看、最高画质、复制直链、无水印、强制保存、长按复制评论/文案、评论防撤回、隐私隐藏头像昵称。脚本为混淆版，未真机验证；与「抖音增强」「抖音去水印精简版」功能重叠，勿同时全开。",
+   "section": "国产App",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.jq.douyinlite-3.3-zh1-plove1.json",
+   "sha256": "1d7eb35f6296ae9ecfa9c3984459ddb5805add232511195b80298b18125d895d"
+  },
+  {
    "id": "com.34306.dyyy-lite-mini",
    "name": "抖音去水印精简版",
    "version": "2.6-plove1",
@@ -1008,13 +1142,13 @@
   {
    "id": "com.plove.douyinplus",
    "name": "抖音增强",
-   "version": "1.0",
+   "version": "1.1",
    "author": "plove",
-   "description": "⚠️实验性，未真机验证，失效请反馈。照越狱版「抖音优化」的功能用 jinsb JS 重写的互补插件：倍速播放、启动广告自动跳过、直播福袋自动参与、隐藏右侧按钮组、双击防误触点赞。去广告/去水印/最高画质请同时装源里的「抖音去水印精简版」，界面净化装「抖音界面净化」，三个一起用不冲突（双击防误触与双击复制无水印地址二选一）。福袋自动参与有封号风险，默认关闭，慎开。",
+   "description": "⚠️实验性，未真机验证，失效请反馈。照越狱版「抖音优化」/ DYYY 的功能用 jinsb JS 重写：倍速、启动广告跳过、福袋自动参与、隐藏右侧按钮、双击防误触，1.1 新增屏蔽更新/青少年弹窗、禁止自动进直播间、隐藏热点/锚点/商品卡片/共创/话题贴纸/头像环等 20+ 项，直播真实人数、评论具体时间、弹幕常显、弹窗自动关闭、底栏液态玻璃透明化。去广告/去水印/最高画质装「抖音去水印精简版」，界面净化装「抖音界面净化」；源里另有「抖音净化DYYY版」「抖音净化全能版」，与本插件 hook 重叠，勿同时全开。福袋自动参与有封号风险，默认关闭。",
    "section": "国产App",
    "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.plove.douyinplus-1.0.json",
-   "sha256": "8e56ed88ffda0ac2e8d2e1edb0bf17acc7bd3fe66722a99a19e0029f41b869d6"
+   "file": "packages/com.plove.douyinplus-1.1.json",
+   "sha256": "f34bcb777a8ce5dffb1dc19da23344ae90172600f977fd1ed667d1ba0386855c"
   },
   {
    "id": "com.ajie.cask3.douyin",
@@ -1090,6 +1224,16 @@
    "sha256": "128512626a7803165416839f7376bba71b5f90dfec9740a8d664943258dee4db"
   },
   {
+   "id": "com.adnan120hz.ccblurrestore",
+   "name": "控制中心毛玻璃",
+   "version": "1.7.11-plove1",
+   "author": "Adnan · 007over汉化 · plove 汉化整合",
+   "description": "关闭 Solarium（液态玻璃）后，恢复深色半透明控制中心：把圆形按钮、模块和滑杆里的实色背景变透明，露出真实模糊，图标保持原样；可调瓷砖圆角，拖动亮度/音量滑杆时保持圆角。同类控制中心样式勿同时启用。",
+   "section": "控制中心",
+   "file": "packages/com.adnan120hz.ccblurrestore-1.7.11-plove1.json",
+   "sha256": "7857643c161617bc92586edbe7e4a2b64b7902e686aa7f0d7e1224bb37f9e107"
+  },
+  {
    "id": "com.mingzi.jinsb.nosplash.ctrip",
    "name": "携程开屏去广告",
    "version": "1.0-plove1",
@@ -1131,6 +1275,16 @@
    "only": "bar",
    "file": "packages/com.jzmxl.endlessdock-1.0-zh2-plove1.json",
    "sha256": "2f93a31ae52b216b0040f728a1f7eb32121d7e170f046cbfb7f27eaca3f9c544"
+  },
+  {
+   "id": "com.lxrenz.legacycc",
+   "name": "旧版毛玻璃控制中心",
+   "version": "1.7-zh1-plove1",
+   "author": "lxrenz、lxreeeeeeeeenz · 007over汉化 · plove 汉化整合",
+   "description": "关闭 Solarium（液态玻璃）时，呈现 iOS 18 风格深色半透明控制中心。同类控制中心样式勿同时启用。",
+   "section": "控制中心",
+   "file": "packages/com.lxrenz.legacycc-1.7-zh1-plove1.json",
+   "sha256": "4b820035c4a2643436cd6569040acf9b9da222e255a112cc2be2f08c634f0d10"
   },
   {
    "id": "com.mingzi.jinsb.youdao",
@@ -1194,6 +1348,26 @@
    "sha256": "ed2600c61b7b98a8c835038d9259995271c6da22470ed8774d4d3b4a4eca0060"
   },
   {
+   "id": "com.houdini27.velvet",
+   "name": "液态玻璃通知",
+   "version": "0.1-zh1-plove1",
+   "author": "Houdini27 · 007over汉化 · plove 汉化整合",
+   "description": "⚠️实验性 · Velvet 风格通知：横幅大圆角、图标色背景、描边和发光效果。同类通知样式勿同时启用。",
+   "section": "锁屏",
+   "file": "packages/com.houdini27.velvet-0.1-zh1-plove1.json",
+   "sha256": "9970ca63ba38372ed768335052cefd048604775c53526f6db08aa2c3f084d1e9"
+  },
+  {
+   "id": "local.clockline.time",
+   "name": "液态玻璃锁屏时钟",
+   "version": "0.3.2-zh1-plove1",
+   "author": "skoobertsigma · 007over汉化 · plove 汉化整合",
+   "description": "八款原创液态玻璃锁屏时钟字体，含手写连笔数字的「签名」；可调高度，也可从十款 iPhone 字体里选。同类锁屏时钟勿同时启用。",
+   "section": "锁屏",
+   "file": "packages/local.clockline.time-0.3.2-zh1-plove1.json",
+   "sha256": "15b23528efb8065022033f68ada45a78c159fa0d322960209ebe07d86db5a76c"
+  },
+  {
    "id": "com.ajie.cask3.taobao",
    "name": "淘宝滚动动画",
    "version": "1.0.6-plove1",
@@ -1233,6 +1407,16 @@
    "section": "灵动岛",
    "file": "packages/com.amania.islandoffset-1.0-zh1-plove1.json",
    "sha256": "bc3eed0ebaa0a022511ed9e9c03de8a61a4ef14702707ae8fdf5049a7c6ad42c"
+  },
+  {
+   "id": "com.custom.liquidisland",
+   "name": "灵动岛全透明液态玻璃",
+   "version": "1.2-plove1",
+   "author": "John Herry · plove 汉化整合",
+   "description": "灵动岛液态玻璃：完全透明，去掉黑色覆盖层、顶部渐变和摄像头黑药丸。启用前先注销（Respring）。",
+   "section": "灵动岛",
+   "file": "packages/com.custom.liquidisland-1.2-plove1.json",
+   "sha256": "4242a27ee0c39bfab28104adb1f50597a5b58423c9306cc063cd4eacbb5aad98"
   },
   {
    "id": "com.johnherry.dynamicislandliquidglass",
@@ -1404,7 +1588,7 @@
    "section": "国产App",
    "app": "com.dragon.read",
    "file": "packages/com.jq.fanqielite-1.5-zh1-plove1.json",
-   "sha256": "b087472a2598d1f027eb8b2ccbc96019f298e7be35f2cab86c18e576db657d26"
+   "sha256": "78dec1a4b838af957147683509c18cad88d5c5b47df606bcf43a5af0b6f538fa"
   },
   {
    "id": "com.xiaom.baidunetdisk.adloc",
@@ -1439,6 +1623,17 @@
    "sha256": "cc768df4ac1b3a1754d79c90993c29fb1d191672cf4519b37af571b30e268cd2"
   },
   {
+   "id": "glasssnap",
+   "name": "窗口吸附玻璃标题栏",
+   "version": "0.1.1-zh1-plove1",
+   "author": "Cue · 007over汉化 · plove 汉化整合",
+   "description": "MilkyWay 窗口吸附屏幕边缘，带液态玻璃标题栏；会等类加载并检查方法后再安装 hook。",
+   "section": "多任务",
+   "only": "bar",
+   "file": "packages/glasssnap-0.1.1-zh1-plove1.json",
+   "sha256": "e2d3569dbec9c773af1d6a32442037a2c8b08de9f6750328c70e3da8e9f1a63d"
+  },
+  {
    "id": "dev.0ruka.flurry",
    "name": "粒子飘落",
    "version": "0.1.0-zh1-plove1",
@@ -1447,6 +1642,16 @@
    "section": "界面",
    "file": "packages/dev.0ruka.flurry-0.1.0-zh1-plove1.json",
    "sha256": "3e30bef4f8ca45772d7327c7ff4851740178ffa672b2b9dde1ebcc48f1f28776"
+  },
+  {
+   "id": "com.houdini27.ios6dock",
+   "name": "经典玻璃Dock",
+   "version": "1.0-zh1-plove1",
+   "author": "Houdini27 · 007over汉化 · plove 汉化整合",
+   "description": "⚠️实验性 · iOS 6 风格玻璃面板 Dock。同类 Dock 插件勿同时启用。",
+   "section": "Dock",
+   "file": "packages/com.houdini27.ios6dock-1.0-zh1-plove1.json",
+   "sha256": "199f7ae6745b4fbe3a300971c7b63da8414057e70f5f1ed0c0b500bef81af70c"
   },
   {
    "id": "com.ajie.cask3.netease",
@@ -1576,6 +1781,16 @@
    "sha256": "bd7429dfb876f7bd9413f6c3a046e59a9eadcd42f5043228865d69729c6504d4"
   },
   {
+   "id": "com.adnan120hz.applibraryfrosted",
+   "name": "资源库毛玻璃",
+   "version": "1.0.7-plove1",
+   "author": "Adnan (adnan120hz) · plove 汉化整合",
+   "description": "关闭 Solarium（液态玻璃）后，App 资源库的搜索栏和分类卡片变成深色毛玻璃，不再是纯白。图标不受影响。",
+   "section": "主屏幕",
+   "file": "packages/com.adnan120hz.applibraryfrosted-1.0.7-plove1.json",
+   "sha256": "1715a07ca56387b180ad215964e75cef6387b179eb2ab3628a6d2d6586f41c8f"
+  },
+  {
    "id": "com.iosjs.carriertext",
    "name": "运营商文字自定义",
    "version": "1.2-plove1",
@@ -1594,6 +1809,16 @@
    "section": "锁屏",
    "file": "packages/io.github.justaiden9.bloom-2.1.1-zh1-plove1.json",
    "sha256": "e294687a4ee554ae9b94391a209816beaeb7e3c0bb1513ca1a5773b3bd1838b1"
+  },
+  {
+   "id": "com.adnan120hz.notificationfrosted",
+   "name": "通知毛玻璃",
+   "version": "1.0.2-plove1",
+   "author": "Adnan (adnan120hz) · plove 汉化整合",
+   "description": "关闭 Solarium（液态玻璃）后，给锁屏通知加上毛玻璃模糊。Beta 版，注入前先注销（Respring）。",
+   "section": "锁屏",
+   "file": "packages/com.adnan120hz.notificationfrosted-1.0.2-plove1.json",
+   "sha256": "fe2d01c4f4b221b6312c8a87a8c76cc3ea5426b569e4e0ae4af8fd32c775d52c"
   },
   {
    "id": "com.jbjfnb666.exacttime",
@@ -1726,6 +1951,16 @@
    "app": "com.taobao.fleamarket",
    "file": "packages/com.ajie.cask3.xianyu-1.0.6-plove1.json",
    "sha256": "24d4832911cc252e84dbf5571e644fce2571f1777a91dfc4b80d94d43ffd3f07"
+  },
+  {
+   "id": "com.cyanide.hidedockbg",
+   "name": "隐藏Dock背景",
+   "version": "1.0.0-plove1",
+   "author": "Cyanide (ported to jinsb) · plove 汉化整合",
+   "description": "去掉 Dock 后面的模糊/玻璃背景，不隐藏图标。普通 Dock 和悬浮 Dock 都可用。",
+   "section": "Dock",
+   "file": "packages/com.cyanide.hidedockbg-1.0.0-plove1.json",
+   "sha256": "e8e4920ff3250bbfb3ad659caf5e9f5a37346664707352b4761dcd2bec0ba8be"
   },
   {
    "id": "com.jbjfnb666.blankicons",
