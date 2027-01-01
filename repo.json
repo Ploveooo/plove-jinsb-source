@@ -1107,6 +1107,17 @@
    "sha256": "0e22caefa3fb7f35784dc1fa2d328a7d9f42106b31333dd572825b37e8d9697f"
   },
   {
+   "id": "com.plove.douyinsaveorigin",
+   "name": "抖音保存原画",
+   "version": "1.0",
+   "author": "plove",
+   "description": "⚠️实验性，未真机验证，失效请反馈。注入抖音后直接用：点抖音自带「保存视频」，存到相册的就是无水印原画，不用复制地址、不用快捷指令。原理是拦抖音自己的下载请求，把带水印地址（playwm）改成无水印原画地址（play），下载和存相册仍走抖音原生流程。附带关隐形水印、评论区图片/实况照片保存原图、最高画质、尝试解除禁止保存。最高画质与「抖音去水印精简版」重复 hook，二选一。若保存下来仍有水印，说明该版本抖音在后台线程建下载任务，把 jinsb 日志发回来再修。",
+   "section": "国产App",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.plove.douyinsaveorigin-1.0.json",
+   "sha256": "133da7d6c25b3eb640006557a2e85ca675464f6e9ce8b4eb41204089a9bc676f"
+  },
+  {
    "id": "com.dyyy.lite",
    "name": "抖音净化DYYY版",
    "version": "3.0.2-lite.1-plove1",
