@@ -48,12 +48,12 @@
   {
    "id": "com.yv5b0.dockbounce",
    "name": "Dock 图标跳动",
-   "version": "1.1-zh1-plove1",
+   "version": "1.4-plove2",
    "author": "YV5B0 · plove 汉化整合",
    "description": "程序坞里的 App 收到通知时图标会跳动，直到你打开它（也可设定跳 5 次/10 次后停）。",
    "section": "Dock",
-   "file": "packages/com.yv5b0.dockbounce-1.1-zh1-plove1.json",
-   "sha256": "9f9b02f2df3808e253595171cd257db004a92ff594515d8d314fc0c11ebbc23c"
+   "file": "packages/com.yv5b0.dockbounce-1.4-plove2.json",
+   "sha256": "5b807bf0832b15f58a6fc6323f0564ff17396a5174261490c36bdd51d965b557"
   },
   {
    "id": "com.port.dockcols",
@@ -363,6 +363,16 @@
    "app": "com.google.ios.youtube",
    "file": "packages/com.34306.youtubelite-1.0-zh1-plove1.json",
    "sha256": "967ffc2191ffe7a794226627bcb148fb33ab199a0964b51c36de657e65703186"
+  },
+  {
+   "id": "com.jxyytf.zeppelin",
+   "name": "Zeppelin重生",
+   "version": "1.1-plove1",
+   "author": "jxyytf · plove 汉化整合",
+   "description": "时钟旁自定义文字或表情符号，状态栏渐变色，信号条可换爱心、星星或圆点。（与运营商文字自定义、彩虹状态栏同类，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.jxyytf.zeppelin-1.1-plove1.json",
+   "sha256": "3488ba54d217a343e2d897b1b9c83b0965eed8daa6797d397cb75a9d00848f59"
   },
   {
    "id": "com.urzex.controlcenter18",
@@ -1093,12 +1103,12 @@
   {
    "id": "com.yv5b0.bonneannee",
    "name": "新年纸屑雨",
-   "version": "1.0-plove1",
+   "version": "1.1-plove2",
    "author": "YV5B0 · plove 汉化整合",
    "description": "感谢使用我的插件！安装即享纸屑彩带雨。/ 2027 新年快乐！",
    "section": "娱乐",
-   "file": "packages/com.yv5b0.bonneannee-1.0-plove1.json",
-   "sha256": "df3cd6a2f0ab4f5d9b2045eca33533bb5d9aa47f5aea3c9b44608fd409309e9c"
+   "file": "packages/com.yv5b0.bonneannee-1.1-plove2.json",
+   "sha256": "e80ccdd046dd6429462da2ceadc876096d86794524d94e994fc9ff5a1c8fa59c"
   },
   {
    "id": "com.jzmxl.endlessdock",
@@ -1121,6 +1131,16 @@
    "app": "youdao.trans",
    "file": "packages/com.mingzi.jinsb.youdao-1.0-plove1.json",
    "sha256": "1295762891ff32951d739542fd9d6b01d8f220e4b944e77a242918c84a1c3187"
+  },
+  {
+   "id": "com.yv5b0.labelbadge",
+   "name": "标签角标",
+   "version": "1.4-plove1",
+   "author": "YV5B0 · plove 汉化整合",
+   "description": "把角标换成图标下方的彩色标签（如「3 条消息」）、无名小横条，或应用名旁的彩色圆点。灵感来自 CozyBadges（NoisyFlake）。（与圆点角标、角标文字化同类，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.yv5b0.labelbadge-1.4-plove1.json",
+   "sha256": "18dd9efc8f097cdce602ec307aff874526f80162264d3b3d1095129ceb1b8f3b"
   },
   {
    "id": "dev.0ruka.goose",
@@ -1172,6 +1192,26 @@
    "app": "com.taobao.taobao4iphone",
    "file": "packages/com.ajie.cask3.taobao-1.0.6-plove1.json",
    "sha256": "3b1a8ce5c8fec984ffe683ac8b2845c57b7091898f8aa6c684034586a9e9b2e4"
+  },
+  {
+   "id": "com.jxyytf.slidetounlock",
+   "name": "滑动解锁",
+   "version": "1.1-plove1",
+   "author": "jxyytf · plove 汉化整合",
+   "description": "经典滑动条回到锁屏：玻璃、原版样式或仅文字，可自定义文字和颜色。",
+   "section": "锁屏",
+   "file": "packages/com.jxyytf.slidetounlock-1.1-plove1.json",
+   "sha256": "d03604546a9fa1e31f95ec3ade5cfceae407c4eaca5c32a2d823e9301e28d5c1"
+  },
+  {
+   "id": "io.github.strezzy.drift",
+   "name": "漂移粒子",
+   "version": "0.1.11-plove1",
+   "author": "Strezzy · plove 汉化整合",
+   "description": "主屏幕季节粒子（雪、树叶、樱花、余烬、萤火虫），可堆积在图标上并逐渐消失。实验性。（与粒子飘落同类，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/io.github.strezzy.drift-0.1.11-plove1.json",
+   "sha256": "978105825ed3838d2c7f599a913f2106edb71dc865ccf6ff3096c0635da1caee"
   },
   {
    "id": "com.amania.islandoffset",
@@ -1494,6 +1534,16 @@
    "sha256": "c871a6ce3eea3d76455808af32699385bb01566971a16252ab4a704a24bbc53e"
   },
   {
+   "id": "io.github.strezzy.pulse",
+   "name": "角标脉冲",
+   "version": "0.1.22-plove1",
+   "author": "Strezzy · plove 汉化整合",
+   "description": "通知角标带应用颜色光晕和弹跳效果（橡胶、拉扯、卡通混乱），弹跳高度与光晕强度可调。（与圆点角标、标签角标同类，勿同时启用）",
+   "section": "界面",
+   "file": "packages/io.github.strezzy.pulse-0.1.22-plove1.json",
+   "sha256": "28f14bcc31f9e4af113bea14145d699e6189bdeb562690266412833ec99a9e06"
+  },
+  {
    "id": "dev.0ruka.crt",
    "name": "解锁转场特效",
    "version": "0.1.0-zh1-plove1",
@@ -1616,6 +1666,16 @@
    "sha256": "092df51930916ce2b06a8b046c1ee60473c19b5d47bf99f33afcae8016dcbe5d"
   },
   {
+   "id": "com.jxyytf.shortlook",
+   "name": "锁屏短视",
+   "version": "1.1-plove1",
+   "author": "jxyytf · plove 汉化整合",
+   "description": "通知让锁屏像 Apple Watch 一样亮起：大图标或发件人头像、名称，以及应用颜色的光晕。",
+   "section": "锁屏",
+   "file": "packages/com.jxyytf.shortlook-1.1-plove1.json",
+   "sha256": "e1dcddb912bd9d2715115d4f48dce406d726c82307a747899ff554202f1379d5"
+  },
+  {
    "id": "com.34306.videolockscreen",
    "name": "锁屏视频壁纸",
    "version": "1.8-zh1-plove1",
@@ -1726,6 +1786,16 @@
    "section": "系统",
    "file": "packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1-plove1.json",
    "sha256": "8789bba3a9d4adaaad222b7d7d7612d1ddea6b24b68dc52d027a9b6bff981567"
+  },
+  {
+   "id": "com.jxyytf.volumebar",
+   "name": "音量条美化",
+   "version": "1.0-plove1",
+   "author": "jxyytf · plove 汉化整合",
+   "description": "自定义 iOS 音量条的颜色、形状和位置，仍可正常拖动。（与音量 HUD 美化同类，勿同时启用）",
+   "section": "系统",
+   "file": "packages/com.jxyytf.volumebar-1.0-plove1.json",
+   "sha256": "324ef26de5e7e5ba97324dd1c99538468be71aebfa1e813cbdd7c4abbf32d443"
   },
   {
    "id": "dev.0ruka.skipbuttons",
