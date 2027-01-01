@@ -1,0 +1,137 @@
+{
+ "name": "plove 的源",
+ "description": "中文 jinsb 插件源：主屏幕美化小插件，持续更新。",
+ "packages": [
+  {
+   "id": "com.plove.hello",
+   "name": "你好世界（示例）",
+   "version": "1.0",
+   "author": "plove",
+   "description": "示例插件：演示开关、滑杆、文本和选项设置，日志里能看到效果。",
+   "section": "示例",
+   "file": "packages/com.plove.hello-1.0.json",
+   "sha256": "297c7761743f8e8ac294442c0dd98489a33f15c71804158401ddb40ccf10aa2f"
+  },
+  {
+   "id": "com.plove.labelfade",
+   "name": "图标名称淡化",
+   "version": "1.0",
+   "author": "plove（基于 34306 的 LabelFade）",
+   "description": "调节主屏幕图标下方名称的透明度，可以完全隐藏。",
+   "section": "主屏幕",
+   "file": "packages/com.plove.labelfade-1.0.json",
+   "sha256": "a7d953112118e728bfbc9418271085f8143c2503e8cdc4469eb1c40b186c027c"
+  },
+  {
+   "id": "com.plove.nopagedots",
+   "name": "隐藏页面圆点",
+   "version": "1.0",
+   "author": "plove（基于 34306 的 NoPageDots）",
+   "description": "隐藏主屏幕底部的页面指示圆点。",
+   "section": "主屏幕",
+   "file": "packages/com.plove.nopagedots-1.0.json",
+   "sha256": "be53eef3847fa0800f7bf2b622ab13280e947db9599122b7b66d123ac956d826"
+  },
+  {
+   "id": "com.ajie.nopaste",
+   "name": "去粘贴弹窗",
+   "version": "1.0.0-plove1",
+   "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植 · plove 汉化整合",
+   "description": "⚠️实验性 · 去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。",
+   "section": "系统",
+   "file": "packages/com.ajie.nopaste-1.0.0-plove1.json",
+   "sha256": "7c2674228515b8d7b253a86553f22e69ff2e7c5fb93c66e201bce7acb53e3bed"
+  },
+  {
+   "id": "com.tian.doubletaplock",
+   "name": "双击锁屏",
+   "version": "1.0.3-plove1",
+   "author": "田 · plove 汉化整合",
+   "description": "双击主屏幕空白处或通知中心空白处锁屏；点图标、小组件、Dock、通知或编辑模式下不会触发。（同类「双击/敲击锁屏」6 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.tian.doubletaplock-1.0.3-plove1.json",
+   "sha256": "d5e40cacd3ccb598f4a63bcad067f295d903799f62aa6fc44e2ed80f6f9ebe1e"
+  },
+  {
+   "id": "com.xiemu.duobar",
+   "name": "圆弧电量状态栏",
+   "version": "1.1.20-zh1-plove1",
+   "author": "F1Z · 007over汉化 · plove 汉化整合",
+   "description": "在状态栏中用圆弧显示电量，中央显示 Wi-Fi 信号或蜂窝网络类型。单卡显示一排信号点，双卡显示两排。请一次只启用一种样式。设计灵感来自 34306 的 DuoBar。（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.xiemu.duobar-1.1.20-zh1-plove1.json",
+   "sha256": "f1b878feef098582109a7a73f3f60b6612e852e05236289dbe18c15f84d367f3"
+  },
+  {
+   "id": "com.bs.appdatapanel",
+   "name": "应用数据面板",
+   "version": "1.0.0-zh2-plove1",
+   "author": "BS, Jond_ie · 007over汉化 · plove 汉化整合",
+   "description": "★推荐 · 在图标上上滑打开面板，可查看版本与大小、清缓存和数据、关闭应用，并打开设置与文件夹。（同类「AppData 应用数据」8 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.bs.appdatapanel-1.0.0-zh2-plove1.json",
+   "sha256": "e8f13399f8beb41f79a33486dc50bc9bc18d599c70ce684c5b2b4748a345341f"
+  },
+  {
+   "id": "com.yangjiii.island",
+   "name": "灵动岛通知",
+   "version": "1.0-zh2-plove1",
+   "author": "YangJiiii · 007over汉化 · plove 汉化整合",
+   "description": "★推荐 · 通知显示在灵动岛上，用灵动岛自身元素绘制：左侧图标、右侧应用名，展开时显示标题和内容。点按打开通知。（与 F1Z 版灵动岛通知功能相同，二选一）",
+   "section": "灵动岛",
+   "file": "packages/com.yangjiii.island-1.0-zh2-plove1.json",
+   "sha256": "a629218f92f7e89049965bc6e2d16a20bb9eeb51b8953944887d4873c4ee0b08"
+  },
+  {
+   "id": "com.charlesqin7.secondplus",
+   "name": "状态栏日期农历",
+   "version": "1.3.0-zh1-plove1",
+   "author": "charlesqin7 · 007over汉化 · plove 汉化整合",
+   "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选把内置 NetHUD 的网速写进同一个状态栏标签，第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
+   "section": "状态栏",
+   "file": "packages/com.charlesqin7.secondplus-1.3.0-zh1-plove1.json",
+   "sha256": "6c764a62d5f323eee441819b49fb144c5aaea0120dd00ce8b333cb2b959c061c"
+  },
+  {
+   "id": "com.you.statustint",
+   "name": "状态栏染色",
+   "version": "1.0-zh1-plove1",
+   "author": "R71il · 007over汉化 · plove 汉化整合",
+   "description": "把 SpringBoard 状态栏染成你选的颜色。",
+   "section": "状态栏",
+   "file": "packages/com.you.statustint-1.0-zh1-plove1.json",
+   "sha256": "5175a615f25f186a842e7b2785618307b4dce19971fcfc3041964d727f924425"
+  },
+  {
+   "id": "io.github.licht-jb.glassisland",
+   "name": "玻璃灵动岛",
+   "version": "0.1.1-plove1",
+   "author": "Licht · plove 汉化整合",
+   "description": "展开的灵动岛控件背景由黑渐变为玻璃。iOS 27 实验性，紧凑状态的灵动岛保持黑色。作者：Licht。",
+   "section": "灵动岛",
+   "file": "packages/io.github.licht-jb.glassisland-0.1.1-plove1.json",
+   "sha256": "2fc2ec1cd893c62e4b3cbc10da2b852ebfa20327c15b96c3806dd6c9fd314be0"
+  },
+  {
+   "id": "com.afnas.badgehider",
+   "name": "玻璃角标",
+   "version": "2.0-plove1",
+   "author": "Afnas · plove 汉化整合",
+   "description": "带数字的玻璃角标，也可以隐藏角标。",
+   "section": "主屏幕",
+   "file": "packages/com.afnas.badgehider-2.0-plove1.json",
+   "sha256": "75dc73a73d7ed9a0f920129830aeeead4c321944dd0d309b354b2e8f7e78290c"
+  },
+  {
+   "id": "com.ginsu.acies",
+   "name": "锁屏音乐卡片",
+   "version": "1.0-zh1-plove1",
+   "author": "Ginsu、jbjfnb666 · 007over汉化 · plove 汉化整合",
+   "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。",
+   "section": "锁屏",
+   "file": "packages/com.ginsu.acies-1.0-zh1-plove1.json",
+   "sha256": "776af2c49c84c77ba98c787d131c8280a15e6d1873f86fb2cdd847c96e0e4a4e"
+  }
+ ],
+ "icon": "icon.png"
+}
