@@ -1963,6 +1963,16 @@
    "sha256": "8c190b47ecf622413188ee527b600b18afa83d684336cb7a1dc6f06e494ca363"
   },
   {
+   "id": "com.plove.iconreplace",
+   "name": "长按换图标",
+   "version": "1.0",
+   "author": "plove",
+   "description": "实验性，未真机验证。主屏幕长按 App 图标约 0.8 秒，弹出菜单选「从相册替换图标」选图即换；也可先复制图片再选「从剪贴板替换」。图片存 /var/mobile/Documents/PloveIcons/，重注入自动恢复；菜单里可恢复默认。注入 SpringBoard 使用。",
+   "section": "主屏幕",
+   "file": "packages/com.plove.iconreplace-1.0.json",
+   "sha256": "c8823864229d2c2c9212223fe9a32f3ef45b43373736535f0c44e0e37f63e613"
+  },
+  {
    "id": "com.ajie.cask3.xianyu",
    "name": "闲鱼滚动动画",
    "version": "1.0.6-plove1",
