@@ -1,0 +1,265 @@
+{
+ "id": "com.plove.douyinplus",
+ "name": "抖音增强",
+ "version": "1.2",
+ "author": "plove",
+ "description": "⚠️实验性，未真机验证，失效请反馈。照越狱版「抖音优化」/ DYYY 的功能用 jinsb JS 重写：倍速、启动广告跳过、福袋自动参与、隐藏右侧按钮、双击防误触，1.2 新增右侧液态玻璃按钮列（接口保存视频/解析音频/保存无水印视频/复制完整文案/音量/亮度，点保存走原生保存+无水印地址改写）；1.1 新增屏蔽更新/青少年弹窗、禁止自动进直播间、隐藏热点/锚点/商品卡片/共创/话题贴纸/头像环等 20+ 项，直播真实人数、评论具体时间、弹幕常显、弹窗自动关闭、底栏液态玻璃透明化。去广告/去水印/最高画质装「抖音去水印精简版」，界面净化装「抖音界面净化」；源里另有「抖音净化DYYY版」「抖音净化全能版」，与本插件 hook 重叠，勿同时全开。福袋自动参与有封号风险，默认关闭。",
+ "section": "国产App",
+ "app": "com.ss.iphone.ugc.Aweme",
+ "prefs": [
+  {
+   "kind": "note",
+   "title": "实验性，未真机验证。注入方法：jinsb「应用」页选抖音注入本插件。去广告、去水印、最高画质在「抖音去水印精简版」里，界面净化在「抖音界面净化」里，建议三个一起开。"
+  },
+  {
+   "default": true,
+   "key": "dy_glassPanel",
+   "kind": "switch",
+   "title": "右侧液态玻璃按钮列（接口保存/音频/文案/音量/亮度）"
+  },
+  {
+   "default": "关闭",
+   "key": "speed",
+   "kind": "choice",
+   "options": [
+    "关闭",
+    "1.25倍",
+    "1.5倍",
+    "2倍",
+    "0.75倍"
+   ],
+   "title": "倍速播放"
+  },
+  {
+   "default": true,
+   "key": "skipSplash",
+   "kind": "switch",
+   "title": "启动广告自动跳过"
+  },
+  {
+   "default": false,
+   "key": "hideRightBar",
+   "kind": "switch",
+   "title": "隐藏右侧点赞/评论/分享按钮组"
+  },
+  {
+   "default": false,
+   "key": "noDoubleLike",
+   "kind": "switch",
+   "title": "双击防误触点赞（与双击复制无水印冲突，二选一）"
+  },
+  {
+   "default": false,
+   "key": "autoLuckyBag",
+   "kind": "switch",
+   "title": "⚠️直播福袋自动参与（有封号风险，慎开）"
+  },
+  {
+   "default": true,
+   "key": "dy_noUpdate",
+   "kind": "switch",
+   "title": "屏蔽版本更新提示"
+  },
+  {
+   "default": true,
+   "key": "dy_hideTeen",
+   "kind": "switch",
+   "title": "屏蔽青少年模式弹窗"
+  },
+  {
+   "default": false,
+   "key": "dy_autoplay",
+   "kind": "switch",
+   "title": "详情页/主页自动播放"
+  },
+  {
+   "default": true,
+   "key": "dy_hideLuckyCat",
+   "kind": "switch",
+   "title": "隐藏招财猫横幅"
+  },
+  {
+   "default": true,
+   "key": "dy_noAutoLive",
+   "kind": "switch",
+   "title": "禁止自动进入直播间"
+  },
+  {
+   "default": false,
+   "key": "dy_hideHotspot",
+   "kind": "switch",
+   "title": "隐藏热点/热榜"
+  },
+  {
+   "default": false,
+   "key": "dy_hideAnchor",
+   "kind": "switch",
+   "title": "隐藏视频底部标签/锚点（小黄车等）"
+  },
+  {
+   "default": false,
+   "key": "dy_hideGoods",
+   "kind": "switch",
+   "title": "隐藏商品卡片/小黄车按钮（界面扫描）"
+  },
+  {
+   "default": false,
+   "key": "dy_hidePauseWords",
+   "kind": "switch",
+   "title": "隐藏暂停页相关推荐词"
+  },
+  {
+   "default": false,
+   "key": "dy_hideGongChuang",
+   "kind": "switch",
+   "title": "隐藏共创信息"
+  },
+  {
+   "default": false,
+   "key": "dy_hideMusicAnchor",
+   "kind": "switch",
+   "title": "隐藏汽水音乐入口"
+  },
+  {
+   "default": false,
+   "key": "dy_hideChallenge",
+   "kind": "switch",
+   "title": "隐藏话题贴纸"
+  },
+  {
+   "default": false,
+   "key": "dy_hideBottomRelated",
+   "kind": "switch",
+   "title": "隐藏底部相关视频"
+  },
+  {
+   "default": false,
+   "key": "dy_hideAvatarRing",
+   "kind": "switch",
+   "title": "隐藏头像故事环"
+  },
+  {
+   "default": false,
+   "key": "dy_hideCommentPOI",
+   "kind": "switch",
+   "title": "隐藏评论区 POI 入口和搜索词"
+  },
+  {
+   "default": false,
+   "key": "dy_hideDiscoverSearch",
+   "kind": "switch",
+   "title": "隐藏发现页搜索入口"
+  },
+  {
+   "default": false,
+   "key": "dy_hideProfileNav",
+   "kind": "switch",
+   "title": "隐藏个人页导航按钮"
+  },
+  {
+   "default": false,
+   "key": "dy_hidePostGuide",
+   "kind": "switch",
+   "title": "隐藏个人页发布引导"
+  },
+  {
+   "default": false,
+   "key": "dy_hideLiveCapsule",
+   "kind": "switch",
+   "title": "隐藏直播关注胶囊"
+  },
+  {
+   "default": false,
+   "key": "dy_hideTemplateBtn",
+   "kind": "switch",
+   "title": "隐藏底部互动模板按钮"
+  },
+  {
+   "default": false,
+   "key": "dy_hideTemplateLabel",
+   "kind": "switch",
+   "title": "隐藏模板标签"
+  },
+  {
+   "default": false,
+   "key": "dy_hideShop",
+   "kind": "switch",
+   "title": "隐藏他的小店"
+  },
+  {
+   "default": false,
+   "key": "dy_hideCommentSearch",
+   "kind": "switch",
+   "title": "隐藏评论区长按搜索锚点"
+  },
+  {
+   "default": false,
+   "key": "dy_hideAntiAddicted",
+   "kind": "switch",
+   "title": "隐藏防沉迷提示"
+  },
+  {
+   "default": false,
+   "key": "dy_hideEditTag",
+   "kind": "switch",
+   "title": "隐藏编辑标签"
+  },
+  {
+   "default": false,
+   "key": "dy_defaultWorks",
+   "kind": "switch",
+   "title": "个人页默认进作品页"
+  },
+  {
+   "default": false,
+   "key": "dy_disableSidebar",
+   "kind": "switch",
+   "title": "禁用侧边栏滑动手势"
+  },
+  {
+   "default": false,
+   "key": "dy_liveRealCount",
+   "kind": "switch",
+   "title": "直播间显示真实人数"
+  },
+  {
+   "default": false,
+   "key": "dy_commentExactTime",
+   "kind": "switch",
+   "title": "评论显示具体时间（实验性）"
+  },
+  {
+   "default": false,
+   "key": "dy_danmakuAlways",
+   "kind": "switch",
+   "title": "评论弹幕常显"
+  },
+  {
+   "default": false,
+   "key": "dy_autoClosePopup",
+   "kind": "switch",
+   "title": "弹窗自动关闭（以后再说/取消/关闭）"
+  },
+  {
+   "default": false,
+   "key": "dy_liquidTabBar",
+   "kind": "switch",
+   "title": "底栏液态玻璃透明化（与界面净化液态玻璃二选一）"
+  },
+  {
+   "default": false,
+   "key": "dy_castVPN",
+   "kind": "switch",
+   "title": "绕过投屏 VPN 检测"
+  },
+  {
+   "kind": "note",
+   "title": "福袋自动参与：检测到直播间福袋/抽奖参与按钮时自动点击，默认关闭。自动参与可能被判定异常，有封号风险，开不开自己决定。倍速对直播也可能生效，直播卡顿就关掉。"
+  },
+  {
+   "kind": "note",
+   "title": "1.1 新增项的 hook 点来自开源 DYYY（huami1314/DYYY）移植版。默认开的只有屏蔽更新、青少年弹窗、招财猫、禁止自动进直播间，其余默认关，自己按需开。底栏液态玻璃透明化与「抖音界面净化」的液态玻璃胶囊二选一，同时开可能打架。"
+  }
+ ],
+ "script": "// 抖音增强 1.0 — plove 照越狱版「抖音优化」功能用 jinsb JS 重写（实验性，未真机验证）\n// 去广告/去水印/最高画质已在「抖音去水印精简版」，界面净化已在「抖音界面净化」，\n// 本插件只做互补功能，避免重复 hook 同一方法互相打架。\n// 类名来源：AWEPlayInteractionViewController onPlayer:didDoubleClick: 为源里\n// 已验证钩点；其余用系统 UIKit/AVFoundation 通用类 + accessibilityLabel 扫描，\n// 不凭空编抖音私有类名。所有回调 try/catch，失败只记日志、原样放行。\n\nlet active = true;\nconst isOn = key => active && !!pref(key);\n\n// ---------- 倍速播放：hook AVPlayer setRate: ----------\nconst SPEEDS = { \"1.25倍\": 1.25, \"1.5倍\": 1.5, \"2倍\": 2, \"0.75倍\": 0.75 };\ntry {\n  hook(\"AVPlayer\", \"setRate:\", (self, orig, rate) => {\n    try {\n      const want = active ? SPEEDS[pref(\"speed\")] : null;\n      if (want && rate > 0) { orig(want); return; }\n    } catch (e) {}\n    orig(rate);\n  });\n  log(\"抖音增强：倍速 hook 已注册\");\n} catch (e) { log(\"抖音增强：倍速 hook err \" + e); }\n\n// ---------- 双击防误触点赞 ----------\n// 与「抖音去水印精简版」的双击复制无水印地址共用同一钩点，二选一：\n// 开了本项就吞掉双击（不点赞），那个插件的双击复制也会被吞，说明里已标注。\ntry {\n  hook(\"AWEPlayInteractionViewController\", \"onPlayer:didDoubleClick:\", (self, orig, player, tap) => {\n    if (isOn(\"noDoubleLike\")) { log(\"抖音增强：双击已拦截（防误触点赞）\"); return; }\n    orig(player, tap);\n  });\n  log(\"抖音增强：双击 hook 已注册\");\n} catch (e) { log(\"抖音增强：双击 hook err \" + e); }\n\n// ---------- 通用界面扫描：按 accessibilityLabel 找按钮/视图 ----------\nfunction walk(view, depth, fn) {\n  if (!view || depth > 14) return;\n  try { fn(view); } catch (e) {}\n  let subs = null;\n  try { subs = view.subviews(); } catch (e) {}\n  if (!subs) return;\n  for (const s of subs) walk(s, depth + 1, fn);\n}\nfunction labelOf(v) {\n  try { return v.accessibilityLabel() || \"\"; } catch (e) { return \"\"; }\n}\nfunction tapButton(v) {\n  try { v.sendActionsForControlEvents_(64); return true; } catch (e) { return false; } // touchUpInside\n}\n\nlet lastBagTap = 0;\nfunction scan() {\n  if (!active) return;\n  const skip = isOn(\"skipSplash\"), bag = isOn(\"autoLuckyBag\"), hideRight = isOn(\"hideRightBar\");\n  if (!skip && !bag && !hideRight) return;\n  let win = null;\n  try { win = views(\"UIWindow\")[0]; } catch (e) {}\n  if (!win) return;\n  const now = Date.now();\n  walk(win, 0, v => {\n    const label = labelOf(v);\n    if (!label) return;\n    // 启动广告跳过：只点明确写着「跳过」的按钮\n    if (skip && (label === \"跳过\" || label.startsWith(\"跳过广告\") || /^跳过\\s*\\d/.test(label))) {\n      if (tapButton(v)) log(\"抖音增强：已跳过启动广告（\" + label + \"）\");\n      return;\n    }\n    // 福袋自动参与：只点福袋/抽奖参与按钮，30 秒内不重复点\n    if (bag && now - lastBagTap > 30000 &&\n        (label.includes(\"福袋\") || label.includes(\"参与抽奖\") || label.includes(\"立即参与\"))) {\n      if (tapButton(v)) { lastBagTap = now; log(\"抖音增强：已自动参与福袋（\" + label + \"）\"); }\n      return;\n    }\n    // 隐藏右侧按钮组：按无障碍标签认点赞/评论/分享/收藏按钮并隐藏\n    if (hideRight && /^(点赞|评论|分享|收藏)/.test(label)) {\n      try { v.setHidden_(true); v.setAlpha_(0); } catch (e) {}\n    }\n  });\n}\nevery(2, scan);\nafter(1, scan);\nonPrefs(scan);\nonSwitch(on => { active = on; log(\"抖音增强：\" + (on ? \"开\" : \"关\")); });\n\n// ================= 1.1 新增：DYYY 真实 hook 点（源自 huami1314/DYYY 移植版 com.dyyy.lite） =================\n// 去广告/不可见水印与「抖音去水印精简版」重复 hook，未收进本插件；底部加号与「抖音界面净化」重复，未收。\nconst alwaysTable = [\n  ['AWEVersionUpdateManager','workflow',0,'dy_noUpdate'],\n  ['AWEVersionUpdateManager','badgeModule',0,'dy_noUpdate'],\n  ['AWETeenModeAlertView','show',0,'dy_hideTeen'],\n  ['AWETeenModeSimpleAlertView','show',0,'dy_hideTeen'],\n  ['AWEAwemeDetailTableViewController','hasIphoneAutoPlaySwitch',1,'dy_autoplay'],\n  ['AWEAwemeDetailContainerPlayControlConfig','enableUserProfilePostAutoPlay',1,'dy_autoplay'],\n  ['AWEFeedIPhoneAutoPlayManager','isAutoPlayOpen',1,'dy_autoplay'],\n  ['AWEFeedModuleService','getFeedIphoneAutoPlayState',1,'dy_autoplay'],\n  ['AWELuckyCatBannerView','init',0,'dy_hideLuckyCat'],\n  ['AWELuckyCatBannerView','initWithFrame:',0,'dy_hideLuckyCat'],\n  ['+BDByteCastUtils','netVPNStatus',0,'dy_castVPN'],\n  ['BDByteCastNetUtilities','getVPNStatus',0,'dy_castVPN'],\n  ['BDByteCastMonitorManager','netVPNStatus',0,'dy_castVPN'],\n  ['BDByteCastEnvInfo','isVPNActive',0,'dy_castVPN'],\n  ['BDByteScreenCastContext','isVPNActive',0,'dy_castVPN'],\n  ['AWELiveGuideElement','enableAutoEnterRoom',0,'dy_noAutoLive'],\n  ['AWELiveGuideElement','enableNewAutoEnter',0,'dy_noAutoLive'],\n  ['AWEAwemeModel','hotSpotRawData',0,'dy_hideHotspot'],\n  ['AWEAwemeModel','hotSpotListModel',0,'dy_hideHotspot'],\n  ['AWEHotSpotListModel','disableDisplay',1,'dy_hideHotspot'],\n  ['AWEHotSpotListModel','disableDisplayInner',1,'dy_hideHotspot'],\n  ['AWEHotSpotListModel','tipSchema',0,'dy_hideHotspot'],\n  ['AWEAwemeModel','anchorInfo',0,'dy_hideAnchor'],\n  ['AWEAwemeModel','localLifeAnchorInfo',0,'dy_hideAnchor'],\n  ['AWEAwemeModel','nearbyFeedDualAnchorInfo',0,'dy_hideAnchor'],\n  ['AWEAwemeModel','minorAnchorInfo',0,'dy_hideAnchor'],\n  ['AWEAwemeModel','commonAnchor',0,'dy_hideAnchor'],\n  ['AWEFeedPauseRelatedWordComponent','updateViewWithModel:',0,'dy_hidePauseWords'],\n  ['AWEFeedPauseRelatedWordComponent','pauseContentWithModel:',0,'dy_hidePauseWords'],\n  ['AWEFeedPauseRelatedWordComponent','recommendsWords',0,'dy_hidePauseWords'],\n  ['AWEFeedPauseRelatedWordComponent','showRelatedRecommendPanelControllerWithSelectedText:',0,'dy_hidePauseWords'],\n  ['AWEAwemeModel','acceptedCoCreatorsNums',0,'dy_hideGongChuang'],\n  ['AWEAwemeModel','awe_coCreatorPoster',0,'dy_hideGongChuang'],\n  ['AWEAwemeModel','awe_coCreatorFromAuthor',0,'dy_hideGongChuang'],\n  ['AWEAwemeModel','relatedMusicAnchor',0,'dy_hideMusicAnchor'],\n  ['AWERelatedMusicAnchorModel','init',0,'dy_hideMusicAnchor'],\n  ['AWERelatedMusicAnchorModel','initWithDictionary:error:',0,'dy_hideMusicAnchor'],\n  ['AWEMusicExtraModel','commentTopBarInfo',0,'dy_hideMusicAnchor'],\n  ['AWEInteractionHashtagStickerModel','hashtagInfo',0,'dy_hideChallenge'],\n  ['AWEInteractionHashtagStickerModel','hashtagId',0,'dy_hideChallenge'],\n  ['AWEInteractionHashtagStickerModel','hashtagName',0,'dy_hideChallenge'],\n  ['AWEAwemeModel','relatedVideoExtra',0,'dy_hideBottomRelated'],\n  ['AWEAwemeModel','relatedVideo',0,'dy_hideBottomRelated'],\n  ['AWEUserModel','storyRing',0,'dy_hideAvatarRing'],\n  ['AWEPOIEntryAnchorView','p_addViews',0,'dy_hideCommentPOI'],\n  ['AWEDiscoverFeedEntranceView','init',0,'dy_hideDiscoverSearch'],\n  ['AWEProfileNavigationButton','setupUI',0,'dy_hideProfileNav'],\n  ['AWEUserProfileUGCTaskCardStyleListCollectionViewCell','shouldShowPublishGuide',0,'dy_hidePostGuide'],\n  ['AWELiveSkylightViewModel','dataSource',0,'dy_hideLiveCapsule'],\n  ['AWEPlayInteractionTemplateButton','button',0,'dy_hideTemplateBtn'],\n  ['AWEAwemeModel','ecommerceBelowLabel',0,'dy_hideShop'],\n  ['AWEAwemeModel','commonSearchAnchor',0,'dy_hideCommentSearch'],\n  ['AWEAwemeModel','riskInfoModel',0,'dy_hideAntiAddicted'],\n  ['AWEInteractionEditTagStickerModel','editTagInfo',0,'dy_hideEditTag'],\n  ['AWEUserTabListModel','profileLandingTab',0,'dy_defaultWorks'],\n];\nconst constHooks = [\n  ['AWEAwemeModel','templateBarsString','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','hotSpotTipTitleHeader','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','hotSpotTipTitle','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','hotSpotTipTitleFooter','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','hotInfoWord','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','i18NTipTitle','','dy_hideHotspot'],\n  ['AWEHotSpotListModel','extraDictionary',{},'dy_hideHotspot'],\n  ['AWEHotSpotListModel','relativityExtra',{},'dy_hideHotspot'],\n  ['AWEAwemeModel','unAcceptedCoCreators',[],'dy_hideGongChuang'],\n  ['AWECodeGenStoryRingInfoModel','storyRingsModelArray',[],'dy_hideAvatarRing'],\n  ['AWETemplateStaticLabelInfoModel','containers',[],'dy_hideTemplateLabel'],\n];\nconst turns = [];\nfor (const [cname, sel, v, key] of alwaysTable) {\n  try { turns.push([always(cname, sel, v), key]); } catch (e) { log('抖音增强 always 失败 ' + cname + ' ' + sel + ': ' + e); }\n}\nfor (const [cname, sel, val, key] of constHooks) {\n  try { hook(cname, sel, (self, orig) => (isOn(key) ? val : orig())); } catch (e) {}\n}\nfunction applyTurns() { for (const [turn, key] of turns) { try { turn(isOn(key)); } catch (e) {} } }\napplyTurns();\nonPrefs(applyTurns);\n\n// 评论区搜索词隐藏\ntry { hook('AWESearchAnchorListModel','hideWords',(self,orig)=> isOn('dy_hideCommentPOI') ? true : orig()); } catch(e){}\n// 禁用侧边栏滑动手势\ntry { hook('AWELeftSideBarAddChildTransitionObject','handleShowSliderPanGesture:',(self,orig,gr)=>{ if(isOn('dy_disableSidebar')) return; return orig(gr); }); } catch(e){}\n// 直播间真实人数\ntry { hook('IESLiveUserSeqlistFragment','refreshVerticalUserCount:horizontalUserCount:trueValue:',(self,orig,a,b,trueValue)=>{\n  const v=Number(trueValue);\n  if (isOn('dy_liveRealCount') && v>0) { const s=String(Math.round(v)); return orig(s,s,v); }\n  return orig(a,b,trueValue);\n}); } catch(e){}\n// 评论具体时间（时间戳）\ntry { hook('+AWEDateTimeFormatter','formattedDateForTimestamp:',(self,orig,timestamp)=>{\n  if (!isOn('dy_commentExactTime')) return orig(timestamp);\n  const n=Number(timestamp); if (!isFinite(n)) return orig(timestamp);\n  const d=new Date(n>1e12?n:n*1000);\n  const p=x=>String(x).padStart(2,'0');\n  return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())+' ';\n}); } catch(e){}\n// 评论弹幕常显：不让弹幕被置透明隐藏\nfor (const cname of ['XIGDanmakuPlayerView','DDanmakuPlayerView']) {\n  try { hook(cname,'setAlpha:',(self,orig,alpha)=>{ if(isOn('dy_danmakuAlways') && Number(alpha)===0) return; return orig(alpha); }); } catch(e){}\n}\n\n// ---------- 界面扫描扩展：商品卡片 / 弹窗关闭 / 底栏液态玻璃透明化 ----------\nfunction scan2() {\n  if (!active) return;\n  const goods=isOn('dy_hideGoods'), popup=isOn('dy_autoClosePopup'), liquid=isOn('dy_liquidTabBar');\n  if (!goods && !popup && !liquid) return;\n  let win=null; try { win=views('UIWindow')[0]; } catch(e){}\n  if (!win) return;\n  walk(win,0,v=>{\n    const label=labelOf(v);\n    if (goods && label && /(小黄车|商品|购物袋|去购买|立即购买)/.test(label)) {\n      try { v.setHidden_(true); v.setAlpha_(0); } catch(e){}\n      return;\n    }\n    if (popup && label && /^(以后再说|暂不|取消|关闭|我知道了|下次再说)$/.test(label.trim())) {\n      if (tapButton(v)) log('抖音增强：已自动关闭弹窗（'+label+'）');\n      return;\n    }\n  });\n  if (liquid) {\n    // 底栏液态玻璃透明化：隐藏底栏渐变/皮肤容器（类名来自抖音界面净化），露出视频背景\n    for (const cname of ['AWENormalModeTabBarGradientView','AWETabBarSkinContainerView']) {\n      try { for (const v of views(cname)) { v.setHidden_(true); v.setAlpha_(0); } } catch(e){}\n    }\n  }\n}\nevery(2, scan2);\nafter(1, scan2);\nonPrefs(scan2);\nlog('抖音增强 1.1 已加载（新增 DYYY hook 点 20+ 项 + 商品卡片/弹窗/底栏液态玻璃；实验性，未真机验证）');\n\n// ================= 1.2 新增：右侧液态玻璃功能按钮列 =================\n// 照用户截图效果：接口保存视频 / 解析音频 / 保存无水印视频 / 复制完整文案 / 音量 / 亮度。\n// 点击回调：jinsb 不能传 block，用已验证手法——手势识别器 target 指向 UIApplication，\n// action 用 isEqual:，hook 里认手势 name 后执行（同「双击锁屏」插件）。\n// 保存：点按钮自动走抖音原生分享面板的「保存视频」，同时拦下载请求把\n// 水印地址 playwm 改成无水印 play（同「抖音保存原画」，两个插件别同时开保存类开关）。\nlet curVideoModel = null, curAweme = null;\ntry { hook('AWEVideoModel','bitrateModels',(self,orig)=>{ curVideoModel=self; return orig(); }); } catch(e){}\ntry { hook('AWEAwemeModel','video',(self,orig)=>{ curAweme=self; const v=orig(); if(v) curVideoModel=v; return v; }); } catch(e){}\n\nfunction pickOriginURL(videoModel) {\n  const tryModel = um => {\n    try {\n      if (!um) return null;\n      const urls = um.originURLList();\n      if (!urls || !urls.length) return null;\n      let first=null;\n      for (let i=0;i<urls.length;i++){ const s=String(urls[i]); if(!s) continue; if(!first)first=s;\n        if(s.indexOf('video_mp4')>=0||s.indexOf('.mp3')>=0||s.indexOf('.m4a')>=0) return s; }\n      return first;\n    } catch(e){ return null; }\n  };\n  try { const u=tryModel(videoModel.playURL()); if(u) return u; } catch(e){}\n  try { const u=tryModel(videoModel.h264URL()); if(u) return u; } catch(e){}\n  return null;\n}\nfunction copyText(t){ try{ cls('UIPasteboard').generalPasteboard().setString_(t); return true; }catch(e){ return false; } }\nlet toastV=null;\nfunction toast(text){\n  try{\n    if(toastV){ toastV.removeFromSuperview(); toastV=null; }\n    const win=views('UIWindow')[0]; if(!win) return;\n    const w=device.width||390,h=device.height||844;\n    const l=cls('UILabel').alloc().initWithFrame_([(w-260)/2,h-200,260,38]);\n    l.setText_(text); l.setTextAlignment_(1);\n    l.setTextColor_(cls('UIColor').whiteColor());\n    l.setBackgroundColor_(cls('UIColor').blackColor().colorWithAlphaComponent_(0.75));\n    try{ l.setFont_(cls('UIFont').systemFontOfSize_(14)); }catch(e){}\n    try{ l.layer().setCornerRadius_(19); l.layer().setMasksToBounds_(true); }catch(e){}\n    win.addSubview_(l); toastV=l;\n    after(2,()=>{ try{l.removeFromSuperview();}catch(e){} if(toastV===l)toastV=null; });\n  }catch(e){}\n}\n// 下载地址改写（保存即无水印）\nfunction rewriteNSURL2(url){\n  try{\n    if(!url) return null;\n    const s=url.absoluteString();\n    if(!s||s.indexOf('playwm')<0) return null;\n    const nu=cls('NSURL').URLWithString_(s.split('playwm').join('play'));\n    if(nu) log('抖音增强：保存地址已改无水印原画');\n    return nu;\n  }catch(e){ return null; }\n}\nfor(const sel of ['downloadTaskWithURL:','dataTaskWithURL:']){\n  try{ hook('NSURLSession',sel,(self,orig,url)=>{\n    if(isOn('dy_glassPanel')){ const nu=rewriteNSURL2(url); if(nu) return orig(nu); }\n    return orig(url);\n  }); }catch(e){}\n}\ntry{ hook('NSMutableURLRequest','setURL:',(self,orig,url)=>{\n  if(isOn('dy_glassPanel')){ const nu=rewriteNSURL2(url); if(nu){ orig(nu); return; } }\n  orig(url);\n}); }catch(e){}\n\n// 自动点抖音原生分享 -> 保存视频\nfunction tapByLabel(re){\n  let win=null; try{ win=views('UIWindow')[0]; }catch(e){}\n  if(!win) return false;\n  let done=false;\n  walk(win,0,v=>{\n    if(done) return;\n    const label=labelOf(v);\n    if(label && re.test(label.trim())){ if(tapButton(v)) done=true; }\n  });\n  return done;\n}\nfunction nativeSave(){\n  if(tapByLabel(/^(保存视频|保存到相册|保存)$/)){ toast('正在保存无水印原画…'); return; }\n  if(tapByLabel(/^(分享)$/)){\n    toast('正在打开保存…');\n    after(0.8,()=>{ if(!tapByLabel(/^(保存视频|保存到相册|保存)$/)) toast('没找到保存按钮，长按视频手动保存也是无水印'); });\n  } else toast('没找到分享按钮，长按视频手动保存也是无水印');\n}\nconst panelActions = {\n  dyBtnSaveApi(){ // 接口保存视频：先提取无水印原画地址（记日志），再走原生保存\n    const u = curVideoModel ? pickOriginURL(curVideoModel) : null;\n    if(u) log('抖音增强：接口保存原画地址 '+u);\n    nativeSave();\n  },\n  dyBtnAudio(){ // 解析音频：提取音频地址复制到剪贴板\n    let u=null;\n    try{ const m=curAweme && curAweme.music(); if(m) u=pickOriginURL({playURL:()=>m.playURL()}); }catch(e){}\n    if(u && copyText(u)) toast('音频地址已复制');\n    else toast('音频地址读不到');\n  },\n  dyBtnSaveOrigin(){ nativeSave(); },\n  dyBtnCopyText(){ // 复制完整文案\n    let t=null;\n    try{ t=curAweme && curAweme.descriptionString(); }catch(e){}\n    if(!t){ try{ t=curAweme && curAweme.itemTitle(); }catch(e){} }\n    if(t && copyText(String(t))) toast('文案已复制');\n    else toast('文案读不到');\n  },\n  dyBtnVolume(g){ adjustVolume(g); },\n  dyBtnBrightness(g){ adjustBrightness(g); },\n};\nfunction gestureX(g){ try{ const v=g.view(); const p=g.locationInView_(v); return p[0]/(v.bounds()[2]||1); }catch(e){ return 0.5; } }\nfunction adjustBrightness(g){\n  try{\n    const scr=cls('UIScreen').mainScreen();\n    let b=Number(scr.brightness());\n    b=Math.min(1,Math.max(0,b+(gestureX(g)>0.5?0.1:-0.1)));\n    scr.setBrightness_(b);\n    toast('亮度 '+Math.round(b*100)+'%');\n    syncPanelLabels();\n  }catch(e){ toast('亮度调节失败'); }\n}\nfunction adjustVolume(g){\n  // 系统音量只能通过 MPVolumeView 的滑杆改；找不到就提示用侧边键\n  try{\n    let slider=null;\n    const mvs=views('MPVolumeView');\n    for(const mv of mvs){ walk(mv,0,v=>{ try{ if(v.isKindOfClass_(cls('UISlider'))) slider=v; }catch(e){} }); }\n    if(!slider){ toast('音量请用侧边键（未找到系统音量滑杆）'); return; }\n    let val=Number(slider.value());\n    val=Math.min(1,Math.max(0,val+(gestureX(g)>0.5?0.1:-0.1)));\n    slider.setValue_animated_(val,true);\n    try{ slider.sendActionsForControlEvents_(4096); }catch(e){} // valueChanged\n    toast('音量 '+Math.round(val*100)+'%');\n    syncPanelLabels();\n  }catch(e){ toast('音量调节失败'); }\n}\n\n// 按钮列 UI：液态玻璃胶囊 + 圆形图标，右侧竖排\nconst PANEL_ITEMS=[\n  ['dyBtnSaveApi','接口保存视频','⬇'],\n  ['dyBtnAudio','解析音频','♪'],\n  ['dyBtnSaveOrigin','保存无水印视频','⤓'],\n  ['dyBtnCopyText','复制完整文案','⧉'],\n  ['dyBtnVolume','音量','🔊'],\n  ['dyBtnBrightness','亮度','☀'],\n];\nlet panel=null, panelLabels={};\nfunction glassView(frame,radius){\n  let effect=null;\n  try{ const g=cls('UIGlassEffect'); if(g){ effect=g.effectWithStyle_(0); effect.setInteractive_(true); } }catch(e){}\n  if(!effect) effect=cls('UIBlurEffect').effectWithStyle_(4);\n  const v=cls('UIVisualEffectView').alloc().initWithEffect_(effect);\n  v.setFrame_(frame);\n  try{ v.layer().setCornerRadius_(radius); v.layer().setMasksToBounds_(true); }catch(e){}\n  return v;\n}\nfunction buildPanel(){\n  if(panel) return;\n  let win=null; try{ win=views('UIWindow')[0]; }catch(e){}\n  if(!win) return;\n  const W=device.width||390,H=device.height||844;\n  panel=cls('UIView').alloc().initWithFrame_([0,0,W,H]);\n  panel.setUserInteractionEnabled_(true);\n  panel.setBackgroundColor_(cls('UIColor').clearColor());\n  const app=cls('UIApplication').sharedApplication();\n  const rowH=58, startY=H-150-PANEL_ITEMS.length*rowH;\n  PANEL_ITEMS.forEach(([key,title,icon],i)=>{\n    const y=startY+i*rowH;\n    const pill=glassView([W-218,y,140,44],22);\n    const l=cls('UILabel').alloc().initWithFrame_([8,0,124,44]);\n    l.setText_(title); l.setTextAlignment_(1);\n    l.setTextColor_(cls('UIColor').whiteColor());\n    try{ l.setFont_(cls('UIFont').systemFontOfSize_(14)); }catch(e){}\n    pill.contentView().addSubview_(l);\n    panelLabels[key]=l;\n    const circle=glassView([W-66,y-2,48,48],24);\n    const il=cls('UILabel').alloc().initWithFrame_([0,0,48,48]);\n    il.setText_(icon); il.setTextAlignment_(1);\n    il.setTextColor_(cls('UIColor').whiteColor());\n    try{ il.setFont_(cls('UIFont').systemFontOfSize_(20)); }catch(e){}\n    circle.contentView().addSubview_(il);\n    for(const v of [pill,circle]){\n      v.setUserInteractionEnabled_(true);\n      const g=cls('UITapGestureRecognizer').alloc().initWithTarget_action_(app,'isEqual:');\n      g.setName_(key);\n      g.setCancelsTouchesInView_(true);\n      v.addGestureRecognizer_(g);\n      panel.addSubview_(v);\n    }\n  });\n  // 面板本身不挡视频：只有按钮区域接手势，其余区域透传靠 hitTest 无法改，\n  // 所以面板 frame 只覆盖按钮列区域\n  panel.setFrame_([W-226,startY-6,226,PANEL_ITEMS.length*rowH+12]);\n  for(const sub of panel.subviews()){ const f=sub.frame(); sub.setFrame_([f[0]-(W-226),f[1]-(startY-6),f[2],f[3]]); }\n  win.addSubview_(panel);\n  syncPanelLabels();\n  log('抖音增强：液态玻璃按钮列已建');\n}\nfunction syncPanelLabels(){\n  try{\n    const b=Math.round(Number(cls('UIScreen').mainScreen().brightness())*100);\n    if(panelLabels.dyBtnBrightness) panelLabels.dyBtnBrightness.setText_('亮度 '+b+'%');\n  }catch(e){}\n  try{\n    const v=Math.round(Number(cls('AVAudioSession').sharedInstance().outputVolume())*100);\n    if(panelLabels.dyBtnVolume) panelLabels.dyBtnVolume.setText_('音量 '+v+'%');\n  }catch(e){}\n}\nfunction syncPanel(){\n  const on=isOn('dy_glassPanel');\n  if(on){ buildPanel(); if(panel){ panel.setHidden_(false); syncPanelLabels(); } }\n  else if(panel) panel.setHidden_(true);\n}\ntry{\n  hook('UIApplication','isEqual:',(self,orig,arg)=>{\n    try{\n      if(arg && /TapGestureRecognizer/.test(String(arg.class ? arg.class() : ''))){\n        const name=arg.name();\n        if(name && panelActions[name]){ panelActions[name](arg); return false; }\n      }\n    }catch(e){ log('抖音增强：按钮点击 err '+e); }\n    return orig(arg);\n  });\n}catch(e){ log('抖音增强：按钮 hook err '+e); }\nevery(2,syncPanel);\nafter(1,syncPanel);\nonPrefs(syncPanel);\nlog('抖音增强 1.2 已加载（右侧液态玻璃按钮列：接口保存/解析音频/保存无水印/复制文案/音量/亮度；实验性，未真机验证）');\n"
+}
