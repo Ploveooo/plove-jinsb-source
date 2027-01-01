@@ -13,6 +13,17 @@
    "sha256": "a9addd2e11f3da89e568a16b52e10fce0808dffbbefee24ec6cb13098eda69db"
   },
   {
+   "id": "com.xiaom.bluedx.adloc",
+   "name": "Blued去广告+虚拟定位",
+   "version": "3.10-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · Blued X 去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.danlan.xiaolan）",
+   "section": "国产App",
+   "app": "com.danlan.xiaolan",
+   "file": "packages/com.xiaom.bluedx.adloc-3.10-plove1.json",
+   "sha256": "35b51d3ffaa4629dc156531caa693e05732936b910bbdfdd5b955349a08be2b2"
+  },
+  {
    "id": "com.ajie.cask3.bilibili",
    "name": "B站滚动动画",
    "version": "1.0.6-plove1",
@@ -126,6 +137,17 @@
    "section": "主屏幕",
    "file": "packages/com.plove.labelfade-1.0.json",
    "sha256": "a7d953112118e728bfbc9418271085f8143c2503e8cdc4469eb1c40b186c027c"
+  },
+  {
+   "id": "com.smash.leytv.infinite",
+   "name": "LeyTV无限试看",
+   "version": "1.0-zh1-plove1",
+   "author": "smashz · 007over汉化 · plove 汉化整合",
+   "description": "⚠️破解类插件，账号与版权风险自担 · 保持 LeyTV 播放试用状态常新，播放永不超时。（目标应用：com.keremdemirkol.LeyTV）",
+   "section": "海外App",
+   "app": "com.keremdemirkol.LeyTV",
+   "file": "packages/com.smash.leytv.infinite-1.0-zh1-plove1.json",
+   "sha256": "e7cb156c93cfcc92ca6c7a2105c07029bd45c6d8b1fe27ef848bd463376d09af"
   },
   {
    "id": "com.ting.live2dpet",
@@ -425,6 +447,17 @@
    "sha256": "1ac29384ba1b1fc3648688ea60fa1b4f98fc70237cb73a8955ad0fe429c19461"
   },
   {
+   "id": "com.xiaom.chinatelecom.adloc",
+   "name": "中国电信去广告+虚拟定位",
+   "version": "1.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 中国电信去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：CtClient）",
+   "section": "国产App",
+   "app": "CtClient",
+   "file": "packages/com.xiaom.chinatelecom.adloc-1.13-plove1.json",
+   "sha256": "96f3798597959f99053980acffb199d16eecb55ed1626a9890fdf67d20dc3ace"
+  },
+  {
    "id": "com.skylo.nowplaying",
    "name": "主屏幕正在播放",
    "version": "0.3-plove1",
@@ -676,6 +709,17 @@
    "section": "主屏幕",
    "file": "packages/com.jbjfnb666.boldersreborn-1.0-zh1-plove1.json",
    "sha256": "54b9658359b55886faa660906d67b60c7addef65efea8f5368ea93799b0e2541"
+  },
+  {
+   "id": "com.xiaom.quarkdrive.adloc",
+   "name": "夸克网盘去广告+虚拟定位",
+   "version": "1.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 夸克网盘去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.quark.clouddrive）",
+   "section": "国产App",
+   "app": "com.quark.clouddrive",
+   "file": "packages/com.xiaom.quarkdrive.adloc-1.13-plove1.json",
+   "sha256": "bf5de32df498201772b6cc82b6d27d582ddb7220e815933bf7029599b1a591e2"
   },
   {
    "id": "com.yu.desktoppet",
@@ -1312,6 +1356,17 @@
    "sha256": "b087472a2598d1f027eb8b2ccbc96019f298e7be35f2cab86c18e576db657d26"
   },
   {
+   "id": "com.xiaom.baidunetdisk.adloc",
+   "name": "百度网盘去广告+虚拟定位",
+   "version": "1.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 百度网盘去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.baidu.netdisk）",
+   "section": "国产App",
+   "app": "com.baidu.netdisk",
+   "file": "packages/com.xiaom.baidunetdisk.adloc-1.13-plove1.json",
+   "sha256": "2dc1640b9d52e5258314b7a71605ee044fc64009fb99a559489a1d73a4de65e6"
+  },
+  {
    "id": "com.johnherry.cameracontrol",
    "name": "相机键菜单",
    "version": "1.5-plove1",
@@ -1374,6 +1429,39 @@
    "app": "com.meituan.imeituan",
    "file": "packages/com.ajie.cask3.meituan-1.0.6-plove1.json",
    "sha256": "6af137e546a6d9872983e123b20b0adccb5b327d5e53f42052718324700e8efb"
+  },
+  {
+   "id": "com.xiaom.meitu.adloc",
+   "name": "美图秀秀去广告+虚拟定位",
+   "version": "1.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 美图秀秀去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.meitu.mtxx）",
+   "section": "国产App",
+   "app": "com.meitu.mtxx",
+   "file": "packages/com.xiaom.meitu.adloc-1.13-plove1.json",
+   "sha256": "6dbd03d428c0f41edaac2b834babab2f9d72ed6a601a42c971d9d08239a43abc"
+  },
+  {
+   "id": "com.xiaom.fanka.adloc",
+   "name": "翻咔去广告+虚拟定位",
+   "version": "2.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 翻咔去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.wealoha.aloha）",
+   "section": "国产App",
+   "app": "com.wealoha.aloha",
+   "file": "packages/com.xiaom.fanka.adloc-2.13-plove1.json",
+   "sha256": "4c356d507489bc0ce66194fd1425638fe4b4df564e1ba87422a16b786b694687"
+  },
+  {
+   "id": "com.xiaom.fankanew.adloc",
+   "name": "翻咔新版去广告+虚拟定位",
+   "version": "1.13-plove1",
+   "author": "小m · plove 汉化整合",
+   "description": "⚠️虚拟定位有封号/风控风险，慎用 · 翻咔（新版）去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.jiccos.aloha）",
+   "section": "国产App",
+   "app": "com.jiccos.aloha",
+   "file": "packages/com.xiaom.fankanew.adloc-1.13-plove1.json",
+   "sha256": "b6cb2ac6f8da58b11f7d60eff4fa8f9be7ce6f950cf24efa37df5da4a19b6fd2"
   },
   {
    "id": "com.bs.scrollauto",
