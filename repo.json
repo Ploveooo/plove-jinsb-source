@@ -3,6 +3,16 @@
  "description": "中文 jinsb 插件源：主屏幕美化小插件，持续更新。",
  "packages": [
   {
+   "id": "com.yv5b0.dockbounce",
+   "name": "Dock 图标跳动",
+   "version": "1.1-zh1-plove1",
+   "author": "YV5B0 · plove 汉化整合",
+   "description": "程序坞里的 App 收到通知时图标会跳动，直到你打开它（也可设定跳 5 次/10 次后停）。",
+   "section": "Dock",
+   "file": "packages/com.yv5b0.dockbounce-1.1-zh1-plove1.json",
+   "sha256": "9f9b02f2df3808e253595171cd257db004a92ff594515d8d314fc0c11ebbc23c"
+  },
+  {
    "id": "com.plove.hello",
    "name": "你好世界（示例）",
    "version": "1.0",
@@ -33,6 +43,16 @@
    "sha256": "be53eef3847fa0800f7bf2b622ab13280e947db9599122b7b66d123ac956d826"
   },
   {
+   "id": "com.skylo.nowplaying",
+   "name": "主屏幕正在播放",
+   "version": "0.3-plove1",
+   "author": "Skylo · plove 汉化整合",
+   "description": "主屏幕第一页底部显示正在播放的歌曲：封面、歌名、歌手、时间和控制按钮。",
+   "section": "主屏幕",
+   "file": "packages/com.skylo.nowplaying-0.3-plove1.json",
+   "sha256": "c168ebd3208e3e5d2a609dd934d594b5a4cb2c520d33f6cc3cb6b6dbbdab570a"
+  },
+  {
    "id": "com.ajie.nopaste",
    "name": "去粘贴弹窗",
    "version": "1.0.0-plove1",
@@ -53,6 +73,36 @@
    "sha256": "d5e40cacd3ccb598f4a63bcad067f295d903799f62aa6fc44e2ed80f6f9ebe1e"
   },
   {
+   "id": "com.johndie.bounceit",
+   "name": "图标弹跳",
+   "version": "1.0.1-plove1",
+   "author": "Jake James, Jond_ie · plove 汉化整合",
+   "description": "打开和关闭应用时图标弹跳。可调弹跳幅度。原作 Jake James。",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.bounceit-1.0.1-plove1.json",
+   "sha256": "0bdca1a076227e2f4470e816670d7e829eb5405a6bed29e5f2d57b449f05d82c"
+  },
+  {
+   "id": "com.johndie.iconshapes",
+   "name": "图标形状",
+   "version": "1.0.3-zh1-plove1",
+   "author": "Jond_ie · plove 汉化整合",
+   "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用）",
+   "section": "主屏幕",
+   "file": "packages/com.johndie.iconshapes-1.0.3-zh1-plove1.json",
+   "sha256": "9f4ad639549d6e44b05f366fa657d425c67eb39f0052d2454a5d2b06a1258e30"
+  },
+  {
+   "id": "dev.0ruka.gravity",
+   "name": "图标重力",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。",
+   "section": "娱乐",
+   "file": "packages/dev.0ruka.gravity-0.1.0-zh1-plove1.json",
+   "sha256": "d349bc46e7756f4d62e0c01c6060d3d2e7d21c653ed3ee449fe15503f054464f"
+  },
+  {
    "id": "com.xiemu.duobar",
    "name": "圆弧电量状态栏",
    "version": "1.1.20-zh1-plove1",
@@ -71,6 +121,46 @@
    "section": "主屏幕",
    "file": "packages/com.bs.appdatapanel-1.0.0-zh2-plove1.json",
    "sha256": "e8f13399f8beb41f79a33486dc50bc9bc18d599c70ce684c5b2b4748a345341f"
+  },
+  {
+   "id": "com.lxr.rainbowbar",
+   "name": "彩虹状态栏",
+   "version": "1.0-zh1-plove1",
+   "author": "lxreeeeeeeeenz · plove 汉化整合",
+   "description": "状态栏所有元素以平滑的 HSB 色相循环变色。",
+   "section": "状态栏",
+   "file": "packages/com.lxr.rainbowbar-1.0-zh1-plove1.json",
+   "sha256": "b76f118984adbc4f041bfdff2d3348ecbca56dbe9f6cd2ec3ad3122b7833ca69"
+  },
+  {
+   "id": "dev.0ruka.goose",
+   "name": "桌面大鹅",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "让几只爱闹事的大鹅在主屏幕与 App 上闲逛，会歪头张望、偶尔暴冲、大叫 HONK、留下泥巴脚印，还会叼小纸条出来。完全不挡触控。",
+   "section": "娱乐",
+   "file": "packages/dev.0ruka.goose-0.1.0-zh1-plove1.json",
+   "sha256": "ce4ed9b804fc6c39f06372adba7f6f33da9534d4b9718f93d51d555fab73e53e"
+  },
+  {
+   "id": "com.skylo.sproutling",
+   "name": "桌面宠物",
+   "version": "0.12-plove1",
+   "author": "Skylo · plove 汉化整合",
+   "description": "主屏幕上住着一块长着嫩芽的小石头：会走、会爬、会小睡，还能被抓起并扔出去。灵感来自 pixelomer 的 Shijima；可加载自己的 Shimeji 包。",
+   "section": "娱乐",
+   "file": "packages/com.skylo.sproutling-0.12-plove1.json",
+   "sha256": "0dad06c75150d4b6242900dc93471380fb6ac869dea2673e5b0b713f82c12f02"
+  },
+  {
+   "id": "com.alaaya.islandpets",
+   "name": "灵动岛宠物",
+   "version": "1.1-plove1",
+   "author": "Alaaaya · plove 汉化整合",
+   "description": "Shimeji 风格宠物：Mochi 和 IslandPets 动物会掉落、行走、攀爬屏幕边缘、悬挂在天花板和动态岛上、坐下、睡觉并可拖拽抛出。",
+   "section": "灵动岛",
+   "file": "packages/com.alaaya.islandpets-1.1-plove1.json",
+   "sha256": "a28492b13cf987338d79b371d9e4704fcefd55ae925cd428fd44f5b3afd6529d"
   },
   {
    "id": "com.yangjiii.island",
@@ -123,6 +213,46 @@
    "sha256": "75dc73a73d7ed9a0f920129830aeeead4c321944dd0d309b354b2e8f7e78290c"
   },
   {
+   "id": "dev.0ruka.flurry",
+   "name": "粒子飘落",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "在屏幕上落下雪花、细雨、樱花、萤火虫或烟火，全程交由 Core Animation 渲染，支持背景显示、风向、大小、速度与自定义颜色。",
+   "section": "界面",
+   "file": "packages/dev.0ruka.flurry-0.1.0-zh1-plove1.json",
+   "sha256": "3e30bef4f8ca45772d7327c7ff4851740178ffa672b2b9dde1ebcc48f1f28776"
+  },
+  {
+   "id": "com.martinn000.freepip",
+   "name": "自由画中画",
+   "version": "1.1.0-zh1-plove1",
+   "author": "Soh Satoh、martinn000 · plove 汉化整合",
+   "description": "解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。",
+   "section": "手势",
+   "file": "packages/com.martinn000.freepip-1.1.0-zh1-plove1.json",
+   "sha256": "247224d5a254af638cea7e516ae13cd787a03cc3060d0abf13eeb168e85ccb21"
+  },
+  {
+   "id": "dev.0ruka.crt",
+   "name": "解锁转场特效",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "解锁屏幕时播放老电视开机般的 CRT、虹膜、布幕、百叶窗或噪声转场特效（致敬 TVLock）。所有动画皆交由系统渲染，不残留画面且触控完全穿透。",
+   "section": "锁屏",
+   "file": "packages/dev.0ruka.crt-0.1.0-zh1-plove1.json",
+   "sha256": "d8e987f0e767c7edcdbc6290cbdb7c7b3f443f161cc2fd24c8bda0223bc803f9"
+  },
+  {
+   "id": "dev.0ruka.edgy",
+   "name": "通知边缘流光",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "收到通知横幅或锁屏通知时，沿屏幕圆角边缘跑出该 App 图标主题色的流光特效（致敬 3Edgy5Me）。",
+   "section": "锁屏",
+   "file": "packages/dev.0ruka.edgy-0.1.0-zh1-plove1.json",
+   "sha256": "af8423c6cff24202e4504943acdd658256361d17bd2e07a4881b8c2961ae2aa0"
+  },
+  {
    "id": "com.ginsu.acies",
    "name": "锁屏音乐卡片",
    "version": "1.0-zh1-plove1",
@@ -131,6 +261,16 @@
    "section": "锁屏",
    "file": "packages/com.ginsu.acies-1.0-zh1-plove1.json",
    "sha256": "776af2c49c84c77ba98c787d131c8280a15e6d1873f86fb2cdd847c96e0e4a4e"
+  },
+  {
+   "id": "dev.0ruka.skipbuttons",
+   "name": "音量键切歌",
+   "version": "0.1.0-zh1-plove1",
+   "author": "Jamie · plove 汉化整合",
+   "description": "播放音乐时长按音量键切换上/下一首，短按维持原本调整音量。支持屏幕关闭与锁屏，并避开截图、关机、SOS、相机快门、响铃、通话与闹钟。",
+   "section": "手势",
+   "file": "packages/dev.0ruka.skipbuttons-0.1.0-zh1-plove1.json",
+   "sha256": "eddd114d394d12edba79326057c8e1e0afb09277bd366f64159fceb837797286"
   }
  ],
  "icon": "icon.svg"
