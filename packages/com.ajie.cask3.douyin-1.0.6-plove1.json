@@ -4,7 +4,7 @@
  "version": "1.0.6-plove1",
  "author": "Ryan Nair、kyuuriq197 · plove 汉化整合",
  "description": "抖音列表上下滑动时选项跳动动画，16 种样式。（注入类，App 关闭后需重新注入）测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）⚠️实验性。",
- "section": "抖音",
+ "section": "🎵抖音",
  "app": "com.ss.iphone.ugc.Aweme",
  "prefs": [
   {

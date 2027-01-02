@@ -4,7 +4,7 @@
  "version": "1.1.0-zh1-plove1",
  "author": "Soh Satoh、martinn000 · plove 汉化整合",
  "description": "解除画中画窗口吸附限制，可任意拖动、双指缩放并长按锁定或解锁。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "kind": "note",

@@ -4,7 +4,7 @@
  "version": "3.0.2-lite.1-plove1",
  "author": "huami1314、cz2028 · plove 汉化整合",
  "description": "DYYY（huami1314/DYYY，MIT）jinsb 移植版：去广告、屏蔽更新/青少年弹窗、隐藏热点/锚点/共创/话题贴纸等一大票入口，直播真实人数、评论具体时间、评论弹幕常显。只移植了开关型 hook，下载/长按面板/悬浮按钮未移植。与「抖音增强」「抖音去水印精简版」hook 有重叠，勿同时全开，二选一或逐项关掉重复项。",
- "section": "抖音",
+ "section": "🎵抖音",
  "app": "com.ss.iphone.ugc.Aweme",
  "prefs": [
   {

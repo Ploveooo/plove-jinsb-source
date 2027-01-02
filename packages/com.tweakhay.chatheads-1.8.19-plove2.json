@@ -4,7 +4,7 @@
  "version": "1.8.19-plove2",
  "author": "Trần Hữu Long · plove 汉化整合",
  "description": "一个悬浮在所有 App 之上的应用气泡。点击气泡打开悬浮窗，列出设备上的所有 App；选中某个 App 后以聊天头像式悬浮窗打开（四角圆角、拖角可改大小、可横屏、可用实体键盘输入并自动避开键盘）。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "apps",

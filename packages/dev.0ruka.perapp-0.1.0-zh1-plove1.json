@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · 007over汉化 · plove 汉化整合",
  "description": "按单个 App 自动套用不自动锁定、锁定竖屏或允许旋转、调整媒体音量，离开或锁定时自动还原。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "kind": "note",

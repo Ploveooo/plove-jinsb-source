@@ -4,7 +4,7 @@
  "version": "2.2-plove1",
  "author": "QQ127 · plove 汉化整合",
  "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框；图片跳过客户端压缩。视频由微信服务器压缩，不支持。⚠️有封号风险，慎用。",
- "section": "微信",
+ "section": "💬微信",
  "app": "com.tencent.xin",
  "prefs": [
   {

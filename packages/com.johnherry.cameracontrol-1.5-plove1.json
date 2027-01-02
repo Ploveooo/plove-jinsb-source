@@ -4,7 +4,7 @@
  "version": "1.5-plove1",
  "author": "John Herry · plove 汉化整合",
  "description": "轻触相机控制键打开菜单，滑动浏览，轻触两次打开所选应用。可为轻触 1 / 2 / 3 次分别指定动作：打开菜单、手电筒、静音模式、打开相机、截屏、锁定设备或打开所选应用。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "tap1",

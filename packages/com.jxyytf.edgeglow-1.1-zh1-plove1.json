@@ -4,7 +4,7 @@
  "version": "1.1-zh1-plove1",
  "author": "jxyytf · 007over汉化 · plove 汉化整合",
  "description": "通知、充电、低电量与切歌时，屏幕边缘流过一道光效。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "style",

@@ -4,7 +4,7 @@
  "version": "1.1.1-plove1",
  "author": "Jond_ie · plove 汉化整合",
  "description": "从屏幕边缘的把手打开应用（主屏幕或其他应用内）。拉出，滑到应用后松手。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "side",

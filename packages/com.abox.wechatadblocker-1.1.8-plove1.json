@@ -4,7 +4,7 @@
  "version": "1.1.8-plove1",
  "author": "abox.plus、cz2028 · plove 汉化整合",
  "description": "微信公众号、朋友圈、视频号与开屏广告拦截。⚠️有封号风险，慎用。",
- "section": "微信",
+ "section": "💬微信",
  "app": "com.tencent.xin",
  "prefs": [
   {

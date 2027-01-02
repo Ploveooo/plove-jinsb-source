@@ -4,7 +4,7 @@
  "version": "1.8-plove1",
  "author": "YV5B0 · plove 汉化整合",
  "description": "在 App 切换器里加一个液态玻璃按钮，一键关闭全部 App。支持 17 种语言。与源里「一键关闭全部应用」同类，二选一。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "langue",

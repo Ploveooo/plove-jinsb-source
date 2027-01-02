@@ -4,7 +4,7 @@
  "version": "1.0.0-zh1-plove1",
  "author": "BS · 007over汉化 · plove 汉化整合",
  "description": "截屏时不发出快门声，即使不在静音模式；截图照常保存。GPL-3.0。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "kind": "note",

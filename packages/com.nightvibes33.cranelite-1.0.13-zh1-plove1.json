@@ -4,7 +4,7 @@
  "version": "1.0.13-zh1-plove1",
  "author": "ZYN · 007over汉化 · plove 汉化整合",
  "description": "给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。⚠️注意。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "theme",

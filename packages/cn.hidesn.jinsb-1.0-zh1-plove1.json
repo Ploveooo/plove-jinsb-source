@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "ichitaso · 007over汉化 · plove 汉化整合",
  "description": "在设置 App 的“通用 → 关于本机”中隐藏序列号，可填自己的代替文字；还可同时隐藏 Wi-Fi 地址、蓝牙地址、IMEI / MEID / ICCID / EID。",
- "section": "系统",
+ "section": "⚙️系统",
  "app": "com.apple.Preferences",
  "prefs": [
   {

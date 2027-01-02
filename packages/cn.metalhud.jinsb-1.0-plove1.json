@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "alexis · plove 汉化整合",
  "description": "给所有使用 Metal 渲染的游戏和 App 自动打开系统自带的 Metal 性能 HUD（FPS、帧间隔、GPU 时间），可随时关闭。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "hudScale",

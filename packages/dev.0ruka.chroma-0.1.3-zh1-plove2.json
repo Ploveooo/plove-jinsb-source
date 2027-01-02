@@ -4,7 +4,7 @@
  "version": "0.1.3-zh1-plove2",
  "author": "Jamie · 007over汉化 · plove 汉化整合",
  "description": "让屏幕边缘与底部小白条流动彩色渐变，支持自定义配色、宽度、内缩、柔光与独立速度。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "kind": "note",

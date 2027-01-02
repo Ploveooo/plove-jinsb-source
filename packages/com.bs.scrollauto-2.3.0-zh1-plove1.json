@@ -4,7 +4,7 @@
  "version": "2.3.0-zh1-plove1",
  "author": "BS · 007over汉化 · plove 汉化整合",
  "description": "全系统悬浮小按钮，点一下页面自动向下滚动，再点停止，设置里也能用，实验性，GPL-3.0。⚠️实验性。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "show",

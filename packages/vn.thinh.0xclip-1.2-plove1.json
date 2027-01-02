@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "Thinh Dao · plove 汉化整合",
  "description": "iOS 27 剪贴板历史：保存文字、链接、图片，可分类筛选、置顶、收藏；从键盘上滑打开，点按粘贴，长按看全文/编辑/画中画悬浮；自动应答「允许粘贴」弹窗。需 jinsb 2.4.0+。来源：Thinh Dao 源（GitHub）。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "tieng",

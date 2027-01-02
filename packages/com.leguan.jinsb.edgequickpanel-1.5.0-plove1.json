@@ -4,7 +4,7 @@
  "version": "1.5.0-plove1",
  "author": "樂樂觀 · plove 汉化整合",
  "description": "侧边把手拉出效率面板：26+ 功能（深色/低电量/手电筒/勿扰/飞行模式等开关与动作）、DIY 布局与按钮顺序、按名字或 Bundle ID 打开 App 并显示真实图标、底部最近使用 App 栏、5 个自定义入口可填快捷指令。",
- "section": "手势",
+ "section": "👆手势",
  "only": "bar",
  "prefs": [
   {

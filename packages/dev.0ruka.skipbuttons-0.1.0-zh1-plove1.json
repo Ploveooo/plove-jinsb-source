@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · plove 汉化整合",
  "description": "播放音乐时长按音量键切换上/下一首，短按维持原本调整音量。支持屏幕关闭与锁屏，并避开截图、关机、SOS、相机快门、响铃、通话与闹钟。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "kind": "note",

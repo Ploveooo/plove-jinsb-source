@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Skitty, ported for jinsb、ezvxxx · 007over汉化 · plove 汉化整合",
  "description": "替换「设置」App 内的任意文字：菜单标题、页面名称等。填入原文与替换文，标签即显示新文字。在 Apps 标签页选「设置」注入，关闭 App 后失效。",
- "section": "系统",
+ "section": "⚙️系统",
  "app": "com.apple.Preferences",
  "prefs": [
   {

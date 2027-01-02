@@ -4,7 +4,7 @@
  "version": "1.1-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "通知从灵动岛里长出来，液态玻璃质感带应用颜色，点一下看全文。（与灵动岛通知同类，勿同时启用）",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "background",

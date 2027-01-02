@@ -4,7 +4,7 @@
  "version": "1.0.3-plove1",
  "author": "QQ127 · plove 汉化整合",
  "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。",
- "section": "微信",
+ "section": "💬微信",
  "prefs": [
   {
    "kind": "note",

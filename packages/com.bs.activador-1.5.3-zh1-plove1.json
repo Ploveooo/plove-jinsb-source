@@ -4,7 +4,7 @@
  "version": "1.5.3-zh1-plove1",
  "author": "BS, Jond_ie · 007over汉化 · plove 汉化整合",
  "description": "类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "vibrate",

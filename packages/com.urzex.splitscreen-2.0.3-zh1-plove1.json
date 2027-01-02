@@ -4,7 +4,7 @@
  "version": "2.0.3-zh1-plove1",
  "author": "JinsbSplitScreen · port for jinsb、urzex-cool · 007over汉化 · plove 汉化整合",
  "description": "上下分屏两个独立窗口（iOS 27.0–27.2.x）：按 bundle id 承载两个 App，各占一个圆角窗格悬浮于主屏幕之上，不依赖 MilkyWay。拖动深色分隔条调大小（吸附 30/50/70），双击回 50/50，长按出菜单（交换、替换上/下窗口、重置、收起上/下窗口）；含已装 App 选择器与收起恢复胶囊，会话跨注销保留。",
- "section": "手势",
+ "section": "👆手势",
  "prefs": [
   {
    "key": "topApp",

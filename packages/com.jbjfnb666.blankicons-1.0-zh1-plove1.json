@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "隐藏指定 Bundle ID 的应用图标，但保留其桌面网格位置。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "enabled",

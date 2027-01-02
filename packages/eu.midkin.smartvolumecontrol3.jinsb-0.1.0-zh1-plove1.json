@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "midkin、Nnnnnnn274 · 007over汉化 · plove 汉化整合",
  "description": "自定义硬件音量 HUD，提供胶囊、仪表、轨道三种样式，可调玻璃效果、不透明度和消失时间。",
- "section": "系统",
+ "section": "⚙️系统",
  "prefs": [
   {
    "key": "style",

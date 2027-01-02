@@ -4,7 +4,7 @@
  "version": "1.1.2-plove1",
  "author": "c1d3r, Jond_ie · plove 汉化整合",
  "description": "将第二个应用浮在正在使用的应用上方。按住把手从最近应用或收藏中选择。原作 c1d3r。",
- "section": "手势",
+ "section": "👆手势",
  "only": "bar",
  "prefs": [
   {

@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Houdini27 · 007over汉化 · plove 汉化整合",
  "description": "Safari 工具栏控制：隐藏底部工具栏、紧凑控件。⚠️实验性。",
- "section": "系统",
+ "section": "⚙️系统",
  "app": "com.apple.mobilesafari",
  "prefs": [
   {
