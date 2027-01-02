@@ -127,6 +127,16 @@
    "sha256": "bfc9ebff8919b788f2ea3f85eda089dcd4d774a28a8869aa649ae16356dd1573"
   },
   {
+   "id": "com.romashkatea.fluidity",
+   "name": "Fluidity开关动画速度",
+   "version": "1.0-plove1",
+   "author": "Romashka · plove 汉化整合",
+   "description": "实时调整 SpringBoard 打开/关闭 App 的动画速度，打开与关闭可分别调（0.25–2.0 倍，1.00 为原厂），改完立即生效、无需注销；可同步主屏幕与壁纸的缩放/透明动画。数值越小动画越慢越顺滑，越大越快。（与「动画速率调整」同类，勿同时启用）",
+   "section": "界面",
+   "file": "packages/com.romashkatea.fluidity-1.0-plove1.json",
+   "sha256": "28a71ffe70e6f87f33da24f56d1081284f3fd5e0814f48cb6d7391d5faeb32d2"
+  },
+  {
    "id": "com.plove.hello",
    "name": "你好世界（示例）",
    "version": "1.0",
