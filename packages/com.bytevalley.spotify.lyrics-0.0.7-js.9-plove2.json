@@ -4,7 +4,7 @@
  "version": "0.0.7-js.9-plove2",
  "author": "ByteValley · plove 汉化整合",
  "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
- "section": "海外App",
+ "section": "🌍海外App",
  "app": "com.spotify.client",
  "prefs": [
   {

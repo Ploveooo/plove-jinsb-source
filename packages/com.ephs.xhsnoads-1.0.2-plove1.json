@@ -4,7 +4,7 @@
  "version": "1.0.2-plove1",
  "author": "EPHS · plove 汉化整合",
  "description": "屏蔽小红书开屏广告、首页/发现信息流广告、视频流与中插广告、搜索结果广告及评论区广告，各项支持独立开关。",
- "section": "国产App",
+ "section": "🇨🇳国产App",
  "app": "com.xingin.discover",
  "prefs": [
   {

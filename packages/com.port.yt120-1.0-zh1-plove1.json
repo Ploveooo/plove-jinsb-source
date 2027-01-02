@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "port · 007over汉化 · plove 汉化整合",
  "description": "在 YouTube 应用内强制开启 ProMotion 120Hz。（同类「120Hz 高刷」7 选 1，勿同时启用）⚠️实验性。",
- "section": "海外App",
+ "section": "🌍海外App",
  "app": "com.google.ios.youtube",
  "prefs": [
   {

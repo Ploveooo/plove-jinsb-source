@@ -4,7 +4,7 @@
  "version": "1.13-plove1",
  "author": "小m · plove 汉化整合",
  "description": "翻咔（新版）去广告+虚拟定位：开屏/信息流/插屏广告分开开关，停广告 SDK 并按类名隐藏自家广告，定位默认石家庄。（目标应用：com.jiccos.aloha）⚠️虚拟定位有封号/风控风险，慎用。",
- "section": "国产App",
+ "section": "🇨🇳国产App",
  "app": "com.jiccos.aloha",
  "prefs": [
   {

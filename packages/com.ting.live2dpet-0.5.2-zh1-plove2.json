@@ -4,7 +4,7 @@
  "version": "0.5.2-zh1-plove2",
  "author": "ting · 007over汉化 · plove 汉化整合",
  "description": "将 anon.zip、soyo.zip 放在 jinsb/live2d。常驻模式请点主屏幕的选档按钮。预载另一位后，可选官方剧本或 41 篇自订 AI 语音短剧。",
- "section": "娱乐",
+ "section": "🎮娱乐",
  "prefs": [
   {
    "key": "sourceMode",

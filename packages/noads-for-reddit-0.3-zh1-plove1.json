@@ -4,7 +4,7 @@
  "version": "0.3-zh1-plove1",
  "author": "NoAds for Reddit、yedhu-afk · 007over汉化 · plove 汉化整合",
  "description": "折叠 Reddit 信息流中的广告（实验性、非官方）。⚠️实验性。",
- "section": "海外App",
+ "section": "🌍海外App",
  "app": "com.reddit.Reddit",
  "prefs": [
   {

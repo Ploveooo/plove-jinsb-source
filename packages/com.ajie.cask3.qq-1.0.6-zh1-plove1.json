@@ -4,7 +4,7 @@
  "version": "1.0.6-zh1-plove1",
  "author": "Ryan Nair、kyuuriq197 · 007over汉化 · plove 汉化整合",
  "description": "QQ列表上下滑动时选项跳动动画，16 种样式。（注入类，App 关闭后需重新注入）测试版，未真机验证；不用 UITableView 的页面可能没效果。（与同 App 的其他 Cask 滚动动画功能相同，二选一）⚠️实验性。",
- "section": "国产App",
+ "section": "🇨🇳国产App",
  "app": "com.tencent.mqq",
  "prefs": [
   {

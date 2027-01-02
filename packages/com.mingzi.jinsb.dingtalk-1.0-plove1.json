@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "mingzi88066 · plove 汉化整合",
  "description": "合并 NoSplashAd 的钉钉开屏拦截与 DingTalkPadSpoof 的 iPad 识别伪装。",
- "section": "国产App",
+ "section": "🇨🇳国产App",
  "app": "com.laiwang.DingTalk",
  "prefs": [
   {

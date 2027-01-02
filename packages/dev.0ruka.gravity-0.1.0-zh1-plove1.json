@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · plove 汉化整合",
  "description": "致敬经典 Gravitation：在主屏幕两指点两下，让图标松脱掉落、互相碰撞堆叠，并随手机倾斜滚动，再点两下或到时间限制就会飞回原位。",
- "section": "娱乐",
+ "section": "🎮娱乐",
  "prefs": [
   {
    "key": "tilt",

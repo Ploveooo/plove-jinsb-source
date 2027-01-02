@@ -4,7 +4,7 @@
  "version": "0.1-zh1-plove1",
  "author": "jinsbTweaks、yedhu-afk · 007over汉化 · plove 汉化整合",
  "description": "阻止 WhatsApp 上报在线状态（早期测试版、非官方，使用有账号受限风险）。⚠️实验性。",
- "section": "海外App",
+ "section": "🌍海外App",
  "app": "net.whatsapp.WhatsApp",
  "prefs": [
   {

@@ -4,7 +4,7 @@
  "version": "2.0.6-plove1",
  "author": "EPHS · plove 汉化整合",
  "description": "微博框架层去广告净化（v2.0.0）：UINavigationItem 原生零闪现去超话与右上角红包、开屏窗口 0ms 秒隐、WBS3 全线程信息流去广告、无损视频贴片拦截、去除视频 Tab、默认最新微博。",
- "section": "国产App",
+ "section": "🇨🇳国产App",
  "app": "com.sina.weibo",
  "prefs": [
   {
