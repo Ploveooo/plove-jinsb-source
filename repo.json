@@ -200,6 +200,16 @@
       "sha256": "252a8becefc1efc606c21c0697dca640e7d67a5e6e07c0998964a1e8c1cdaf70"
     },
     {
+      "id": "com.sho.lunajin.reiwa",
+      "name": "Lunajin令和锁屏时钟",
+      "version": "0.2.1-plove1",
+      "author": "Skylo（sho 修改）· plove 汉化整合",
+      "description": "Lunajin 锁屏时钟，日期显示为日本令和纪年格式 Rww MM/dd（曜日），例如 R09 01/01（金）；可调对齐、日期/电量显示、时间与文字字号、顶部/侧边间距、不透明度和颜色。⚠️与同类锁屏时钟插件勿同时启用，叠开会互相盖掉。",
+      "section": "锁屏",
+      "file": "packages/com.sho.lunajin.reiwa-0.2.1-plove1.json",
+      "sha256": "fed501c3dc19c2fdd5d82fff6b00bc710d6c22512646af7ed9d3b8c9c3714caf"
+    },
+    {
       "id": "cn.metalhud.jinsb",
       "name": "Metal性能显示",
       "version": "1.0-plove1",
