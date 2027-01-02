@@ -3,7 +3,7 @@
  "name": "拼多多滚动动画",
  "version": "1.0.6-plove1",
  "author": "Ryan Nair、kyuuriq197 · plove 汉化整合",
- "description": "⚠️实验性 · 拼多多列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）",
+ "description": "拼多多列表上下滑动时选项跳动动画，16 种样式。（注入类，App 关闭后需重新注入）测试版，未真机验证；不用 UITableView 的页面可能没效果。（同类「Cask 滚动动画」49 选 1，勿同时启用）⚠️实验性。",
  "section": "国产App",
  "app": "com.xunmeng.pinduoduo",
  "prefs": [

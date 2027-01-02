@@ -3,7 +3,7 @@
  "name": "Discord精简增强",
  "version": "1.2-zh1-plove1",
  "author": "Unofficial、Sunbird (EUPL-1.2)、stackrainbow · 007over汉化 · plove 汉化整合",
- "description": "⚠️实验性 · 集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。",
+ "description": "集成 Sunbird 的链接清理、嵌入修复和去触觉反馈，关闭原生客户端遥测，并带实验性静默输入。⚠️实验性。",
  "section": "海外App",
  "app": "com.hammerandchisel.discord",
  "prefs": [
