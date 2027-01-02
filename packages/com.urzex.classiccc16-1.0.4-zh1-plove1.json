@@ -4,7 +4,7 @@
  "version": "1.0.4-zh1-plove1",
  "author": "urzex-cool · 007over汉化 · plove 汉化整合",
  "description": "iOS 16 风格控制中心（iOS 27.0–27.2.x）：模块瓷砖和按钮恢复圆角方形，去掉液态玻璃边框和高光，模块下方加深色模糊。只改现有控制中心视图，不加覆盖窗口、不挡屏幕。同类控制中心样式勿同时启用。",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "key": "cornerRadius",

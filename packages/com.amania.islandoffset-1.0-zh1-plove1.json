@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "amania · 007over汉化 · plove 汉化整合",
  "description": "把灵动岛（系统光圈）下移到摄像头开孔下方，也可左右移动。（同类「灵动岛偏移」3 选 1，勿同时启用）",
- "section": "灵动岛",
+ "section": "🏝️灵动岛",
  "prefs": [
   {
    "key": "offset",

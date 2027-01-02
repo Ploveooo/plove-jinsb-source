@@ -4,7 +4,7 @@
  "version": "1.3.0-zh1-plove1",
  "author": "charlesqin7 · 007over汉化 · plove 汉化整合",
  "description": "在状态栏时钟下方显示日期，支持中文星期和农历；可选把内置 NetHUD 的网速写进同一个状态栏标签，第三行可只显示上传、只显示下载、两者或都不显示，并可显示 GlobalRefresh-PiP 的 120Hz 隐藏状态标记。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "timeFormat",

@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Houdini27 · 007over汉化 · plove 汉化整合",
  "description": "自定义 Dock 的透明度、模糊和圆角。同类 Dock 背景插件勿同时启用。⚠️实验性。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "opacity",

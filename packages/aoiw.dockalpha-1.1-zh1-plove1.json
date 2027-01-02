@@ -4,7 +4,7 @@
  "version": "1.1-zh1-plove1",
  "author": "Aoiw · 007over汉化 · plove 汉化整合",
  "description": "滑杆调节 Dock 透明度。同类 Dock 透明背景插件勿同时启用。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "alpha",

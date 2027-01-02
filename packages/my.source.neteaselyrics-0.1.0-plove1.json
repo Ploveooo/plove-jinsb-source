@@ -4,7 +4,7 @@
  "version": "0.1.0-plove1",
  "author": "QQ127 · plove 汉化整合",
  "description": "探测版：注入网易云音乐播放歌曲，把当前歌词写进 jinsb 日志，供灵动岛歌词后续使用，本身不显示。",
- "section": "灵动岛",
+ "section": "🏝️灵动岛",
  "prefs": [
   {
    "key": "enabled",

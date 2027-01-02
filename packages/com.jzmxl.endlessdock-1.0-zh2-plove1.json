@@ -4,7 +4,7 @@
  "version": "1.0-zh2-plove1",
  "author": "jzmxl · 007over汉化 · plove 汉化整合",
  "description": "Dock 可放入任意多应用，左右滑动切换。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
- "section": "Dock",
+ "section": "🧲Dock",
  "only": "bar",
  "prefs": [
   {

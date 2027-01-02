@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "锁屏时 Face ID 识别成功后自动解锁进入主屏幕。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "enabled",

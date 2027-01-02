@@ -4,7 +4,7 @@
  "version": "2.2-zh1-plove1",
  "author": "H250604 · 007over汉化 · plove 汉化整合",
  "description": "调整时钟、4G/5G/LTE 字号与全部 iOS 27 状态栏图标（Wi-Fi、信号、电量、专注、定位、VPN 等），支持整体缩放与横向偏移，快速路径 0ms，打开 App 流畅且不影响控制中心。",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "globalScale",

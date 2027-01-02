@@ -4,7 +4,7 @@
  "version": "1.2-zh1-plove1",
  "author": "port, glass part based on ClearDock by 34306 · 007over汉化 · plove 汉化整合",
  "description": "全面定制 Dock 图标数量、列数、间距、位置与背景，替代多个 Dock 插件。（同类「Dock 布局扩容」14 选 1，勿同时启用）",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "enabled",

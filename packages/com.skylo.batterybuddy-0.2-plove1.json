@@ -4,7 +4,7 @@
  "version": "0.2-plove1",
  "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo · plove 汉化整合",
  "description": "可爱的电池指示：电池中的表情（开心、普通、伤心）和充电时的插头。",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "statusbar",

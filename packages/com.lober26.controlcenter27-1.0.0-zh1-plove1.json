@@ -4,7 +4,7 @@
  "version": "1.0.0-zh1-plove1",
  "author": "Lober26 · port of ControlCenter27 (Ning) for jinsb · 007over汉化 · plove 汉化整合",
  "description": "在 iOS 27 上呈现 iOS 15 风格圆形瓷砖控制中心，可隐藏模块标签，背景可选玻璃或无背景。同类控制中心样式勿同时启用。",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "key": "style",

@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "Alaaaya · plove 汉化整合",
  "description": "Dock 轻微运动：上下弹动、轻微放大或倾斜。只对 Dock 图层使用 Core Animation。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "enabled",

@@ -4,7 +4,7 @@
  "version": "1.0.0-plove1",
  "author": "Cyanide (ported to jinsb) · plove 汉化整合",
  "description": "去掉 Dock 后面的模糊/玻璃背景，不隐藏图标。普通 Dock 和悬浮 Dock 都可用。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "shadow",

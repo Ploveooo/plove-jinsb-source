@@ -4,7 +4,7 @@
  "version": "1.7.11-plove1",
  "author": "Adnan · 007over汉化 · plove 汉化整合",
  "description": "关闭 Solarium（液态玻璃）后，恢复深色半透明控制中心：把圆形按钮、模块和滑杆里的实色背景变透明，露出真实模糊，图标保持原样；可调瓷砖圆角，拖动亮度/音量滑杆时保持圆角。同类控制中心样式勿同时启用。",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "default": 42,

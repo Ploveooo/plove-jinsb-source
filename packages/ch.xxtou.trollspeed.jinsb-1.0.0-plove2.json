@@ -4,7 +4,7 @@
  "version": "1.0.0-plove2",
  "author": "Arsh Nijjar · plove 汉化整合",
  "description": "常驻 SpringBoard 的网速悬浮显示，灵感来自 Lessica 的 TrollSpeed：上传/下载速度、箭头样式、字号、对齐与偏移、不透明度可调。（与网速样式增强同类，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "incomingOnly",

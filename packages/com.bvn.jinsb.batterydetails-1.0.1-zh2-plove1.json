@@ -4,7 +4,7 @@
  "version": "1.0.1-zh2-plove1",
  "author": "BVN · 007over汉化 · plove 汉化整合",
  "description": "三击状态栏右上角查看电池信息，高级参数取决于 iOS 提供的数据。（同类「电池变色/样式」11 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "kind": "note",

@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "YV5B0 · plove 汉化整合",
  "description": "底部小白条变成电量条：主屏幕、App、锁屏常显，按电量填充并自动变色（50%以上绿、21-50%橙、20%以下红，充电绿、低电量模式黄），长度/厚度/百分比/充电动画可调。",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "longueur",

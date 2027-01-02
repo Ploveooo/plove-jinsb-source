@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "在控制中心一键开关定位服务。",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "key": "place",

@@ -4,7 +4,7 @@
  "version": "1.4-plove2",
  "author": "John Herry · plove 汉化整合",
  "description": "清除 Dynamic Island 的所有黑色背景、玻璃、阴影和覆盖层（包括录屏时）；可选完全隐藏动态岛。（⚠️与同类灵动岛外观插件勿同时启用，叠开会互相盖掉；推荐组合：玻璃灵动岛+灵动岛通知）",
- "section": "灵动岛",
+ "section": "🏝️灵动岛",
  "prefs": [
   {
    "key": "enabled",

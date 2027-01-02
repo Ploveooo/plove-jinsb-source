@@ -4,7 +4,7 @@
  "version": "1.15-plove1",
  "author": "Alaaaya · plove 汉化整合",
  "description": "在 Dock 中放入更多应用，支持多种形状与外观，可滑动和动画。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "enabled",

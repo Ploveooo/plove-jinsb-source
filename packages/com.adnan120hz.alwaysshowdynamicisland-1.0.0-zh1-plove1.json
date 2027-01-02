@@ -4,7 +4,7 @@
  "version": "1.0.0-zh1-plove1",
  "author": "Adnan · plove 汉化整合",
  "description": "在灵动岛位置常显纯黑药丸，黑色不透明度可调。注入前先注销主屏幕（Respring）。（与灵动岛自定义图片同类，勿同时启用）",
- "section": "灵动岛",
+ "section": "🏝️灵动岛",
  "prefs": [
   {
    "default": 100,

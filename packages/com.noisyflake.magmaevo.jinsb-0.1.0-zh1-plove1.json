@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "NoisyFlake、Nnnnnnn274 · 007over汉化 · plove 汉化整合",
  "description": "为控制中心模块、控件、连接开关和滑杆换主题色，实验性移植，面向 iOS 27.0.1。（同类「控制中心样式」9 选 1，勿同时启用）⚠️实验性。",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "key": "moduleTint",

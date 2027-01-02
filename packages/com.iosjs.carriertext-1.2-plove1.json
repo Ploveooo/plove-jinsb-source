@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "iosjs · plove 汉化整合",
  "description": "把状态栏运营商文字换成你自己写的字，设置里随时改。（同类「运营商文字」3 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "kind": "note",

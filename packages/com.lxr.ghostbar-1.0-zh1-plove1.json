@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "lxreeeeeeeeenz · 007over汉化 · plove 汉化整合",
  "description": "选择性隐藏状态栏中的单个元素。（同类「状态栏元素隐藏」8 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "hideWifi",

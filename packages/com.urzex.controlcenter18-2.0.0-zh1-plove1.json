@@ -4,7 +4,7 @@
  "version": "2.0.0-zh1-plove1",
  "author": "urzex-cool · iOS 18 Control Center for jinsb · 007over汉化 · plove 汉化整合",
  "description": "在 iOS 27.0–27.2.x 上呈现 iOS 18 风格控制中心，带毛玻璃模糊、扁平磁贴、圆形按钮及亮度音量胶囊，两页可翻页。（同类「控制中心样式」9 选 1，勿同时启用）",
- "section": "控制中心",
+ "section": "🎛️控制中心",
  "prefs": [
   {
    "key": "style",

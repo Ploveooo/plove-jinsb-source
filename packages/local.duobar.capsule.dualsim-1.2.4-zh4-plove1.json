@@ -4,7 +4,7 @@
  "version": "1.2.4-zh4-plove1",
  "author": "Lober26 · 007over汉化 · plove 汉化整合",
  "description": "★推荐 · 在状态栏胶囊中显示电量、双卡信号和 Wi-Fi 或蜂窝网络类型。分层图像缓存、自动跳过隐藏状态栏与低开销 1s 刷新，支持紧跟灵动岛 / 右侧居中 / 靠右对齐、副卡蜂窝数据识别与低电量模式黄环。启用前请关闭原版 DuoBar Ring 和 Capsule。（007over 优化版：适配国内 5Gᴬ 显示；与 VPNIndicator 联动，VPN 连接时网络文字/Wi-Fi 图标同步变绿。）（同类「DuoBar 状态栏」6 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "dualSIM",

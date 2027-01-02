@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "时钟旁自定义文字或表情符号，状态栏渐变色，信号条可换爱心、星星或圆点。（与运营商文字自定义、彩虹状态栏同类，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "text",

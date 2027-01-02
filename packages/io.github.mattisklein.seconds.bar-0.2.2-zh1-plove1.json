@@ -4,7 +4,7 @@
  "version": "0.2.2-zh1-plove1",
  "author": "mattisklein · 007over汉化 · plove 汉化整合",
  "description": "点按左上角时钟，秒数以原字体滑入旁边，相邻图标按需让位；再点一次恢复原显示。（同类「状态栏时钟日期」7 选 1，勿同时启用）",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "kind": "switch",

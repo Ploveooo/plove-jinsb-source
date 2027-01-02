@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "锁屏后屏幕变黑，只显示时间、日期、电量、正在播放的歌曲和错过通知的应用，停留几秒或常亮。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "mode",

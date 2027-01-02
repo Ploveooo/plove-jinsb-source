@@ -4,7 +4,7 @@
  "version": "1.4-plove3",
  "author": "YV5B0 · plove 汉化整合",
  "description": "程序坞里的 App 收到通知时图标会跳动，直到你打开它（也可设定跳 5 次/10 次后停）。",
- "section": "Dock",
+ "section": "🧲Dock",
  "prefs": [
   {
    "key": "arret",

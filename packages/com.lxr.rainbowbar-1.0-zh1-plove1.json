@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "lxreeeeeeeeenz · plove 汉化整合",
  "description": "状态栏所有元素以平滑的 HSB 色相循环变色。",
- "section": "状态栏",
+ "section": "📶状态栏",
  "prefs": [
   {
    "key": "speed",
