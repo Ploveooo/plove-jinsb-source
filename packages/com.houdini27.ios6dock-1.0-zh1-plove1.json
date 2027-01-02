@@ -3,7 +3,7 @@
  "name": "经典玻璃Dock",
  "version": "1.0-zh1-plove1",
  "author": "Houdini27 · 007over汉化 · plove 汉化整合",
- "description": "⚠️实验性 · iOS 6 风格玻璃面板 Dock。同类 Dock 插件勿同时启用。",
+ "description": "iOS 6 风格玻璃面板 Dock。同类 Dock 插件勿同时启用。⚠️实验性。",
  "section": "Dock",
  "prefs": [
   {

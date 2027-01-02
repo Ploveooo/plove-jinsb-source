@@ -4,7 +4,7 @@
  "version": "1.0.6-zh1-plove1",
  "author": "ZYN · 007over汉化 · plove 汉化整合",
  "description": "在 iOS 27 上禁用灵动岛实时活动和展开弹窗，直到下次注销主屏幕（Respring）后恢复。原名 NoIslandActivities。",
- "section": "美化",
+ "section": "灵动岛",
  "prefs": [
   {
    "key": "hideWindow",
