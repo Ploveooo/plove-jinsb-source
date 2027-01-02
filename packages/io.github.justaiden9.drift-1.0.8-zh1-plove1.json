@@ -3,8 +3,8 @@
  "name": "动态壁纸",
  "version": "1.0.8-zh1-plove1",
  "author": "Aiden · 007over汉化 · plove 汉化整合",
- "description": "⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。",
- "section": "美化",
+ "description": "为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。⚠️注意。",
+ "section": "锁屏",
  "prefs": [
   {
    "key": "smartPause",

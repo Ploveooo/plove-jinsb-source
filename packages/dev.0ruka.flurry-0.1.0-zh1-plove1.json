@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · plove 汉化整合",
  "description": "在屏幕上落下雪花、细雨、樱花、萤火虫或烟火，全程交由 Core Animation 渲染，支持背景显示、风向、大小、速度与自定义颜色。",
- "section": "界面",
+ "section": "主屏幕",
  "prefs": [
   {
    "kind": "note",

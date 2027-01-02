@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Licht · 007over汉化 · plove 汉化整合",
  "description": "⚠️你的 Apple Watch 即使在你没看手机时也能解锁 iPhone。NoFace 会在 iOS 向手表确认期间保持上滑待定。需要带面容 ID 的 iPhone 并开启 Apple Watch 解锁。",
- "section": "美化",
+ "section": "锁屏",
  "prefs": [
   {
    "kind": "note",

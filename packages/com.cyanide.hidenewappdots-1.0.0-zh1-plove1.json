@@ -3,7 +3,7 @@
  "name": "隐藏新应用蓝点",
  "version": "1.0.0-zh1-plove1",
  "author": "Cyanide · 007over汉化 · plove 汉化整合",
- "description": "⚠️注意 · 隐藏新安装或刚更新应用旁边的蓝色圆点。",
+ "description": "隐藏新安装或刚更新应用旁边的蓝色圆点。⚠️注意。",
  "section": "主屏幕",
  "prefs": [
   {
