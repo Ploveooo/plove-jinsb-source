@@ -106,27 +106,6 @@
       "sha256": "ac2860688fe554d4f2ce63351eff5833d2d60eebaf3ff62676a500c00eddf9e2"
     },
     {
-      "id": "com.mingzi.dockfade",
-      "name": "Dock背景淡化",
-      "version": "1.0-zh1-plove1",
-      "author": "mingzi、mingzi88066 · 007over汉化 · plove 汉化整合",
-      "description": "调节 Dock 背景浓度：0 = 完全透明，100 = 保持原样。同类 Dock 透明背景插件勿同时启用。",
-      "section": "Dock",
-      "only": "bar",
-      "file": "packages/com.mingzi.dockfade-1.0-zh1-plove1.json",
-      "sha256": "84f5b7c0781caf71f8b362bbe44444b464c44781cff8afa6045971f6be0e4bd1"
-    },
-    {
-      "id": "com.houdini27.dockcustomizer",
-      "name": "Dock背景调节",
-      "version": "1.0-zh1-plove1",
-      "author": "Houdini27 · 007over汉化 · plove 汉化整合",
-      "description": "⚠️实验性 · 调节 Dock 背景模糊/不透明度和圆角。同类 Dock 背景插件勿同时启用。",
-      "section": "Dock",
-      "file": "packages/com.houdini27.dockcustomizer-1.0-zh1-plove1.json",
-      "sha256": "ada90886c593567f41b129ea13387999c07940946719fc56ad9e08004bcddf05"
-    },
-    {
       "id": "aoiw.dockalpha",
       "name": "Dock透明度",
       "version": "1.1-zh1-plove1",
@@ -474,16 +453,6 @@
       "section": "锁屏",
       "file": "packages/com.johnherry.vivostyle-1.2-plove1.json",
       "sha256": "641dddd3d6f756a065cf93210bc87d7e5d77bac02afcc62fe8ec04d26623f63a"
-    },
-    {
-      "id": "com.nahtedetihw.closeall",
-      "name": "一键关闭全部应用",
-      "version": "1.1.6-zh1-plove1",
-      "author": "ETHN (nahtedetihw) · port for jinsb、urzex-cool · 007over汉化 · plove 汉化整合",
-      "description": "在多任务切换器右上角添加关闭按钮一键关闭全部应用，下滑卡片锁定可保留不关。（同类「一键关闭全部」4 选 1，勿同时启用）",
-      "section": "多任务",
-      "file": "packages/com.nahtedetihw.closeall-1.1.6-zh1-plove1.json",
-      "sha256": "48c31855541e58641ff213500f3c733975de5470070d876ff15f010a8b62809f"
     },
     {
       "id": "fr.yv5b0.toutfermer",
@@ -885,16 +854,6 @@
       "sha256": "4472e703f509e934deec6c280565c6ed8d07571d12c552a00bb2afb7e8746799"
     },
     {
-      "id": "com.ting.appdata-zh",
-      "name": "应用数据管理",
-      "version": "1.2.7-zh1-plove1",
-      "author": "ZYN、ting · 007over汉化 · plove 汉化整合",
-      "description": "⚠️注意 · AppData 中文版（原作 ZYN）：长按应用图标弹出管理面板，可更新角标、清除数据、重置权限、卸载，查看版本、容器与 App 群组。（与 ZYN 版「AppData 应用数据」功能相同，二选一）",
-      "section": "系统",
-      "file": "packages/com.ting.appdata-zh-1.2.7-zh1-plove1.json",
-      "sha256": "d31b233f31c2fa32bf0b97954d06a47f8a4c46b247ed7b55c29db122a15d9fa4"
-    },
-    {
       "id": "com.bs.appdatapanel",
       "name": "应用数据面板",
       "version": "1.0.0-zh2-plove1",
@@ -1286,16 +1245,6 @@
       "only": "bar",
       "file": "packages/com.jzmxl.endlessdock-1.0-zh2-plove1.json",
       "sha256": "2f93a31ae52b216b0040f728a1f7eb32121d7e170f046cbfb7f27eaca3f9c544"
-    },
-    {
-      "id": "com.lxrenz.legacycc",
-      "name": "旧版毛玻璃控制中心",
-      "version": "1.7-zh1-plove1",
-      "author": "lxrenz、lxreeeeeeeeenz · 007over汉化 · plove 汉化整合",
-      "description": "关闭 Solarium（液态玻璃）时，呈现 iOS 18 风格深色半透明控制中心。同类控制中心样式勿同时启用。",
-      "section": "控制中心",
-      "file": "packages/com.lxrenz.legacycc-1.7-zh1-plove1.json",
-      "sha256": "4b820035c4a2643436cd6569040acf9b9da222e255a112cc2be2f08c634f0d10"
     },
     {
       "id": "com.mingzi.jinsb.youdao",
@@ -2043,16 +1992,6 @@
       "section": "系统",
       "file": "packages/eu.midkin.smartvolumecontrol3.jinsb-0.1.0-zh1-plove1.json",
       "sha256": "8789bba3a9d4adaaad222b7d7d7612d1ddea6b24b68dc52d027a9b6bff981567"
-    },
-    {
-      "id": "com.jxyytf.volumebar",
-      "name": "音量条美化",
-      "version": "1.0-plove1",
-      "author": "jxyytf · plove 汉化整合",
-      "description": "自定义 iOS 音量条的颜色、形状和位置，仍可正常拖动。（与音量 HUD 美化同类，勿同时启用）",
-      "section": "系统",
-      "file": "packages/com.jxyytf.volumebar-1.0-plove1.json",
-      "sha256": "324ef26de5e7e5ba97324dd1c99538468be71aebfa1e813cbdd7c4abbf32d443"
     },
     {
       "id": "dev.0ruka.skipbuttons",
