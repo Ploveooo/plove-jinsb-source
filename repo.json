@@ -182,12 +182,12 @@
     {
       "id": "com.ting.live2dpet",
       "name": "Live2D透明桌宠",
-      "version": "0.4.2-zh1-plove1",
+      "version": "0.5.2-zh1-plove2",
       "author": "ting · 007over汉化 · plove 汉化整合",
       "description": "将 anon.zip、soyo.zip 放在 jinsb/live2d。常驻模式请点主屏幕的选档按钮。预载另一位后，可选官方剧本或 41 篇自订 AI 语音短剧。",
       "section": "娱乐",
-      "file": "packages/com.ting.live2dpet-0.4.2-zh1-plove1.json",
-      "sha256": "f521237faedc2e67dab5ab6ddfccf31ccc919403e5d5fc5acb3f28c1fd4726f3"
+      "file": "packages/com.ting.live2dpet-0.5.2-zh1-plove2.json",
+      "sha256": "252a8becefc1efc606c21c0697dca640e7d67a5e6e07c0998964a1e8c1cdaf70"
     },
     {
       "id": "cn.metalhud.jinsb",
@@ -219,6 +219,16 @@
       "app": "com.tencent.mqq",
       "file": "packages/com.ajie.cask3.qq-1.0.6-zh1-plove1.json",
       "sha256": "4dd0dbb668b3eda7790b7a520290a7dcda7239c47ca6af0564fd8efbd92599f9"
+    },
+    {
+      "id": "my.source.qqmusiclyrics",
+      "name": "QQ音乐歌词源",
+      "version": "0.5.0-plove1",
+      "author": "QQ127 · plove 汉化整合",
+      "description": "探测版：注入 QQ 音乐播放歌曲，把当前歌词写进 jinsb 日志，供灵动岛歌词后续使用，本身不显示。",
+      "section": "灵动岛",
+      "file": "packages/my.source.qqmusiclyrics-0.5.0-plove1.json",
+      "sha256": "1e8dc3395beca79e6aa88e8b6536265911428b83a03564f71763297b383ca9f4"
     },
     {
       "id": "com.ajie.cask3.qqmusic",
@@ -267,13 +277,13 @@
     {
       "id": "com.bytevalley.spotify.lyrics",
       "name": "Spotify歌词增强",
-      "version": "0.0.7-js.3-plove1",
+      "version": "0.0.7-js.9-plove2",
       "author": "ByteValley · plove 汉化整合",
       "description": "从 QQ 音乐、网易云、酷狗、LRCLIB 匹配同步歌词，显示在锁屏、控制中心的播放信息或通知里。支持多语言翻译、简繁转换，以及粤语（粤拼）、闽南语（台罗）发音。",
       "section": "海外App",
       "app": "com.spotify.client",
-      "file": "packages/com.bytevalley.spotify.lyrics-0.0.7-js.3-plove1.json",
-      "sha256": "ee331256003306b45a0c61b6616f5a9aed046df0103dfcdedecc74cb667614f9"
+      "file": "packages/com.bytevalley.spotify.lyrics-0.0.7-js.9-plove2.json",
+      "sha256": "9bf60c68f84c08e023c5041acabc617a6a241978448d28cb7e999409f1ae5f76"
     },
     {
       "id": "com.mrp0tat00.cask3.telegram",
@@ -896,12 +906,12 @@
     {
       "id": "dev.0ruka.chroma",
       "name": "彩色边缘流光",
-      "version": "0.1.2-plove1",
+      "version": "0.1.3-zh1-plove2",
       "author": "Jamie · 007over汉化 · plove 汉化整合",
       "description": "让屏幕边缘与底部小白条流动彩色渐变，支持自定义配色、宽度、内缩、柔光与独立速度。",
       "section": "界面",
-      "file": "packages/dev.0ruka.chroma-0.1.2-plove1.json",
-      "sha256": "e75c80ae93b56cbd0cbbfd7be7074d413597a37004898ce06292423c49bee938"
+      "file": "packages/dev.0ruka.chroma-0.1.3-zh1-plove2.json",
+      "sha256": "0fbde288b6b8dff5d09086eeb99e5120c2ab94ef8dbfd89b92aa60e6dd76a86b"
     },
     {
       "id": "com.lxr.rainbowbar",
@@ -1058,12 +1068,12 @@
     {
       "id": "com.tweakhay.chatheads",
       "name": "悬浮聊天窗口",
-      "version": "1.8.7-plove1",
+      "version": "1.8.19-plove2",
       "author": "Trần Hữu Long · plove 汉化整合",
       "description": "一个悬浮在所有 App 之上的应用气泡。点击气泡打开悬浮窗，列出设备上的所有 App；选中某个 App 后以聊天头像式悬浮窗打开（四角圆角、拖角可改大小、可横屏、可用实体键盘输入并自动避开键盘）。",
       "section": "手势",
-      "file": "packages/com.tweakhay.chatheads-1.8.7-plove1.json",
-      "sha256": "b599f7ff81becd382e507fd0984b324c35896fcb3d34e5122574cb82c57e20ba"
+      "file": "packages/com.tweakhay.chatheads-1.8.19-plove2.json",
+      "sha256": "0cf675fcfb0a079e1be45a0e9548aed8044238fcb790a72f8055f1aa359d5097"
     },
     {
       "id": "com.bs.activador",
@@ -1204,12 +1214,12 @@
     {
       "id": "com.bs.ccrapido",
       "name": "控制中心快速关闭",
-      "version": "1.0.0-zh1-plove1",
+      "version": "1.3.0-zh1-plove2",
       "author": "BS · 007over汉化 · plove 汉化整合",
       "description": "在控制中心展开菜单里选完 Wi-Fi 网络或蓝牙设备后自动关闭控制中心；在控制中心内长按也可关闭。灵感来自 ichitaso 的 QuickCC，代码为新写。GPL-3.0。",
       "section": "控制中心",
-      "file": "packages/com.bs.ccrapido-1.0.0-zh1-plove1.json",
-      "sha256": "128512626a7803165416839f7376bba71b5f90dfec9740a8d664943258dee4db"
+      "file": "packages/com.bs.ccrapido-1.3.0-zh1-plove2.json",
+      "sha256": "37ee2827c1b933b8a70795abf88c3f675d5f96f21a722a658049dbb1ec2e7590"
     },
     {
       "id": "com.adnan120hz.ccblurrestore",
@@ -1298,12 +1308,12 @@
     {
       "id": "dev.0ruka.goose",
       "name": "桌面大鹅",
-      "version": "0.1.0-zh1-plove1",
+      "version": "0.1.2-zh1-plove2",
       "author": "Jamie · plove 汉化整合",
       "description": "让几只爱闹事的大鹅在主屏幕与 App 上闲逛，会歪头张望、偶尔暴冲、大叫 HONK、留下泥巴脚印，还会叼小纸条出来。完全不挡触控。",
       "section": "娱乐",
-      "file": "packages/dev.0ruka.goose-0.1.0-zh1-plove1.json",
-      "sha256": "ce4ed9b804fc6c39f06372adba7f6f33da9534d4b9718f93d51d555fab73e53e"
+      "file": "packages/dev.0ruka.goose-0.1.2-zh1-plove2.json",
+      "sha256": "60ed2cc695972282fd0755aefa9614ee3dbbf428c9160ade56e86a684348789d"
     },
     {
       "id": "com.skylo.sproutling",
@@ -1447,14 +1457,24 @@
       "sha256": "a28492b13cf987338d79b371d9e4704fcefd55ae925cd428fd44f5b3afd6529d"
     },
     {
+      "id": "com.adnan120hz.alwaysshowdynamicisland",
+      "name": "灵动岛常显",
+      "version": "1.0.0-zh1-plove1",
+      "author": "Adnan · plove 汉化整合",
+      "description": "在灵动岛位置常显纯黑药丸，黑色不透明度可调。注入前先注销主屏幕（Respring）。（与灵动岛自定义图片同类，勿同时启用）",
+      "section": "灵动岛",
+      "file": "packages/com.adnan120hz.alwaysshowdynamicisland-1.0.0-zh1-plove1.json",
+      "sha256": "6bc287d433e25c18ae3624bc8a5f182e02f458eecfadbc0afe8a99ac1353ed82"
+    },
+    {
       "id": "my.source.islandlyrics",
       "name": "灵动岛歌词",
-      "version": "0.20.0-plove1",
+      "version": "0.46.0-plove2",
       "author": "QQ127 · plove 汉化整合",
-      "description": "系统级灵动岛歌词 0.20.0：液态玻璃改为参考图的清晰玻璃风格，保留原黑色灵动岛、只让扩展区域变玻璃；增加风格/透明度设置。",
+      "description": "系统级灵动岛歌词：歌词显示在灵动岛，液态玻璃风格/透明度、外圈进度、歌词与外圈颜色可调。配合网易云/QQ音乐歌词源使用。",
       "section": "灵动岛",
-      "file": "packages/my.source.islandlyrics-0.20.0-plove1.json",
-      "sha256": "43de70ea572709f81b31cdc71e1490a31c569f1a838292ecd35c3eb9482d669c"
+      "file": "packages/my.source.islandlyrics-0.46.0-plove2.json",
+      "sha256": "c1d3c638b12f1ab10058ec17229de6fda0aa3a19fcd07b19f4ebf9ac07fd1f1a"
     },
     {
       "id": "com.hann.glassisland",
@@ -1566,6 +1586,16 @@
       "only": "bar",
       "file": "packages/pink.rin.batterygif-1.0.0-plove1.json",
       "sha256": "b29514300e9a951b4dbe0b6b5b32aaac8286a2624335d44544f45884905c1f69"
+    },
+    {
+      "id": "fr.yv5b0.barrebatterie",
+      "name": "电池条",
+      "version": "1.2-plove1",
+      "author": "YV5B0 · plove 汉化整合",
+      "description": "底部小白条变成电量条：主屏幕、App、锁屏常显，按电量填充并自动变色（50%以上绿、21-50%橙、20%以下红，充电绿、低电量模式黄），长度/厚度/百分比/充电动画可调。",
+      "section": "界面",
+      "file": "packages/fr.yv5b0.barrebatterie-1.2-plove1.json",
+      "sha256": "a084828e93fc2745e46ba8665d1ac4d21c6b66c5d1fc8976a2652f31e5c51916"
     },
     {
       "id": "com.bvn.jinsb.batterydetails",
@@ -1692,6 +1722,16 @@
       "sha256": "199f7ae6745b4fbe3a300971c7b63da8414057e70f5f1ed0c0b500bef81af70c"
     },
     {
+      "id": "my.source.neteaselyrics",
+      "name": "网易云歌词源",
+      "version": "0.1.0-plove1",
+      "author": "QQ127 · plove 汉化整合",
+      "description": "探测版：注入网易云音乐播放歌曲，把当前歌词写进 jinsb 日志，供灵动岛歌词后续使用，本身不显示。",
+      "section": "灵动岛",
+      "file": "packages/my.source.neteaselyrics-0.1.0-plove1.json",
+      "sha256": "8c1513d38c21fe3cae5121739252ed288dd5fbad8d8769de558326c3b42d8aa5"
+    },
+    {
       "id": "com.ajie.cask3.netease",
       "name": "网易云滚动动画",
       "version": "1.0.6-plove1",
@@ -1705,13 +1745,13 @@
     {
       "id": "com.leslie.nethudplus",
       "name": "网速样式增强",
-      "version": "1.1-plove1",
+      "version": "1.2-plove2",
       "author": "Leslie & Muse · plove 汉化整合",
       "description": "给内置 NetHUD 网速加上下行单独颜色、左右/上下位置、字号、粗细、透明度和背景。需先开启内置 NetHUD。（同类「网速 NetHUD」4 选 1，勿同时启用）",
       "section": "状态栏",
       "only": "bar",
-      "file": "packages/com.leslie.nethudplus-1.1-plove1.json",
-      "sha256": "93fa22f07423aeb8226f644af848efce1917e9056d92304a33fba7961336e9ab"
+      "file": "packages/com.leslie.nethudplus-1.2-plove2.json",
+      "sha256": "9480686d7ee7810473691f295a8d74a8694cff110aaf77ec19db457b51edf2f9"
     },
     {
       "id": "com.ajie.cask3.meituan",
@@ -1851,12 +1891,12 @@
     {
       "id": "io.github.justaiden9.bloom",
       "name": "通知光晕花开",
-      "version": "2.1.1-zh1-plove1",
+      "version": "2.1.2-zh1-plove2",
       "author": "Aiden · 007over汉化 · plove 汉化整合",
       "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。",
       "section": "锁屏",
-      "file": "packages/io.github.justaiden9.bloom-2.1.1-zh1-plove1.json",
-      "sha256": "e294687a4ee554ae9b94391a209816beaeb7e3c0bb1513ca1a5773b3bd1838b1"
+      "file": "packages/io.github.justaiden9.bloom-2.1.2-zh1-plove2.json",
+      "sha256": "16cbdab7c2c26f63f4ad5b10f27ce442b15427454c8b759735dd13454e2568e9"
     },
     {
       "id": "com.adnan120hz.notificationfrosted",
