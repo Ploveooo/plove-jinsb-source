@@ -4,7 +4,7 @@
  "version": "1.0.5-plove1",
  "author": "ZYN · plove 汉化整合",
  "description": "彻底阻止从第 1 页滑入 Today View（包括快速连续滑动），不影响键盘或主屏手势。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "blockHomeScreen",

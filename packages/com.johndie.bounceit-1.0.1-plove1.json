@@ -4,7 +4,7 @@
  "version": "1.0.1-plove1",
  "author": "Jake James, Jond_ie · plove 汉化整合",
  "description": "打开和关闭应用时图标弹跳。可调弹跳幅度。原作 Jake James。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "damping",

@@ -4,7 +4,7 @@
  "version": "1.3-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "锁屏后方放一个动态网页或 HTML 动画：用内置动画，或填任意网址。显示在壁纸之上、时钟和通知之下。（与锁屏视频壁纸同位置，勿同时启用）",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "source",

@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "通知让锁屏像 Apple Watch 一样亮起：大图标或发件人头像、名称，以及应用颜色的光晕。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "seconds",

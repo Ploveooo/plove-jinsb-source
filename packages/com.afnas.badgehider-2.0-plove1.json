@@ -4,7 +4,7 @@
  "version": "2.0-plove1",
  "author": "Afnas · plove 汉化整合",
  "description": "带数字的玻璃角标，也可以隐藏角标。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "default": false,

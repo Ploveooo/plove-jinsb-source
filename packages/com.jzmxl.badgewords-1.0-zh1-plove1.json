@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "jzmxl · 007over汉化 · plove 汉化整合",
  "description": "把红色数字角标换成文字：图标下方名称变成「3 封邮件」这类说法，可按 App 自定义量词。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "style",

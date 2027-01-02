@@ -4,7 +4,7 @@
  "version": "1.0.10-zh1-plove1",
  "author": "AniTime 1.0.3 (Havoc) · port for jinsb、urzex-cool · 007over汉化 · plove 汉化整合",
  "description": "在 iOS 27.0–27.2.x 锁屏上用 AniTime 动漫少女数字精灵覆盖原系统时间，保留日期。（同类「锁屏时钟」16 选 1，勿同时启用）",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "style",

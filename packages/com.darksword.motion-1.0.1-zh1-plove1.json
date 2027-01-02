@@ -4,7 +4,7 @@
  "version": "1.0.1-zh1-plove1",
  "author": "Johnny Corbett、Joel Einbinder、Ashwin Narayanan（jinsb 移植）· 007over汉化 · plove 汉化整合",
  "description": "让主屏幕图标持续动起来：旋转、缩放、倾斜、翻转、跳跃、透明和纵横波浪。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "rotation",

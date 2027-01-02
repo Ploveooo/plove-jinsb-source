@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · 007over汉化 · plove 汉化整合",
  "description": "插上充电器时播放全屏电量动画（液体、圆环、脉冲三种风格），结束后自动淡出。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "kind": "note",

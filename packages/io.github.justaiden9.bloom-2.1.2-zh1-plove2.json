@@ -4,7 +4,7 @@
  "version": "2.1.2-zh1-plove2",
  "author": "Aiden · 007over汉化 · plove 汉化整合",
  "description": "每条通知到达时，摄像头周围出现半透明气泡、展开花瓣或光晕。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "preview",

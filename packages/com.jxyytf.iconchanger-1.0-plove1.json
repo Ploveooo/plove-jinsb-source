@@ -4,7 +4,7 @@
  "version": "1.0-plove1",
  "author": "jxyytf · plove 汉化整合",
  "description": "任意照片做应用图标：长按应用，点「更换图标」选照片即可，不用填包名，恢复原图标也在同一菜单。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "menu",

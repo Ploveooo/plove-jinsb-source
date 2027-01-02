@@ -4,7 +4,7 @@
  "version": "1.0.7-plove1",
  "author": "Adnan (adnan120hz) · plove 汉化整合",
  "description": "关闭 Solarium（液态玻璃）后，App 资源库的搜索栏和分类卡片变成深色毛玻璃，不再是纯白。图标不受影响。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "default": 40,

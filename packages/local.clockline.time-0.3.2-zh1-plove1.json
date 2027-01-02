@@ -4,7 +4,7 @@
  "version": "0.3.2-zh1-plove1",
  "author": "skoobertsigma · 007over汉化 · plove 汉化整合",
  "description": "八款原创液态玻璃锁屏时钟字体，含手写连笔数字的「签名」；可调高度，也可从十款 iPhone 字体里选。同类锁屏时钟勿同时启用。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "face",

@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Hann · 007over汉化 · plove 汉化整合",
  "description": "在 iOS 27.0–27.2.1 上去除主屏幕液态玻璃悬浮控件的深色黑边（未聚焦边框）。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "default": 0,

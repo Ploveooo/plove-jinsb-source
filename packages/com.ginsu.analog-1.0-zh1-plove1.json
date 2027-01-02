@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Ginsu、jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "在锁屏上用模拟表盘时钟替代数字时钟。（同类「锁屏时钟」16 选 1，勿同时启用）",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "show",

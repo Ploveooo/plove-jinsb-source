@@ -4,7 +4,7 @@
  "version": "1.2-plove1",
  "author": "John Herry · plove 汉化整合",
  "description": "vivo OriginOS 风格锁屏壁纸：倾斜手机切换照片（Flip Card）带过渡效果，或循环播放背景视频。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "enabled",

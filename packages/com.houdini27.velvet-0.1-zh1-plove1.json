@@ -4,7 +4,7 @@
  "version": "0.1-zh1-plove1",
  "author": "Houdini27 · 007over汉化 · plove 汉化整合",
  "description": "Velvet 风格通知：横幅大圆角、图标色背景、描边和发光效果。同类通知样式勿同时启用。⚠️实验性。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "cornerRadius",

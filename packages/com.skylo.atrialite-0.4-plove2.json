@@ -4,7 +4,7 @@
  "version": "0.4-plove2",
  "author": "Skylo · plove 汉化整合",
  "description": "无延迟的主屏幕布局：列、行、图标大小、边距、Dock、标签和带天气的问候语。灵感来自 Atria。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "kind": "note",

@@ -4,7 +4,7 @@
  "version": "0.1.1-zh1-plove1",
  "author": "NoisyFlake, belubruh123、Nnnnnnn274 · 007over汉化 · plove 汉化整合",
  "description": "自定义通知的颜色、圆角、边框、发光与强调条纹，是适配 iOS 27.0.1 的实验性移植。（同类「通知样式」5 选 1，勿同时启用）⚠️实验性。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "tint",

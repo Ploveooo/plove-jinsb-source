@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · plove 汉化整合",
  "description": "收到通知横幅或锁屏通知时，沿屏幕圆角边缘跑出该 App 图标主题色的流光特效（致敬 3Edgy5Me）。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "kind": "note",

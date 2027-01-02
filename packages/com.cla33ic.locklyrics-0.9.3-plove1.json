@@ -4,7 +4,7 @@
  "version": "0.9.3-plove1",
  "author": "cla33ic · plove 汉化整合",
  "description": "测试版：在锁屏逐行同步显示当前歌曲歌词。0.9.2 已在 iPhone 16 / iOS 27.2.1 + Spotify 验证；0.9.3 发布前未真机测试。来源：cla33ic 源（GitHub）。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "lrclib",

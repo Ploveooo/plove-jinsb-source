@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · 007over汉化 · plove 汉化整合",
  "description": "致敬 Mitsuha：播放音乐时在锁屏底部显示按专辑封面配色的半透明波浪。按播放状态摆动，不会分析声音。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "kind": "note",

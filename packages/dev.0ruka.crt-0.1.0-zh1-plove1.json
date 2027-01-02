@@ -4,7 +4,7 @@
  "version": "0.1.0-zh1-plove1",
  "author": "Jamie · plove 汉化整合",
  "description": "解锁屏幕时播放老电视开机般的 CRT、虹膜、布幕、百叶窗或噪声转场特效（致敬 TVLock）。所有动画皆交由系统渲染，不残留画面且触控完全穿透。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "kind": "note",

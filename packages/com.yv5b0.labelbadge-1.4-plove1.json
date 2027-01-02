@@ -4,7 +4,7 @@
  "version": "1.4-plove1",
  "author": "YV5B0 · plove 汉化整合",
  "description": "把角标换成图标下方的彩色标签（如「3 条消息」）、无名小横条，或应用名旁的彩色圆点。灵感来自 CozyBadges（NoisyFlake）。（与圆点角标、角标文字化同类，勿同时启用）",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "style",

@@ -4,7 +4,7 @@
  "version": "0.1.22-plove1",
  "author": "Strezzy · plove 汉化整合",
  "description": "通知角标带应用颜色光晕和弹跳效果（橡胶、拉扯、卡通混乱），弹跳高度与光晕强度可调。（与圆点角标、标签角标同类，勿同时启用）",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "newOnly",

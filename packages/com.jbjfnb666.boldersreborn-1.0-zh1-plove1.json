@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "更大无边框文件夹：隐藏背景、零圆角、更宽展开视图、可调行列槽位和大标题。（同类「文件夹样式」10 选 1，勿同时启用）",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "enabled",

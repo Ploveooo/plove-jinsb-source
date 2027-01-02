@@ -4,7 +4,7 @@
  "version": "0.2.1-zh1-plove1",
  "author": "mattisklein · 007over汉化 · plove 汉化整合",
  "description": "在 App 图标上上滑，弹出液态玻璃卡片：App 详情、存储占用，以及打开、分享、复制等操作。同类插件勿同时启用。⚠️注意。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "kind": "note",

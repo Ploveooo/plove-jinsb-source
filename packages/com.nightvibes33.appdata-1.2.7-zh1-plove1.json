@@ -4,7 +4,7 @@
  "version": "1.2.7-zh1-plove1",
  "author": "ZYN · 007over汉化 · plove 汉化整合",
  "description": "iOS 27 液态玻璃版 AppData：长按 App 图标打开 UIGlassEffect 浮动面板（无模糊），可清角标、清数据、重置权限、卸载 App，并查看版本、URL Scheme、权限、容器和 App Group。与源里「应用数据面板」同类，二选一。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "theme",

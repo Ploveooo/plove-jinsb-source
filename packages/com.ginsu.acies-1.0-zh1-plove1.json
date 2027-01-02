@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "Ginsu、jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "全新锁屏媒体播放器，在独立卡片上显示封面、标题、艺人、进度与播放控制。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "showArtwork",

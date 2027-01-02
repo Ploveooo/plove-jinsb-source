@@ -4,7 +4,7 @@
  "version": "1.0.3-zh1-plove1",
  "author": "Jond_ie · plove 汉化整合",
  "description": "把应用图标裁成圆形、水滴、饼干等九种安卓形状。文件夹和小组件保持不变。（同类「图标形状/圆角」7 选 1，勿同时启用）",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "shape",

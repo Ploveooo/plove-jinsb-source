@@ -4,7 +4,7 @@
  "version": "1.0",
  "author": "plove（基于 34306 的 LabelFade）",
  "description": "调节主屏幕图标下方名称的透明度，可以完全隐藏。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "opacity",

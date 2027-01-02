@@ -4,7 +4,7 @@
  "version": "1.0.0-plove1",
  "author": "樂樂觀 · plove 汉化整合",
  "description": "纯本地、零联网：按关键词/App 静音营销通知，锁屏时自动隐藏指定 App 或验证码/资金类敏感通知预览；支持仅记录日志的试运行模式，白名单 App 永远放行。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "enableFilter",

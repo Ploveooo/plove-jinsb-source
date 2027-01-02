@@ -4,7 +4,7 @@
  "version": "0.1.11-plove1",
  "author": "Strezzy · plove 汉化整合",
  "description": "主屏幕季节粒子（雪、树叶、樱花、余烬、萤火虫），可堆积在图标上并逐渐消失。实验性。（与粒子飘落同类，勿同时启用）",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "effect",

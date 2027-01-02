@@ -4,7 +4,7 @@
  "version": "1.2.2-plove1",
  "author": "YV5B0 · plove 汉化整合",
  "description": "天气、时间、日期和电量并排显示在锁屏、主屏幕或两者，支持 17 种语言（含简体中文）。城市名只发送到 Open-Meteo.com 获取天气。来源：YV5B0 源（GitHub）。",
- "section": "锁屏",
+ "section": "🔒锁屏",
  "prefs": [
   {
    "key": "ou",

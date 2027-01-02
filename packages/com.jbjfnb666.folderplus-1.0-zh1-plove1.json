@@ -4,7 +4,7 @@
  "version": "1.0-zh1-plove1",
  "author": "jbjfnb666 · 007over汉化 · plove 汉化整合",
  "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "enabled",

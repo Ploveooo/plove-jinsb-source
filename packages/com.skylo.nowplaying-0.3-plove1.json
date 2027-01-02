@@ -4,7 +4,7 @@
  "version": "0.3-plove1",
  "author": "Skylo · plove 汉化整合",
  "description": "主屏幕第一页底部显示正在播放的歌曲：封面、歌名、歌手、时间和控制按钮。",
- "section": "主屏幕",
+ "section": "🏠主屏幕",
  "prefs": [
   {
    "key": "stay",
