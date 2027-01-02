@@ -397,12 +397,12 @@
     {
       "id": "com.jxyytf.zeppelin",
       "name": "Zeppelin重生",
-      "version": "1.1-plove1",
+      "version": "1.2-plove1",
       "author": "jxyytf · plove 汉化整合",
       "description": "时钟旁自定义文字或表情符号，状态栏渐变色，信号条可换爱心、星星或圆点。（与运营商文字自定义、彩虹状态栏同类，勿同时启用）",
       "section": "状态栏",
-      "file": "packages/com.jxyytf.zeppelin-1.1-plove1.json",
-      "sha256": "3488ba54d217a343e2d897b1b9c83b0965eed8daa6797d397cb75a9d00848f59"
+      "file": "packages/com.jxyytf.zeppelin-1.2-plove1.json",
+      "sha256": "83681f3e72366816f01125f5207b971368d31bccec64607deca02ff5eb7493d0"
     },
     {
       "id": "com.lober26.controlcenter27",
@@ -1192,6 +1192,16 @@
       "sha256": "89b0ffe25a3a455b51788ee1df809ab56a64c04839ed6bff186b4742fa6b165a"
     },
     {
+      "id": "com.jxyytf.locationtoggle",
+      "name": "控制中心定位开关",
+      "version": "1.0-plove1",
+      "author": "jxyytf · plove 汉化整合",
+      "description": "在控制中心一键开关定位服务。",
+      "section": "控制中心",
+      "file": "packages/com.jxyytf.locationtoggle-1.0-plove1.json",
+      "sha256": "0574a21a61e94752847ea0f18e1c5a26ea1188d7ef28b2c6aad4ee0fda21e140"
+    },
+    {
       "id": "com.bs.ccrapido",
       "name": "控制中心快速关闭",
       "version": "1.0.0-zh1-plove1",
@@ -1314,6 +1324,16 @@
       "section": "锁屏",
       "file": "packages/com.ginsu.analog-1.0-zh1-plove1.json",
       "sha256": "ab9dbbaf8df7982ca0dadf5e33d22ee7352ea00b8b24a1c31e2a999a9aa41175"
+    },
+    {
+      "id": "com.jxyytf.lagoon",
+      "name": "液态岛通知",
+      "version": "1.1-plove1",
+      "author": "jxyytf · plove 汉化整合",
+      "description": "通知从灵动岛里长出来，液态玻璃质感带应用颜色，点一下看全文。（与灵动岛通知同类，勿同时启用）",
+      "section": "系统",
+      "file": "packages/com.jxyytf.lagoon-1.1-plove1.json",
+      "sha256": "8422740ecfd088dd79bf1de6d61ee9f51b507b9e8c026cbe4400833ef7a76fe4"
     },
     {
       "id": "cn.glasser.jinsb",
@@ -1932,12 +1952,22 @@
     {
       "id": "com.jxyytf.shortlook",
       "name": "锁屏短视",
-      "version": "1.1-plove1",
+      "version": "1.2-plove1",
       "author": "jxyytf · plove 汉化整合",
       "description": "通知让锁屏像 Apple Watch 一样亮起：大图标或发件人头像、名称，以及应用颜色的光晕。",
       "section": "锁屏",
-      "file": "packages/com.jxyytf.shortlook-1.1-plove1.json",
-      "sha256": "e1dcddb912bd9d2715115d4f48dce406d726c82307a747899ff554202f1379d5"
+      "file": "packages/com.jxyytf.shortlook-1.2-plove1.json",
+      "sha256": "8518783eb2d87d33b37135bb4625a225c382626f51f2182fa6f20c4ecbdc1d2d"
+    },
+    {
+      "id": "com.34306.lockhtml",
+      "name": "锁屏网页动画",
+      "version": "1.3-plove1",
+      "author": "jxyytf · plove 汉化整合",
+      "description": "锁屏后方放一个动态网页或 HTML 动画：用内置动画，或填任意网址。显示在壁纸之上、时钟和通知之下。（与锁屏视频壁纸同位置，勿同时启用）",
+      "section": "锁屏",
+      "file": "packages/com.34306.lockhtml-1.3-plove1.json",
+      "sha256": "1b4c6c16cc213f98f4ff831d1ae59670f199b66b0d4a8325972acd5e1a898043"
     },
     {
       "id": "com.34306.videolockscreen",
@@ -1968,6 +1998,26 @@
       "section": "锁屏",
       "file": "packages/dev.0ruka.waves-0.1.0-zh1-plove1.json",
       "sha256": "8c190b47ecf622413188ee527b600b18afa83d684336cb7a1dc6f06e494ca363"
+    },
+    {
+      "id": "com.jxyytf.lastlook",
+      "name": "锁屏黑屏时钟",
+      "version": "1.0-plove1",
+      "author": "jxyytf · plove 汉化整合",
+      "description": "锁屏后屏幕变黑，只显示时间、日期、电量、正在播放的歌曲和错过通知的应用，停留几秒或常亮。",
+      "section": "锁屏",
+      "file": "packages/com.jxyytf.lastlook-1.0-plove1.json",
+      "sha256": "33e789db5561286d5045a44948d582a163d00d3bc3ebd5765b985839f1e95290"
+    },
+    {
+      "id": "com.jxyytf.iconchanger",
+      "name": "长按换图标",
+      "version": "1.0-plove1",
+      "author": "jxyytf · plove 汉化整合",
+      "description": "任意照片做应用图标：长按应用，点「更换图标」选照片即可，不用填包名，恢复原图标也在同一菜单。",
+      "section": "主屏幕",
+      "file": "packages/com.jxyytf.iconchanger-1.0-plove1.json",
+      "sha256": "a053c783adfe89fd44f8566e4760d92b6fab1be37b195fadf5da1d0039888624"
     },
     {
       "id": "com.ajie.cask3.xianyu",
