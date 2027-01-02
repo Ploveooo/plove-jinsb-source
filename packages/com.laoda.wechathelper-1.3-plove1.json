@@ -3,7 +3,7 @@
  "name": "微信常用功能",
  "version": "1.3-plove1",
  "author": "神话 · plove 汉化整合",
- "description": "⚠️有封号风险，慎用 · 微信密友隐藏、消息防撤回与发现页净化。",
+ "description": "微信密友隐藏、消息防撤回与发现页净化。⚠️有封号风险，慎用。",
  "section": "微信",
  "app": "com.tencent.xin",
  "prefs": [

@@ -4,7 +4,7 @@
  "version": "1.3-plove1",
  "author": "Alaaaya · plove 汉化整合",
  "description": "App Switcher 卡片的十种外观：圆角、表面颜色、强调边框、阴影和布局（fan、stack…）。",
- "section": "多任务",
+ "section": "系统",
  "prefs": [
   {
    "key": "enabled",

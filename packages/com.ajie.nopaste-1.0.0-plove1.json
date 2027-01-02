@@ -3,7 +3,7 @@
  "name": "去粘贴弹窗",
  "version": "1.0.0-plove1",
  "author": "0xkuj（原版 NoPasteAlerts16）/ jinsb 移植 · plove 汉化整合",
- "description": "⚠️实验性 · 去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。",
+ "description": "去掉 App 粘贴时弹的「允许粘贴」提示，自动允许。跑在 SpringBoard，一份管全部 App，不用逐个注入。测试版，未真机验证；jinsb 须保持后台，划掉失效。⚠️实验性。",
  "section": "系统",
  "prefs": [
   {

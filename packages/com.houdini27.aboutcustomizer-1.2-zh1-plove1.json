@@ -3,7 +3,7 @@
  "name": "关于页面美化",
  "version": "1.2-zh1-plove1",
  "author": "Houdini27 · 007over汉化 · plove 汉化整合",
- "description": "⚠️实验性 · 把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。",
+ "description": "把「设置-通用-关于本机」改成深色圆角卡片配强调色，点按序列号可隐藏，方便截图。⚠️实验性。",
  "section": "系统",
  "app": "com.apple.Preferences",
  "prefs": [

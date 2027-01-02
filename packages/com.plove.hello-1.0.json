@@ -4,7 +4,7 @@
  "version": "1.0",
  "author": "plove",
  "description": "示例插件：演示开关、滑杆、文本和选项设置，日志里能看到效果。",
- "section": "示例",
+ "section": "系统",
  "prefs": [
   {
    "key": "enabled",

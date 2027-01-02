@@ -3,8 +3,8 @@
  "name": "液态玻璃材质调节",
  "version": "1.0-plove1",
  "author": "Mr-P0tat00 · plove 汉化整合",
- "description": "⚠️实验性 · 调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。",
- "section": "界面",
+ "description": "调节 iOS 26/27 的 Liquid Glass 材质：Dock、控制中心、文件夹、App 资源库、搜索框的模糊/透明度/调暗，以及隐藏 Dock 背景。移植自 Mr-P0tat00/Glasser 的材质调节部分。⚠️实验性。",
+ "section": "系统",
  "prefs": [
   {
    "key": "blur",

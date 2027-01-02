@@ -4,7 +4,7 @@
  "version": "2.4.0-zh1-plove1",
  "author": "vex · 007over汉化 · plove 汉化整合",
  "description": "为实体按键添加 iOS 18 风格的边框弹出动画。",
- "section": "界面",
+ "section": "系统",
  "prefs": [
   {
    "key": "enabled",

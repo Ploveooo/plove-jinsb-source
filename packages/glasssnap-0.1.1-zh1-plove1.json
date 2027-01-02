@@ -4,7 +4,7 @@
  "version": "0.1.1-zh1-plove1",
  "author": "Cue · 007over汉化 · plove 汉化整合",
  "description": "MilkyWay 窗口吸附屏幕边缘，带液态玻璃标题栏；会等类加载并检查方法后再安装 hook。",
- "section": "多任务",
+ "section": "系统",
  "only": "bar",
  "prefs": [
   {

@@ -3,7 +3,7 @@
  "name": "微信语音转发",
  "version": "2.0-plove1",
  "author": "QQ127 · plove 汉化整合",
- "description": "⚠️有封号风险，慎用 · 独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。",
+ "description": "独立插件：长按语音消息出现“转发”，发给好友/群后对方收到可播放的语音。jinsb 2.4 的驻留脚本模式下会自动退回 jinsb 引擎运行（因此需要 jinsb 保持打开）。⚠️有封号风险，慎用。",
  "section": "微信",
  "app": "com.tencent.xin",
  "prefs": [

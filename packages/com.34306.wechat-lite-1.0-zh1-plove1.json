@@ -3,7 +3,7 @@
  "name": "微信液态玻璃增强",
  "version": "1.0-zh1-plove1",
  "author": "WeChat Lite（钩点来自开源 WCDuoStyle / DKWechatHelper） · 007over汉化 · plove 汉化整合",
- "description": "⚠️实验性 · 微信 Duo 液态玻璃界面、大标题导航栏、Duo 风格搜索；防撤回为实验功能，默认关闭，微信 8.0.81 是否有对应方法未确认。未真机验证。",
+ "description": "微信 Duo 液态玻璃界面、大标题导航栏、Duo 风格搜索；防撤回为实验功能，默认关闭，微信 8.0.81 是否有对应方法未确认。未真机验证。⚠️实验性。",
  "section": "微信",
  "app": "com.tencent.xin",
  "prefs": [
