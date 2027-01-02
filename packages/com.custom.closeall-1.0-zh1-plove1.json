@@ -1,0 +1,31 @@
+{
+ "id": "com.custom.closeall",
+ "name": "一键关闭后台",
+ "version": "1.0-zh1-plove1",
+ "author": "Custom (emiralpturkyilmaz-dot) · plove 汉化整合",
+ "description": "在应用切换器加一个按钮，一键关闭全部应用；可保留正在播放的音乐，按钮位置上下可选。同类「一键关闭后台」勿同时启用多个；关闭前先保存未保存内容（与「一键关闭液态玻璃版」同类，勿同时启用）⚠️实验性",
+ "section": "⚙️系统",
+ "prefs": [
+  {
+   "key": "music",
+   "title": "不关闭正在播放的音乐",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "side",
+   "title": "按钮位置",
+   "kind": "choice",
+   "default": "底部",
+   "options": [
+    "底部",
+    "顶部"
+   ]
+  },
+  {
+   "kind": "note",
+   "title": "请先保存未保存的内容，应用会被完全关闭。"
+  }
+ ],
+ "script": "/* 007over汉化：旧版选项值兼容（双值） */\ntry { var __zhPref = pref, __zhMap = {\"side\": {\"Alt\": \"底部\", \"Üst\": \"顶部\"}}; pref = function (k) { var v = __zhPref(k), m = __zhMap[k]; return m && Object.prototype.hasOwnProperty.call(m, v) ? m[v] : v; }; } catch (e) {}\nlet active = true;\nconst safely = (what, fn) => { try { return fn(); } catch (e) { log(what + \": \" + e); } };\nconst can = (o, s) => !!o && !!o.respondsToSelector_(s);\nlet pane = null, shown = false;\nconst switcher = () => { const c = cls(\"SBMainSwitcherControllerCoordinator\"); return c ? c.sharedInstance() : null; };\nconst each = (list, fn) => { if (Array.isArray(list)) list.forEach(fn); else if (list) for (let i = 0, n = Number(list.count()); i < n; i++) fn(list.objectAtIndex_(i)); };\nfunction closeAll() {\nconst s = switcher(); if (!can(s, \"recentAppLayouts\") || !can(s, \"_deleteAppLayoutsMatchingBundleIdentifier:\")) return log(\"close: not available\");\nlet keep = null; if (pref(\"music\")) safely(\"music\", () => { const m = cls(\"SBMediaController\"), app = m && m.sharedInstance().nowPlayingApplication(); if (app) keep = String(app.bundleIdentifier()); });\nconst ids = new Set(); each(s.recentAppLayouts(), l => each(l.allItems(), i => { const id = can(i, \"bundleIdentifier\") ? i.bundleIdentifier() : null; if (id && id !== keep) ids.add(id); }));\nids.forEach(id => safely(\"close\", () => s.call(\"_deleteAppLayoutsMatchingBundleIdentifier:\", id))); log(\"已关闭 \" + ids.size);\n}\nconst Tap = typeof newClass === \"function\" ? safely(\"touch\", () => newClass(\"CustomCloseAllPane\", \"UIView\", { \"closeAllTapped:\": [\"v@:@\", () => { if (active && shown) safely(\"tap\", closeAll); }] })) : null;\nfunction make() {\nconst scenes = cls(\"UIApplication\").sharedApplication().connectedScenes().allObjects() || [], scene = scenes.find(s => s.isKindOfClass_(cls(\"UIWindowScene\"))); if (!scene || !Tap) return;\nconst w = 168, h = 44, C = cls(\"UIColor\"), window = cls(\"UIWindow\").alloc().initWithWindowScene_(scene); window.setWindowLevel_(1090); window.setBackgroundColor_(C.clearColor());\nconst view = Tap.alloc().initWithFrame_([0, 0, w, h]), blur = cls(\"UIVisualEffectView\").alloc().initWithEffect_(cls(\"UIBlurEffect\").effectWithStyle_(8)), label = cls(\"UILabel\").alloc().initWithFrame_([0, 0, w, h]);\nblur.setFrame_([0, 0, w, h]); blur.setUserInteractionEnabled_(false); blur.setClipsToBounds_(true); blur.layer().setCornerRadius_(h / 2); label.setText_(\"全部关闭\"); label.setTextAlignment_(1); label.setFont_(cls(\"UIFont\").systemFontOfSize_weight_(16, 0.3)); label.setTextColor_(C.labelColor());\nview.addSubview_(blur); view.addSubview_(label); view.setIsAccessibilityElement_(true); view.setAccessibilityLabel_(\"全部关闭\"); view.addGestureRecognizer_(cls(\"UITapGestureRecognizer\").alloc().initWithTarget_action_(view, \"closeAllTapped:\")); window.addSubview_(view); window.setHidden_(true); pane = window;\n}\nfunction update() {\nconst s = switcher(), now = active && can(s, \"isAnySwitcherVisible\") && !!s.isAnySwitcherVisible(); if (now === shown) return; shown = now;\nif (now && !pane) make(); if (!pane) return;\nif (now) { const W = device.width, H = device.height; pane.setFrame_([(W - 168) / 2, pref(\"side\") === \"顶部\" ? 70 : H - 92, 168, 44]); } pane.setHidden_(!now);\n}\nlog(\"CloseAll 1.0: switcher \" + can(switcher(), \"isAnySwitcherVisible\") + \", 触摸 \" + !!Tap);\nevery(0.5, () => safely(\"update\", update)); onPrefs(() => { shown = false; if (pane) pane.setHidden_(true); }); onSwitch(s => { active = s; safely(\"switch\", update); });"
+}
