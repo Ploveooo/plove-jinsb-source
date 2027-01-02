@@ -528,6 +528,16 @@
       "sha256": "c168ebd3208e3e5d2a609dd934d594b5a4cb2c520d33f6cc3cb6b6dbbdab570a"
     },
     {
+      "id": "aoiw.snowfall",
+      "name": "主屏幕飘雪",
+      "version": "1.1-zh1-plove1",
+      "author": "Aoiw · 007over汉化 · plove 汉化整合",
+      "description": "主屏幕上飘雪。",
+      "section": "美化",
+      "file": "packages/aoiw.snowfall-1.1-zh1-plove1.json",
+      "sha256": "a0b0e19fb64934a8971da1d54200ac749a31c2facd8de60acab42582dd92727c"
+    },
+    {
       "id": "com.ajie.cask3.jd",
       "name": "京东滚动动画",
       "version": "1.0.6-plove1",
@@ -609,6 +619,16 @@
       "section": "系统",
       "file": "packages/vn.thinh.0xclip-1.2-plove1.json",
       "sha256": "4e6497212454f55eca2ec74004671d2ec736e835649af92752c0c0e05ce71601"
+    },
+    {
+      "id": "io.github.justaiden9.drift",
+      "name": "动态壁纸",
+      "version": "1.0.8-zh1-plove1",
+      "author": "Aiden · 007over汉化 · plove 汉化整合",
+      "description": "⚠️注意 · 为锁屏与主屏幕提供动态壁纸，包括循环视频、交互式 HTML 页面和带陀螺仪倾斜的视差场景。",
+      "section": "美化",
+      "file": "packages/io.github.justaiden9.drift-1.0.8-zh1-plove1.json",
+      "sha256": "a7a0c59362938071104837acfeff572782a3ddbb15f0b72f38fdbe51ad5a3cd0"
     },
     {
       "id": "com.anitime.lockscreen",
@@ -1066,6 +1086,16 @@
       "sha256": "0e22caefa3fb7f35784dc1fa2d328a7d9f42106b31333dd572825b37e8d9697f"
     },
     {
+      "id": "dev.licht.noface",
+      "name": "手表解锁防误开",
+      "version": "0.1.0-zh1-plove1",
+      "author": "Licht · 007over汉化 · plove 汉化整合",
+      "description": "⚠️你的 Apple Watch 即使在你没看手机时也能解锁 iPhone。NoFace 会在 iOS 向手表确认期间保持上滑待定。需要带面容 ID 的 iPhone 并开启 Apple Watch 解锁。",
+      "section": "美化",
+      "file": "packages/dev.licht.noface-0.1.0-zh1-plove1.json",
+      "sha256": "e64bf7032bbe67d718e1583ca59f55b188a13ab487a3c7818d4b321396be7cfa"
+    },
+    {
       "id": "com.dyyy.lite",
       "name": "抖音净化DYYY版",
       "version": "3.0.2-lite.1-plove1",
@@ -1202,6 +1232,16 @@
       "app": "com.alipay.iphoneclient",
       "file": "packages/com.ajie.cask3.alipay-1.0.6-plove1.json",
       "sha256": "ea2374e4cf724334a902f67299e3a150805de7ef8223e0dd2941c31c1f2ae98b"
+    },
+    {
+      "id": "com.jbjfnb666.folderplus",
+      "name": "文件夹增强",
+      "version": "1.0-zh1-plove1",
+      "author": "jbjfnb666 · 007over汉化 · plove 汉化整合",
+      "description": "文件夹图标多行显示（4 列），可选择隐藏文件夹标题。",
+      "section": "美化",
+      "file": "packages/com.jbjfnb666.folderplus-1.0-zh1-plove1.json",
+      "sha256": "c16c2e89a1b041b54bded97730ee45d950833526bf10a1facc224791bcbbdedd"
     },
     {
       "id": "com.yv5b0.bonneannee",
@@ -1367,6 +1407,16 @@
       "sha256": "b34c20a5a8a5fb7c556c44704dba14598942e38e011348b1f2c6325481e7370e"
     },
     {
+      "id": "com.local.islandbreath",
+      "name": "灵动岛地形纹理",
+      "version": "4.3-zh1-plove1",
+      "author": "佚名 · 007over汉化 · plove 汉化整合",
+      "description": "⚠️实验性 · 在灵动岛显示地形线条，支持多种主题；以当前设置实际提供的主题为准。",
+      "section": "美化",
+      "file": "packages/com.local.islandbreath-4.3-zh1-plove1.json",
+      "sha256": "521fcc54e38a363766d498df766e49da603497072c2678db006606cc248559b9"
+    },
+    {
       "id": "com.alaaya.islandpets",
       "name": "灵动岛宠物",
       "version": "1.1-plove1",
@@ -1508,6 +1558,16 @@
       "sha256": "0755cb68cdfa13e4cc3edf3d47b108c1ea4c4946d9e3bd69d8aa926cab369562"
     },
     {
+      "id": "com.lxr.batterymood",
+      "name": "电量变色",
+      "version": "1.0-zh1-plove1",
+      "author": "lxreeeeeeeeenz · 007over汉化 · plove 汉化整合",
+      "description": "电池图标颜色随电量从绿色渐变为红色。",
+      "section": "美化",
+      "file": "packages/com.lxr.batterymood-1.0-zh1-plove1.json",
+      "sha256": "58e1392b6642c1c2be0ec83292c0b69890a511d04a229a2bcb781f1f15773c2b"
+    },
+    {
       "id": "com.skylo.batterybuddy",
       "name": "电量表情助手",
       "version": "0.2-plove1",
@@ -1550,6 +1610,16 @@
       "sha256": "825825284525e346120613c33b4be87bee220f87849805c697ddd54acea1c6fd"
     },
     {
+      "id": "com.johnherry.cameraclick",
+      "name": "相机键连按动作",
+      "version": "1.3-zh1-plove1",
+      "author": "John Herry · 007over汉化 · plove 汉化整合",
+      "description": "相机控制键按一下、两下、三下分别执行不同动作：操作按钮、手电筒、静音模式、相机控制或按包名打开应用。",
+      "section": "美化",
+      "file": "packages/com.johnherry.cameraclick-1.3-zh1-plove1.json",
+      "sha256": "5ddae3fa130651240c6312e7340cef6bfdc80c49d01fcf4b9b62564aae383756"
+    },
+    {
       "id": "com.ajie.cask3.zhihu",
       "name": "知乎滚动动画",
       "version": "1.0.6-plove1",
@@ -1559,6 +1629,16 @@
       "app": "com.zhihu.ios",
       "file": "packages/com.ajie.cask3.zhihu-1.0.6-plove1.json",
       "sha256": "cc768df4ac1b3a1754d79c90993c29fb1d191672cf4519b37af571b30e268cd2"
+    },
+    {
+      "id": "com.nightvibes33.noisland",
+      "name": "禁用灵动岛活动",
+      "version": "1.0.6-zh1-plove1",
+      "author": "ZYN · 007over汉化 · plove 汉化整合",
+      "description": "在 iOS 27 上禁用灵动岛实时活动和展开弹窗，直到下次注销主屏幕（Respring）后恢复。原名 NoIslandActivities。",
+      "section": "美化",
+      "file": "packages/com.nightvibes33.noisland-1.0.6-zh1-plove1.json",
+      "sha256": "9db7e3ecdaf37dde5b96cf66f40d5bb316d099dbd021cfa4d298ea86bf6aaac0"
     },
     {
       "id": "glasssnap",
@@ -1729,6 +1809,16 @@
       "sha256": "1715a07ca56387b180ad215964e75cef6387b179eb2ab3628a6d2d6586f41c8f"
     },
     {
+      "id": "com.jxyytf.edgeglow",
+      "name": "边缘流光",
+      "version": "1.1-zh1-plove1",
+      "author": "jxyytf · 007over汉化 · plove 汉化整合",
+      "description": "通知、充电、低电量与切歌时，屏幕边缘流过一道光效。",
+      "section": "美化",
+      "file": "packages/com.jxyytf.edgeglow-1.1-zh1-plove1.json",
+      "sha256": "c4eb150fa2e2455df75d5a0e79f2e0b957e91a965180f701812b74d6dac28f16"
+    },
+    {
       "id": "com.iosjs.carriertext",
       "name": "运营商文字自定义",
       "version": "1.2-plove1",
@@ -1889,6 +1979,16 @@
       "app": "com.taobao.fleamarket",
       "file": "packages/com.ajie.cask3.xianyu-1.0.6-plove1.json",
       "sha256": "24d4832911cc252e84dbf5571e644fce2571f1777a91dfc4b80d94d43ffd3f07"
+    },
+    {
+      "id": "com.johndie.noapplibrary",
+      "name": "隐藏App资源库",
+      "version": "1.0.0-zh1-plove1",
+      "author": "Jond_ie · 007over汉化 · plove 汉化整合",
+      "description": "主屏幕最后一页之后不再出现 App 资源库。",
+      "section": "美化",
+      "file": "packages/com.johndie.noapplibrary-1.0.0-zh1-plove1.json",
+      "sha256": "8b765e0cfdd0e41ab8b218337b46008773f91d477abae346938523630be458c1"
     },
     {
       "id": "com.cyanide.hidedockbg",
