@@ -3,6 +3,17 @@
  "description": "中文 jinsb 插件源，200+ 个：主屏幕、锁屏、灵动岛、状态栏、Dock、控制中心、微信、抖音与国产/海外 App 增强，液态玻璃全收。名字、说明、设置项全中文，持续更新。",
  "packages": [
   {
+   "id": "com.fluxxis.phoshhome",
+   "name": "Linux桌面",
+   "version": "1.0-zh1-plove1",
+   "author": "Fluxxis · plove 汉化整合",
+   "description": "手机 Linux 风格主屏幕：细顶栏、大时钟、收藏胶囊，上滑打开应用抽屉；隐藏 iOS 图标网格与玻璃 Dock。 ⚠️注意：会隐藏系统图标网格，勿与主屏幕布局类同时启用",
+   "section": "🏠主屏幕",
+   "file": "packages/com.fluxxis.phoshhome-1.0-zh1-plove1.json",
+   "sha256": "8367bf59f97200ba17bfb2381ffab6b74bc063463fef2bd57d2bcf715d53e178",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
    "id": "com.spark.snowboard",
    "name": "SnowBoard主题引擎",
    "version": "2.0.6-zh1-plove1",
@@ -72,12 +83,12 @@
   {
    "id": "com.nightvibes33.notodayview",
    "name": "关闭今日视图",
-   "version": "1.0.5-plove1",
+   "version": "1.0.6-zh1-plove1",
    "author": "ZYN · plove 汉化整合",
    "description": "彻底阻止从第 1 页滑入 Today View（包括快速连续滑动），不影响键盘或主屏手势。",
    "section": "🏠主屏幕",
-   "file": "packages/com.nightvibes33.notodayview-1.0.5-plove1.json",
-   "sha256": "8dc922f25e67c4afe53803672c823b75bb57706d4b15206bce4a4358c2cbfe3b",
+   "file": "packages/com.nightvibes33.notodayview-1.0.6-zh1-plove1.json",
+   "sha256": "cd8132f1804944f755230dd15823893b2863caa045a315c94c3e8c0f0d465bd1",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -89,6 +100,17 @@
    "section": "🏠主屏幕",
    "file": "packages/com.hann.noglassborder-1.0-zh1-plove1.json",
    "sha256": "64fbbb5f4df82403482ab4afa24428edc849df088361211741a04dcae8fe995e",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.noiconglass.ios27",
+   "name": "去除图标玻璃",
+   "version": "1.2.0-zh1-plove1",
+   "author": "Custom (for jinsb) · plove 汉化整合",
+   "description": "关闭 iOS 27 主屏幕图标的液态玻璃浮雕效果、3D 高光描边和倾斜光泽，图标恢复平面外观，120Hz 流畅不掉帧。",
+   "section": "🏠主屏幕",
+   "file": "packages/com.noiconglass.ios27-1.2.0-zh1-plove1.json",
+   "sha256": "6ea7983b28221f501e36aaf7a2ef73346475ea82a160389a281437d10b8faf70",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -249,12 +271,12 @@
   {
    "id": "com.nightvibes33.appdata",
    "name": "应用数据液态玻璃版",
-   "version": "1.2.8-plove1",
+   "version": "1.2.9-zh1-plove1",
    "author": "ZYN · 007over汉化 · plove 汉化整合",
    "description": "iOS 27 液态玻璃版 AppData：长按 App 图标打开 UIGlassEffect 浮动面板（无模糊），可清角标、清数据、重置权限、卸载 App，并查看版本、URL Scheme、权限、容器和 App Group。与源里「应用数据面板」同类，二选一。",
    "section": "🏠主屏幕",
-   "file": "packages/com.nightvibes33.appdata-1.2.8-plove1.json",
-   "sha256": "fd302aaab98c9b4e506fc95da1dc089757bab6997f433d6f1e4b30ad81e8f412",
+   "file": "packages/com.nightvibes33.appdata-1.2.9-zh1-plove1.json",
+   "sha256": "1d64f439e69143bf6a2d5b11b96c2731c6d5555c8de0b7ae3d350d5b887d4fab",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -266,6 +288,17 @@
    "section": "🏠主屏幕",
    "file": "packages/com.bs.appdatapanel-1.0.0-zh2-plove1.json",
    "sha256": "4f997184e62eb6b2502a41820c7072447348e56db5de4b9d27d7798b6db0c89b",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.lengleng.homebar",
+   "name": "底部横条变色隐藏",
+   "version": "1.0.5-plove1",
+   "author": "冷冷 · plove 汉化整合",
+   "description": "锁屏/桌面/应用内分别隐藏底部横条，或给横条上彩色与渐变，保留上滑手势。 同类「小白条/手势条」勿同时启用多个横条插件 更新：1.0.5 去掉设置里重复的「液态横条」项，脚本不变。",
+   "section": "🏠主屏幕",
+   "file": "packages/com.lengleng.homebar-1.0.5-plove1.json",
+   "sha256": "1fa2aec9521c058add5e5053f775e2bfe7decb3fbbf82b93eb1cf64385fd7627",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -293,12 +326,45 @@
   {
    "id": "com.yv5b0.labelbadge",
    "name": "标签角标",
-   "version": "1.4-plove1",
+   "version": "1.4.1-zh1-plove1",
    "author": "YV5B0 · plove 汉化整合",
    "description": "把角标换成图标下方的彩色标签（如「3 条消息」）、无名小横条，或应用名旁的彩色圆点。灵感来自 CozyBadges（NoisyFlake）。（与圆点角标、角标文字化同类，勿同时启用）",
    "section": "🏠主屏幕",
-   "file": "packages/com.yv5b0.labelbadge-1.4-plove1.json",
-   "sha256": "00cf24661ea6aa6e09490d3a2858b6b07c41c56fcf96c8c8744929499059d6ba",
+   "file": "packages/com.yv5b0.labelbadge-1.4.1-zh1-plove1.json",
+   "sha256": "8364ab22f420691c878baf7fedd1424c729e52a8f9246f2059a1ae394531418e",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.kzlooo.homenowplaying",
+   "name": "桌面正在播放卡片",
+   "version": "1.1.4-zh1-plove1",
+   "author": "kzlOOO · plove 汉化整合",
+   "description": "主屏幕 Dock 区液态玻璃正在播放卡片：封面取色、六柱均衡器、灵动岛波形镜像、可拖动进度条。 ⚠️注意：脚本约 177KB，接近 192KB 驻留上限，个别机型可能不常驻。 更新：1.1.4 修复长按快进误变快退（改用明确的 MediaRemote 快进/快退命令）。",
+   "section": "🏠主屏幕",
+   "file": "packages/com.kzlooo.homenowplaying-1.1.4-zh1-plove1.json",
+   "sha256": "77a0f08b968cd491770f812b2317d05a2c120e225627f17701c9938c3504c844",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.cf3.classicfolders3",
+   "name": "水滴文件夹",
+   "version": "1.0.19-zh1-plove1",
+   "author": "CoolStar / Lizynz / jinsb port · plove 汉化整合",
+   "description": "液态玻璃文件夹原地水滴膨胀展开，推开周围图标，120Hz 物理弹簧；关闭开关即恢复原生文件夹。原作 CoolStar / Lizynz。 同类：与 ClassicFolders 2、FolderFlow、Bolders Reborn 同改文件夹，勿同时启用。",
+   "section": "🏠主屏幕",
+   "file": "packages/com.cf3.classicfolders3-1.0.19-zh1-plove1.json",
+   "sha256": "92e6df0d65e4e2095636d468a5ddec651076619ebe9648e933e1effef89e76d9",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.afnas.glassbadge24",
+   "name": "液态玻璃角标",
+   "version": "2.4-zh1-plove1",
+   "author": "Afnas · plove 汉化整合",
+   "description": "液态玻璃或彩色角标，可带弹出动画，也可隐藏角标。多个颜色同时开启时优先级：紫色、蓝色、黑色，其次玻璃。 同类「隐藏角标」与 GlassBadge 角标二选一，勿同时启用",
+   "section": "🏠主屏幕",
+   "file": "packages/com.afnas.glassbadge24-2.4-zh1-plove1.json",
+   "sha256": "b9cebb9934e65a320c99eafb954c19fc841eff8abf3748147a6d89d51b0ab477",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -315,12 +381,12 @@
   {
    "id": "com.afnas.badgehider",
    "name": "玻璃角标",
-   "version": "2.0-plove1",
+   "version": "2.1-zh1-plove1",
    "author": "Afnas · plove 汉化整合",
    "description": "带数字的玻璃角标，也可以隐藏角标。",
    "section": "🏠主屏幕",
-   "file": "packages/com.afnas.badgehider-2.0-plove1.json",
-   "sha256": "3f20a3a00d818a4fd579f0986186dc758571273d354ccd2078451b2fa0b20aff",
+   "file": "packages/com.afnas.badgehider-2.1-zh1-plove1.json",
+   "sha256": "7f6584089761fd78cdbedb6ce135fe5d7d19e77beaf2205079538216079820c3",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX++vfowb35ilz/e0f/e0X/fUL/clD/ckr/dEn/dUj/d0f/ckXIcWL/bU7/bkz/cEv/a1L/bE7/ak7/bE3/aFH/ZlH/aE//ZVL/ZEv0Z1T/YFX/YlP/YlH/XlX/XVb/X1P/Wlf/WVj/XFT/V1n/Vln/WFf/Ul3/T13/VVj/U1v/TV//S2D/SGL/QmCoOzUAAADczQ7JAAADUElEQVR42q3Y3XqiMBAG4IBVu63WCAgBotT409S1cv93t5kkoOCAXcN30Hri+wzJOAFI2Ygcj9p5xzORzW+Sm8/ja15MRqM3yB/I6+t0ofKhMg/D5TKYxwkKjcdNyBZknFeV6XRaQfP5cjmncRxHd5A/bkNVPaYayyw0Ey6DIFAMpVEsm9D4GSeKVlGUsFvoWWeVrKiViJOzSpIkylkFOTkJT7iPQv/r8DxfG8jNyVWKLUDuTpYVP23oOScT2xb0ZD3rTDShZ511timJP4CjKpqQlwGczWZTkNEgjpA15ORsPmvI0akhV6eCnJ0DQC/uzhagxpy/cz7C3zg3UGc9jLHHznZXQR1OOPc8z6fsUT3bPUCj7nrC0CeEeL6C+pzdThqoZ53ZjAAVxb2Ohfr2y0o+q8Yq5ux35tJ69z1gHpSURnrMc9TZ778V9LB/UgXNLlHCqeflBepcIWSdWR3f88qL+q9K82iBOgC9jdA+VN9uBxaLUHHvWKhj3xvf1x/8GURgjoLeu9bnUgWcUn/Sh3y6Rpzvo4WwdU51GKy1d0nToiiEDuIcjwB17XsQQVZUQ4U+v9ZmoRFHQQ/mBq8gdQzi66wdDfXOnwrKCuFT0eV8AdThxKpzVpxbSChH/VLEJ16PhVCHTiYTquKbxdb/iY/X82Ug9LqY3+4j/SfFHYCgIPQ+MzVtNKv7CLrockCdE0Ad61xBNw0JOWDO1+lM3jv3axXBDMrtYqsugi3D6zkBtJj2njuFhbr23TgaenB/WEN9zl8D9Z2DRWYhOE8P8oA7Buo/Ty2kHc/bSdQB6ANzOOOF/blrqJQHKaXqSW8rMcdC9851rPm6IWd+9YlQiTgGur8ujgzaKjOJOQZCngsuN9EdfR2RlyPiKAhf56IeiEIcINIGvS4NhXNsv7LWPFQ3HDtooW8D3Tka+s39T0cf1o6C1PPyAM6ZUAUN4PyQSbAcwDmfSBnQARx4XlOQs6MhNoQD0E9MXR0DlZGZqS7O2Tyux471qBWyz/2cujkVVLIk4tzNsS9ZWJ44OtVrny13dOoXUbLI8uwZR969GhPw/J415s/tfYuB2n14Rl/WSZGJjTl31PElpZ5iHXPMpOOtH1iZbOdocj6em2m9PvwH6Z/wdF1CAJ4AAAAASUVORK5CYII="
   },
   {
@@ -467,6 +533,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
+   "id": "local.ibrahim.standby-unplugged",
+   "name": "不插电待机显示",
+   "version": "0.1.3-zh1-plove1",
+   "author": "Ibrahim · plove 汉化整合",
+   "description": "不插充电器也能进入原生待机显示（StandBy）：锁屏后横放静置即可，低电量模式下可恢复原本的充电要求。 ⚠️注意：作者称面向 iOS 27.0–27.2.1，已在 iPhone 16 Pro / 27.0.1 与 iPhone 18 Pro Max / 27.2 确认可用，其余组合未验证；原包 only:bar 标记。",
+   "section": "🔒锁屏",
+   "only": "bar",
+   "file": "packages/local.ibrahim.standby-unplugged-0.1.3-zh1-plove1.json",
+   "sha256": "4208a2aca47dde6211c9cc3b2d331cae6aec652c8c13f9c4e53f63b87338f086",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "com.sho.lunajin.reiwa",
    "name": "令和锁屏时钟",
    "version": "0.2.1-plove2",
@@ -522,6 +600,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.ngd.patternlock",
+   "name": "图案解锁",
+   "version": "1.3-zh1-plove1",
+   "author": "n-gd · plove 汉化整合",
+   "description": "在密码界面画图案代替逐个点数字：圆点对应键盘 1–9，按现有 4/6 位密码顺序画出，密码不变且不存储；点 123 切回键盘，重启后首次解锁仍用键盘。 ⚠️注意：安全相关——图案即密码顺序，旁人看清轨迹等于看清密码；可关轨迹/圆点并隐藏于截屏录屏",
+   "section": "🔒锁屏",
+   "file": "packages/com.ngd.patternlock-1.3-zh1-plove1.json",
+   "sha256": "5bd2b8f1b313c60afdc879d353db568d0a3bbe2763158596a6789fefe5bcc8f4",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "dev.licht.noface",
    "name": "手表解锁防误开",
    "version": "0.1.0-zh1-plove1",
@@ -541,6 +630,28 @@
    "section": "🔒锁屏",
    "file": "packages/com.ginsu.analog-1.0-zh1-plove1.json",
    "sha256": "96d423641303a956a31e2b41804deae0a3d21c67871ede6ab668e81fea876606",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.nexium.bannerdrop",
+   "name": "横幅掉落动画",
+   "version": "1.0.0-zh1-plove1",
+   "author": "nexium · plove 汉化整合",
+   "description": "通知横幅从上方掉落入场，带轻微弹跳、倾斜与淡入，最后停在正常位置。",
+   "section": "🔒锁屏",
+   "file": "packages/com.nexium.bannerdrop-1.0.0-zh1-plove1.json",
+   "sha256": "46f2b33f895fbe7979b7a976b9a8acd2f3091f8682158d29da404d602db8cca9",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.exlon360.doodlelock",
+   "name": "涂鸦解锁",
+   "version": "1.0.0-zh1-plove1",
+   "author": "Exlon360 · plove 汉化整合",
+   "description": "在锁屏点「涂鸦解锁」，在 16 个点上划出路径即可解锁；面容 ID 与密码仍由 iOS 处理。 ⚠️注意：路径以明文存在 jinsb 设置里，只作可选手势；请新编一个涂鸦，绝不要用设备密码。点「输入密码」或照常上滑仍可走 iOS 解锁。 同类：与应用锁 AppLocker 同作者同机制，一个管锁屏入口、一个管应用，可按需选用。 更新：首次收录（上游 1.0.0）。",
+   "section": "🔒锁屏",
+   "file": "packages/com.exlon360.doodlelock-1.0.0-zh1-plove1.json",
+   "sha256": "90bd8a43976524b709a8fe2f68b2347309a3f3d9a3cfbc30b1cbcd64ac71e739",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
@@ -596,6 +707,17 @@
    "section": "🔒锁屏",
    "file": "packages/io.github.justaiden9.bloom-2.2.0-zh1-plove1.json",
    "sha256": "26dae38bde2af3e36384e9f8535114922da2ed0ed9eb3729c8b4155192740655",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.workbuddy.notifyglow",
+   "name": "通知呼吸灯",
+   "version": "2.0-plove1",
+   "author": "WorkBuddy · plove 汉化整合",
+   "description": "锁屏来通知时在状态栏电量一行亮起橙色呼吸小圆点（录音小点样式，无外圈填充；或圆角 App 图标），面容 ID 未通过、停在锁屏界面时即可看到，解锁后自动隐藏。 与灵动岛通知增强 Lagoon Plus 的横幅小圆点同源，勿同时启用 更新：2.0 测试开关改为模拟「熄屏时来通知」：打开后挂起一条模拟通知，锁屏熄屏再点亮锁屏时按真实流程显示在锁屏界面，不再解锁强制预览；测完关掉再打开可重测。",
+   "section": "🔒锁屏",
+   "file": "packages/com.workbuddy.notifyglow-2.0-plove1.json",
+   "sha256": "39b518fbdd631805fa7907a567d36e1f391af548c27df9d2f448b3799097c39b",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
@@ -656,12 +778,12 @@
   {
    "id": "com.leguan.jinsb.notifshield",
    "name": "通知降噪与锁屏隐私盾",
-   "version": "1.0.0-plove1",
+   "version": "1.1.0-plove1",
    "author": "樂樂觀 · plove 汉化整合",
    "description": "纯本地、零联网：按关键词/App 静音营销通知，锁屏时自动隐藏指定 App 或验证码/资金类敏感通知预览；支持仅记录日志的试运行模式，白名单 App 永远放行。",
    "section": "🔒锁屏",
-   "file": "packages/com.leguan.jinsb.notifshield-1.0.0-plove1.json",
-   "sha256": "5deba8a163ba529581dd735b1550d35728894374d7c7601896412aef9dd96229",
+   "file": "packages/com.leguan.jinsb.notifshield-1.1.0-plove1.json",
+   "sha256": "1acd29fdf5fb2087e18d6ff421863524b24ea251ac7df021630f826b701f0ee9",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
@@ -701,12 +823,12 @@
   {
    "id": "com.yv5b0.weatherlock",
    "name": "锁屏天气时钟",
-   "version": "2.0.2-plove1",
+   "version": "2.0.3-zh1-plove1",
    "author": "YV5B0 · plove 汉化整合",
    "description": "天气、时间、日期和电量并排显示在锁屏、主屏幕或两者，支持 17 种语言（含简体中文）。城市名只发送到 Open-Meteo.com 获取天气。来源：YV5B0 源（GitHub）。",
    "section": "🔒锁屏",
-   "file": "packages/com.yv5b0.weatherlock-2.0.2-plove1.json",
-   "sha256": "9354757ec479d010be7c5da2af8c1e733606a0b391523065048a4712f77ca13a",
+   "file": "packages/com.yv5b0.weatherlock-2.0.3-zh1-plove1.json",
+   "sha256": "02c7ecc849f4194c27633ff439b228ce6858451f98229377e6ba9875cbc0c2c8",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
@@ -762,6 +884,17 @@
    "section": "🔒锁屏",
    "file": "packages/io.github.justaiden9.snowfall-1.2.0-zh1-plove1.json",
    "sha256": "6dd6788b8e8325afdde19c39cf6a6365f8ea88469ad65d222a0cb14680b71aae",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.tiendz2k.passcode",
+   "name": "锁屏粒子特效",
+   "version": "3.7-zh1-plove1",
+   "author": "Tiến · plove 汉化整合",
+   "description": "锁屏粒子特效（落雪/气泡/流星/星雨/落叶/花瓣/萤火虫），密码输入背景保持原样；可另开导入的密码键盘主题，默认关。 ⚠️精简版：三张雪花精灵图量化压缩（尺寸不变），脚本约 169k，192KB 内可驻留，功能与原版一致；与原版二选一，勿同时启用。不触碰密码与紧急呼叫 同类「锁屏飘雪/特效」勿同时启用多个 更新：3.7 粒子层创建改为对象返回值传递（内部重构），特效与设置不变；脚本仍超 192KB，分原版与精简版并列。",
+   "section": "🔒锁屏",
+   "file": "packages/com.tiendz2k.passcode-3.7-zh1-plove1.json",
+   "sha256": "4a8160d6bc6d75fd80c8baf2979d9a98f8010f34c8287a402e41a5bdeb5213be",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
@@ -864,6 +997,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.sidescroll.mitsuha",
+   "name": "音乐波浪Mitsuha",
+   "version": "0.1.1-zh1-plove1",
+   "author": "c0ldra1n, Nepeta, Ryan Nair (MIT), ported to jinsb · plove 汉化整合",
+   "description": "随音乐舞动的果冻波浪，出现在锁屏播放器与主屏幕图标后方，颜色跟随专辑封面。 ⚠️注意：需 jinsb 2.4.0 或更高并开启「无 jinsb 时保持注入」；隔空播放到其他设备的声音无法感知 更新：0.1.1 波浪层级降到图标下方，关闭应用后图标不再被波浪盖住。",
+   "section": "🔒锁屏",
+   "file": "packages/com.sidescroll.mitsuha-0.1.1-zh1-plove1.json",
+   "sha256": "a93bc70aeb2775c3d29901c80d0e33c97dd73f1a44d4987548b9202d893b3098",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////7+/zo6fW7vdx/lulKg/tIgP1Tdf5Odv9NeP9Jff9Lev9eaP9bZv9aZ/9ZaP9WbP9Xa/9Yaf9Tcv9Tcf9TcP9Qc/9Ubv9UbP9eatFlW/9mWP9nV/9tU/9qU/9oVf9oYLVtUP9rUf9vTf9zSP93Qv9xSf9gYP9iXf9fYf9cYv9aYNFgWfcyMX4AADcAAADdTxOuAAAEAElEQVR42q3Ya1ejMBAG4JCktrppa6+mdVHWohSSkP//73YmXHrJuGctnQ89+oHnvOQyAZi/KDt6iGsyeVhHpezllezs79FDxzy19SvU4+NkMtlirTdYLy9a62e9WC5JCJFRH6h3HrEQGm+3K6j1GqBnqAVAcxVBIJzd1dOF0+XZwh1hHggEDDhLNZ/aS+jhFmc+nys1K86hC+YHzmw2VdPiBI1ud6adxIblgapU9dlBg5yqLKsGulh8P3cAKguERrfN17lTFhag4XnKoiguodudAI3u4Bw9u96ptzlHxZ7uked4LNh9nBM00Dm+srs4+w4a6uz3DTTcQejpHs4ZFDltnz/11X86CH2TZzxead05CwU1CxDl7H93UORsVzzhQr7oZzh3FkvFORdqqlRF5+mgOM9mzBnjUuuxkHBfCv6TxgouFeV0EDHOG5kwJny20IIJNQcocU4FvCKcBqLmS0u4xjvOFyphXAXIAM6zzBax844QOe8QhIkMfrjCvxpIsCTzzsROgOj1A0PERSiD2UyAODol5bRQ7GiZwEW1q72vd5DIIbRDx5JOA8UOQDDSTisJzwlKClcjJKXLaOctQMS+0Jpz540WiVzClDufAZSZHU8kmeftrYWu95ceJyKTEkaHSRxwwZME1ifMPhOEA1AaoHifShhlxhL4lWH6sgxGywEMuSgHoAnlPIuddwkMC5zFCNUZzl+G6wiGm3A+WijuG2H1Jc5WFUJO4TovcSHUlJMiRPYfbZYBErKFcLBrhJyl8gC0JvuYXmqEMthaXSLcIj106Xykf07QpdMONm5SCrpyPv4gRPZVmHqBiaAIKHYCNKaeV02dwbU1VIDwPusOIpwuEdHnq3bWbAOF+WogwjkcGog8LxpINYMdFlMPRXkOhxygFek0iWQ7a7yBYJvUlnIQWq/I8ytAnAkjEuFgvEJ3krUPUOQgtFmR5yAuRMxSWxO2SebD7s0MlaeFSEcGx9emMLhboDtBNuz975TzhdCaOpcrPDGE9wa6hgyi3SPI+J5wWog+32Fka3Sg+XPougYWtMHblTbO8xWgDf2cUEFjNDD7HDukM2E9oyRMGjsIffu8YWsHW07uHMRp98W7FXBoprHTQN89t1hbWOOcM2f71ICaxnkQgrdT2oED7GiNveo/xlJ58gD9z3NUvy/SOE8P/cQhxjk4OdPt+/JA5wsS3cPJU+bv4nzC29FycQcHoWK400B2rgbnCZCHJ8ShTt68rs+ng/M0kJypYU4H+WKqhjj56SMLSOUwp/vsU5RqmNN/iLIN8/P5stGnMdp5w0rTtG/zh34VIpSTH+vej02h8/sU5x95vvnqh3e4L17PK31Nu8rT/Lw+rz4f/gXGceuMSDnvFwAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
    "version": "0.5.0-plove1",
@@ -872,6 +1016,18 @@
    "section": "🏝️灵动岛",
    "file": "packages/my.source.qqmusiclyrics-0.5.0-plove1.json",
    "sha256": "9798780d01a9bd566697cefe46871b63d9231dc7e2209fba20bf719784617e2a",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.umileaf.atomicisland",
+   "name": "原子岛音乐",
+   "version": "1.0.1-zh1-plove1",
+   "author": "@umilliya · plove 汉化整合",
+   "description": "OriginOS 7 风格原子岛音乐播放器：莫奈取色弥散波浪背景、真实歌名/歌手/封面、波浪进度条，点按灵动岛展开玻璃卡片。 同类：与灵动岛音乐类同类，勿同时启用多个岛上播放器。",
+   "section": "🏝️灵动岛",
+   "only": "bar",
+   "file": "packages/com.umileaf.atomicisland-1.0.1-zh1-plove1.json",
+   "sha256": "bc88d8213a96d7f366b6a458f51dc19f935e853b666072a8b85cf3a118397ae2",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -888,12 +1044,12 @@
   {
    "id": "io.github.strezzy.slipstream",
    "name": "滑卡入岛",
-   "version": "0.1.0-plove1",
+   "version": "1.1.0-zh1-plove1",
    "author": "Strezzy · plove 汉化整合",
    "description": "多任务里上滑 App 卡片，卡片被吸进灵动岛。实验性插件，灵感来自 Swallow，关闭仍由系统处理。原名 Slipstream (Beta)。",
    "section": "🏝️灵动岛",
-   "file": "packages/io.github.strezzy.slipstream-0.1.0-plove1.json",
-   "sha256": "5149f49aa2246fc967d9d7d069445a4c4685ac8bc8a33c957e147231743f6e47",
+   "file": "packages/io.github.strezzy.slipstream-1.1.0-zh1-plove1.json",
+   "sha256": "d5e919c3d951012ade6971e63ac7b0b63bd48850cae9bb2e4bd1f8a367174502",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -965,12 +1121,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.101.0-plove1",
+   "version": "0.117.0-plove1",
    "author": "QQ127 · plove 汉化整合",
-   "description": "系统级灵动岛歌词：歌词显示在灵动岛，液态玻璃风格/透明度、外圈进度、歌词与外圈颜色可调。配合网易云/QQ音乐歌词源使用。",
+   "description": "系统级灵动岛歌词：歌词显示在灵动岛，液态玻璃风格/透明度、外圈进度、歌词与外圈颜色可调。配合网易云/QQ音乐歌词源使用。（0.117 封面主色经网易云公开搜索查询，会发送歌名/歌手/专辑）",
    "section": "🏝️灵动岛",
-   "file": "packages/my.source.islandlyrics-0.101.0-plove1.json",
-   "sha256": "58287f4ea6f80cf0a27de73fc2b4db8c9e1395cf441c2fdb233519f58de2e3f3",
+   "file": "packages/my.source.islandlyrics-0.117.0-plove1.json",
+   "sha256": "679f3a22f55307e48678335a43a924d24b79af083ff7da6722f620de99b81d0e",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -993,6 +1149,18 @@
    "section": "🏝️灵动岛",
    "file": "packages/com.katuneko.reverseisland-1.0.3-zh1-plove1.json",
    "sha256": "e9b4d7b9163771f136c977fdab2cd0c536089f33b51508fbdb662db5c80febc1",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "io.github.anhtrangdz.tglass",
+   "name": "灵动岛玻璃底",
+   "version": "0.8.2-zh1-plove1",
+   "author": "anhtrangdz · plove 汉化整合",
+   "description": "灵动岛背景与边框定制：玻璃/透明/液态玻璃底，边框呼吸/RGB/极光/涟漪等效果与配色。 ⚠️注意：脚本约 80KB；含诊断日志开关，默认关。",
+   "section": "🏝️灵动岛",
+   "only": "bar",
+   "file": "packages/io.github.anhtrangdz.tglass-0.8.2-zh1-plove1.json",
+   "sha256": "26b0a6c4f6df258aa70faec9cb66921d1e47b482e32c543e9d8603ed0d3b4173",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -1029,6 +1197,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.y03110619.lagoonplus",
+   "name": "灵动岛通知增强LagoonPlus",
+   "version": "1.4.1-plove1",
+   "author": "jxyytf · plove 汉化整合",
+   "description": "通知从灵动岛长出，液态玻璃背景随 App 取色，长通知可自动展开全文，配色方案与字号可调；横幅内带呼吸小圆点，位置与颜色可调。基于 Lagoon 增强。 与 Lagoon、冷冷灵动岛通知同类，二选一，勿同时启用 更新：1.4.1 呼吸小圆点直接画在灵动岛横幅文字内容视图里，新增小圆点位置选项（右侧文字左/右、左上角、右下角）；1.4.0 已去掉状态栏独立小点。",
+   "section": "🏝️灵动岛",
+   "file": "packages/com.y03110619.lagoonplus-1.4.1-plove1.json",
+   "sha256": "f1ece2e05d505db89e24ae87019d3e4be98afd150df9a024eeb2fca647f09c30",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "local.notisland.slim",
    "name": "灵动岛通知小胶囊",
    "version": "1.0-plove1",
@@ -1053,12 +1232,12 @@
   {
    "id": "io.github.licht-jb.glassisland",
    "name": "玻璃灵动岛",
-   "version": "0.1.1-plove2",
+   "version": "0.1.2-plove1",
    "author": "Licht · plove 汉化整合",
    "description": "展开的灵动岛控件背景由黑渐变为玻璃。iOS 27 实验性，紧凑状态的灵动岛保持黑色。作者：Licht。（⚠️与同类灵动岛外观插件勿同时启用，叠开会互相盖掉；推荐组合：玻璃灵动岛+灵动岛通知）",
    "section": "🏝️灵动岛",
-   "file": "packages/io.github.licht-jb.glassisland-0.1.1-plove2.json",
-   "sha256": "7a64c7188164b6e66c99be616dae2662df08e067bb0fb68a24095fbf30458f34",
+   "file": "packages/io.github.licht-jb.glassisland-0.1.2-plove1.json",
+   "sha256": "18f330c0978f00bd21a30b241b98965ad86f8e1512523505f284d1cdfca160f7",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -1075,12 +1254,12 @@
   {
    "id": "com.nightvibes33.noisland",
    "name": "禁用灵动岛活动",
-   "version": "1.0.6-zh1-plove1",
+   "version": "1.0.7-zh1-plove1",
    "author": "ZYN · 007over汉化 · plove 汉化整合",
    "description": "在 iOS 27 上禁用灵动岛实时活动和展开弹窗，直到下次注销主屏幕（Respring）后恢复。原名 NoIslandActivities。",
    "section": "🏝️灵动岛",
-   "file": "packages/com.nightvibes33.noisland-1.0.6-zh1-plove1.json",
-   "sha256": "492e92a45b72d476ffe5ff7337abb1f9e67293bd2cf37ab7bf7b9ef289307eaa",
+   "file": "packages/com.nightvibes33.noisland-1.0.7-zh1-plove1.json",
+   "sha256": "e426a37dc4b5bb198dfd13c19901eb3d3c4e55fdade69c7be92d8436b6bb34b5",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////09PS/v8J9fYVTU2xPT2pNTWZKSmRJSWJISGFISF5GRl9FRVpCQllBQVdAQFY/P1I+PlM8PFE7O086Ok45OU03N0o2Nkk1NUg0NEYzM0czM0QyMkMxMUIwMEEvLz8uLj8tLT0sLDwrKzoqKjkpKTgoKDYmJjQlJTMjIzAhISweHisdHSgVFR4AAAYAAACuGljRAAAD8UlEQVR42q3Y15aiQBAGYELLGADJGQRMOIq8/9ttVYNpqd6ZFevMGeXC7/xNJ2ipe63L39XsyCpD7fWH0tP3tr39+gz1jXWCaqAOUPv9brfd1nUFVZbFJstTEnphnpXj8ZUpy3JTFEWWZllejKE78+LQ0AagPM+zNIoT7RVq/9/JsjSNoygqnqF3nTiOgrB4QG87URSGfi9J792fhxMEXqAO0DQnCHy/h+h+/w/H870emprHd3yEpjue61kATXc813Ee0BTHXQN0+oDj2I4jfcIByJc+4Ti23Sea7vTQBxwOfcBZD9DkPOu1Ln3G4dC/Hfjb/OiYd0icJwrL/fanPKYJkNipIc9WkRVVjWGhj5NY6BgDJMiz29dVrUiSrKKTplksymMYHKKdnamw9LBTJDnr2m1Zh4oaxyKHQ6I8S0mCVsn4DwuiKWYocO4QcZ+3S5lLygDBlaQiROW5QVR/cUjtLteuu2JhorYW5NEBEvV7zSHea2ERpwFC143IWQDU0OO5hy4MG+hGkYWfrUs7K4Aa0bzooXOtwr1hWcr4lUPnWa0W0u4kmF9VD8XQJvnYoCcHR1vgIAQMOU/LHgoTpkDPKXAhXytH4AwQOd8HKIiyttXhTmMXxoFL5+khet24JYKpmhzhu6xcW021PTLPAiHB+lNqCB0sx7Ese6mqeofBFNMdOz10FKxjFXaXrDwXDm5lTjhzhETrYeapsqxuojR2LSzTtJBWTHucp4f2pJNX5bllHXYY+25O58v5eMIh8H31zVG7bhDlmKrKtKbFiTEPdZy5cx+hQza+P/OvOUDAEOt8wXBB81M+w/jYVKyEJ/KNkXOHiP2igCkhb08JQhcfe99q8UJuHWPsfH0BBAyx7+QIXbYRhxwOVTaPZxOONkDE/tVDWQ95OkKlzqE1kYdD9D7I78dSX+JvAw2nvl7yFaU1x84AkY6Fs+sxFPnU5wvKSSccTQOorqh9OVyrstJW2abtulPsQvcfGHKXckU5A0Tt7/G5aa9HGGOwDex2R1WR+QTpvBXhzDQGUEk/J3hJU9n2bW8vG2yrnLYGlYdDwucNWFWf1sMQJ0vWpSvC0WYzhDa/em4xVxm8cWyN+wL05Nyh3zim4RWJra9oB6Gy+J1jICHKAxC8L//OMcjxM+RhTKrL6Q5AM8mB9/cPOEzqiiSf7DAGb0fITHYQOuQfcHR8Fc2jyQ7j77RFGsUTnR7qkiiMpjocUuOAB3rbuR0gdEXoT3HY45ClCL2Jzu3Yp+DnCROc+0GU5nuO+46jjY7GIJG7tgWPUfN++7oh9zQz8rDOh9dukfSyQj+NQxLCFurQOEcfaqEvxsX+atNQfwChJOn0PvJrLQAAAABJRU5ErkJggg=="
   },
   {
@@ -1196,12 +1375,12 @@
   {
    "id": "dev.nezumi.podshud",
    "name": "状态栏AirPods电量",
-   "version": "0.1.23-zh1-plove1",
+   "version": "0.1.30-zh1-plove1",
    "author": "nezumi0627 · plove 汉化整合",
    "description": "状态栏电池下方显示 AirPods 电量，点按看左/右/充电盒；AirPods 未连接时隐藏。",
    "section": "📶状态栏",
-   "file": "packages/dev.nezumi.podshud-0.1.23-zh1-plove1.json",
-   "sha256": "860337305a6d5c35d76f8d882bd6e5dead3d87b064a9200d336941a45ea9227e",
+   "file": "packages/dev.nezumi.podshud-0.1.30-zh1-plove1.json",
+   "sha256": "4628c5855488cd538f6f4f835374d972a127a5bc941fefb134c8dc6932c2e841",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////49uP30pn6vCT/tA7/tQv/twjFt6f/qRj/qhP/rBL/sA//rA/ProP/nyT/nhz/oRr/nhv/mSD/mx7/pxX/phb/pBf/ohn/ohP/nRXNnmH/lSP/kyT/lyD/kCb/jyf/kST/jCr/jSf/iiv/hyzwkCn/fTb/fzP/gTH/gzD/hCzSgjP/eDhqRSAADRgAAABqZSdeAAADvElEQVR42q3Yi3KiMBQGYMCuWEsj4JWrAUtbhcj7v92ekwRFOGx3Gs+MI+OM3/xJyAWs9qG8+fzlsbxBLbryHv9p9a7n9/oj6w3Ke4N/L5fLV6zNZrPd7rD2e3/vhyQ0nw8hDPQma7lU1EZKW3T2+0UQBMkI8iaVcR5UfN8PVit/tfIeofmvHKw170O/ddbrNQv5HTJwwlBLlqkDUhaNoV84WRYmCjJ1AEoQMnaShKVzgDxjJ0k47yf6vZMmfcjASRlAz3Ag0dl6hsPT/MN6hsPzvLBenuJoyNw5SsjcycsbZJbneIPMnFJC/5Un+KdTHgsFTTqHw0E5EVQw6ZSFgiacw8yB8rFdDK9YJCHSOXUQlefgWJblROBEDK8YY6iQeTqIbhdAthABNAyhWDi2E9OOguh27TQUwXgFCIma2ZBLQqM8CL1RzmIG/ayhVQdF7/BDlY2d0+njBg3atXCcmYZWN2jN8AdOOHdo4GBH27MhxELHFS1CQ0dB1H14gP6wJbTG+1BDGY+vgsrTQcS5ZY+KTISlm5ZBTsbHjoQ8j5wXEd5ECDmy4NJ9l1/2bOxAKYiYX1GX6AbZ+O26blwSzuWCEDlP2bvrIlQLqBgTtXCBx4U6HTnnDiLm+65uJSQnBcZza9gHeQ7EOI+EJtcf2TqRwUSNNIR3ENWu8/ksoYl1TEM43+EKOocaL+3coaEDKxCzFZRpyK2SSQeh1yXpMMe2OghJ4dp1Oul00MiRjHuDgLzGlltNOt8IUXnkHahHLZEta2vbijntfJ+/PxEi+nmGhoR4B1UwPyragdLQaN+BSG77riDsIvsqOHBOQTtfXwCR+1fA3Ktw1PKjW5YWtpIoR0HkObzGtqh1TAY65qWccXFJORqi9tOsVjckx7VDQCDcTbGc4oNwPq3FdkPvy2GmIOihuBVy3OVYxvVp5ChoO7W/S6iybXBKnKzlyYbOasWFcADabSccBTnoVLkc97LGRlJ5FDRx3sgc2xXCqW8OSte6IB2EdlPnFhi5tq5Fnee3+/AisIfGTqMh+vyTVHWVVlWa9/cdOo+Eps9R8MnTiXn64Ejo5/PYj07TAOQ/xWkai4NkngegNliY5/ls4OloJQOZtatBiD/DQWge+OYOPoq2CQYycxr1uA6QsSOhaM3MnLh7pcFDZuI095csIBk63WsfDmcFI+f+IipMmInTezWGDJPnDXiQOxZFbwU66w2+v240CiNf1pU8gQfv7nmniwPnw0tvIxwOOwVBXVgxqEtx0fX5WM3jP/8CyjDpsIgEmI4AAAAASUVORK5CYII="
   },
   {
@@ -1285,24 +1464,24 @@
   {
    "id": "dev.nezumi.musichud",
    "name": "状态栏音乐",
-   "version": "0.1.18-zh1-plove1",
+   "version": "0.1.22-zh1-plove1",
    "author": "nezumi0627 · plove 汉化整合",
    "description": "状态栏时钟下方两行显示正在播放的歌曲：标题与艺人（字号可调），长行横向滚动。点按播放/暂停，双击下一首；停止播放时隐藏。",
    "section": "📶状态栏",
-   "file": "packages/dev.nezumi.musichud-0.1.18-zh1-plove1.json",
-   "sha256": "a7fffb94d862daea402580e84fc5f02599e2199ee3a43ba7130d1b4e399ac3cc",
+   "file": "packages/dev.nezumi.musichud-0.1.22-zh1-plove1.json",
+   "sha256": "20428e7f176b6af3e98757536a8002dc4af3993b35d71c8c03f3e90bdd998cb6",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////49uP30pn6vCT/tA7/tQv/twjFt6f/qRj/qhP/rBL/sA//rA/ProP/nyT/nhz/oRr/nhv/mSD/mx7/pxX/phb/pBf/ohn/ohP/nRXNnmH/lSP/kyT/lyD/kCb/jyf/kST/jCr/jSf/iiv/hyzwkCn/fTb/fzP/gTH/gzD/hCzSgjP/eDhqRSAADRgAAABqZSdeAAADvElEQVR42q3Yi3KiMBQGYMCuWEsj4JWrAUtbhcj7v92ekwRFOGx3Gs+MI+OM3/xJyAWs9qG8+fzlsbxBLbryHv9p9a7n9/oj6w3Ke4N/L5fLV6zNZrPd7rD2e3/vhyQ0nw8hDPQma7lU1EZKW3T2+0UQBMkI8iaVcR5UfN8PVit/tfIeofmvHKw170O/ddbrNQv5HTJwwlBLlqkDUhaNoV84WRYmCjJ1AEoQMnaShKVzgDxjJ0k47yf6vZMmfcjASRlAz3Ag0dl6hsPT/MN6hsPzvLBenuJoyNw5SsjcycsbZJbneIPMnFJC/5Un+KdTHgsFTTqHw0E5EVQw6ZSFgiacw8yB8rFdDK9YJCHSOXUQlefgWJblROBEDK8YY6iQeTqIbhdAthABNAyhWDi2E9OOguh27TQUwXgFCIma2ZBLQqM8CL1RzmIG/ayhVQdF7/BDlY2d0+njBg3atXCcmYZWN2jN8AdOOHdo4GBH27MhxELHFS1CQ0dB1H14gP6wJbTG+1BDGY+vgsrTQcS5ZY+KTISlm5ZBTsbHjoQ8j5wXEd5ECDmy4NJ9l1/2bOxAKYiYX1GX6AbZ+O26blwSzuWCEDlP2bvrIlQLqBgTtXCBx4U6HTnnDiLm+65uJSQnBcZza9gHeQ7EOI+EJtcf2TqRwUSNNIR3ENWu8/ksoYl1TEM43+EKOocaL+3coaEDKxCzFZRpyK2SSQeh1yXpMMe2OghJ4dp1Oul00MiRjHuDgLzGlltNOt8IUXnkHahHLZEta2vbijntfJ+/PxEi+nmGhoR4B1UwPyragdLQaN+BSG77riDsIvsqOHBOQTtfXwCR+1fA3Ktw1PKjW5YWtpIoR0HkObzGtqh1TAY65qWccXFJORqi9tOsVjckx7VDQCDcTbGc4oNwPq3FdkPvy2GmIOihuBVy3OVYxvVp5ChoO7W/S6iybXBKnKzlyYbOasWFcADabSccBTnoVLkc97LGRlJ5FDRx3sgc2xXCqW8OSte6IB2EdlPnFhi5tq5Fnee3+/AisIfGTqMh+vyTVHWVVlWa9/cdOo+Eps9R8MnTiXn64Ejo5/PYj07TAOQ/xWkai4NkngegNliY5/ls4OloJQOZtatBiD/DQWge+OYOPoq2CQYycxr1uA6QsSOhaM3MnLh7pcFDZuI095csIBk63WsfDmcFI+f+IipMmInTezWGDJPnDXiQOxZFbwU66w2+v240CiNf1pU8gQfv7nmniwPnw0tvIxwOOwVBXVgxqEtx0fX5WM3jP/8CyjDpsIgEmI4AAAAASUVORK5CYII="
   },
   {
    "id": "pink.rin.batterygif",
    "name": "电池动图",
-   "version": "1.0.0-plove1",
+   "version": "1.0.3-zh1-plove1",
    "author": "SimplyRin · plove 汉化整合",
    "description": "电池图标上的动态 GIF，随电池在 Dynamic Island 旁移动。可从列表、网址或自己的文件选择。AGPL-3.0。",
    "section": "📶状态栏",
    "only": "bar",
-   "file": "packages/pink.rin.batterygif-1.0.0-plove1.json",
-   "sha256": "5733bb9b25fe63eecc9568cee1d24853aa8b07a3b9983e6f240f47734f4413d0",
+   "file": "packages/pink.rin.batterygif-1.0.3-zh1-plove1.json",
+   "sha256": "1518b0f62b5336aa1007104b9e53e200340a263a2b80f8a4f3cc255141c67710",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////49uP30pn6vCT/tA7/tQv/twjFt6f/qRj/qhP/rBL/sA//rA/ProP/nyT/nhz/oRr/nhv/mSD/mx7/pxX/phb/pBf/ohn/ohP/nRXNnmH/lSP/kyT/lyD/kCb/jyf/kST/jCr/jSf/iiv/hyzwkCn/fTb/fzP/gTH/gzD/hCzSgjP/eDhqRSAADRgAAABqZSdeAAADvElEQVR42q3Yi3KiMBQGYMCuWEsj4JWrAUtbhcj7v92ekwRFOGx3Gs+MI+OM3/xJyAWs9qG8+fzlsbxBLbryHv9p9a7n9/oj6w3Ke4N/L5fLV6zNZrPd7rD2e3/vhyQ0nw8hDPQma7lU1EZKW3T2+0UQBMkI8iaVcR5UfN8PVit/tfIeofmvHKw170O/ddbrNQv5HTJwwlBLlqkDUhaNoV84WRYmCjJ1AEoQMnaShKVzgDxjJ0k47yf6vZMmfcjASRlAz3Ag0dl6hsPT/MN6hsPzvLBenuJoyNw5SsjcycsbZJbneIPMnFJC/5Un+KdTHgsFTTqHw0E5EVQw6ZSFgiacw8yB8rFdDK9YJCHSOXUQlefgWJblROBEDK8YY6iQeTqIbhdAthABNAyhWDi2E9OOguh27TQUwXgFCIma2ZBLQqM8CL1RzmIG/ayhVQdF7/BDlY2d0+njBg3atXCcmYZWN2jN8AdOOHdo4GBH27MhxELHFS1CQ0dB1H14gP6wJbTG+1BDGY+vgsrTQcS5ZY+KTISlm5ZBTsbHjoQ8j5wXEd5ECDmy4NJ9l1/2bOxAKYiYX1GX6AbZ+O26blwSzuWCEDlP2bvrIlQLqBgTtXCBx4U6HTnnDiLm+65uJSQnBcZza9gHeQ7EOI+EJtcf2TqRwUSNNIR3ENWu8/ksoYl1TEM43+EKOocaL+3coaEDKxCzFZRpyK2SSQeh1yXpMMe2OghJ4dp1Oul00MiRjHuDgLzGlltNOt8IUXnkHahHLZEta2vbijntfJ+/PxEi+nmGhoR4B1UwPyragdLQaN+BSG77riDsIvsqOHBOQTtfXwCR+1fA3Ktw1PKjW5YWtpIoR0HkObzGtqh1TAY65qWccXFJORqi9tOsVjckx7VDQCDcTbGc4oNwPq3FdkPvy2GmIOihuBVy3OVYxvVp5ChoO7W/S6iybXBKnKzlyYbOasWFcADabSccBTnoVLkc97LGRlJ5FDRx3sgc2xXCqW8OSte6IB2EdlPnFhi5tq5Fnee3+/AisIfGTqMh+vyTVHWVVlWa9/cdOo+Eps9R8MnTiXn64Ejo5/PYj07TAOQ/xWkai4NkngegNliY5/ls4OloJQOZtatBiD/DQWge+OYOPoq2CQYycxr1uA6QsSOhaM3MnLh7pcFDZuI095csIBk63WsfDmcFI+f+IipMmInTezWGDJPnDXiQOxZFbwU66w2+v240CiNf1pU8gQfv7nmniwPnw0tvIxwOOwVBXVgxqEtx0fX5WM3jP/8CyjDpsIgEmI4AAAAASUVORK5CYII="
   },
   {
@@ -1397,12 +1576,12 @@
   {
    "id": "com.yv5b0.dockbounce",
    "name": "Dock图标跳动",
-   "version": "1.4-plove3",
+   "version": "1.4.1-zh1-plove1",
    "author": "YV5B0 · plove 汉化整合",
    "description": "程序坞里的 App 收到通知时图标会跳动，直到你打开它（也可设定跳 5 次/10 次后停）。",
    "section": "🧲Dock",
-   "file": "packages/com.yv5b0.dockbounce-1.4-plove3.json",
-   "sha256": "ab62d1fa87c58800827e86f6589570f7745f56ec3198714ce3b4842d6eb9b98e",
+   "file": "packages/com.yv5b0.dockbounce-1.4.1-zh1-plove1.json",
+   "sha256": "55e5c16a5fe78dd91c196717e407fe217d281220e3e3fd83d4a3f32dbc7cbd75",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+/v6S0eEAxL8AvsAAu8QAvcEAuMoAuMYAusQAs9AAtM0AtcsAtskAtcoArNoAqtsArtQArdUArNYAss8AsdAAsNEArtEppc4Ap94Apt4ApeAApOEAqdsAp9oAoeUAoOYAn+gAouMAot11mqUAm+8Ame8AmPEAnOoAm+sAnOYAlfMGeLwQGyEOAAAAAAIAAABXVd23AAADAklEQVR42q3Y63aiMBQF4ACtFluD1xAoYSRF24IzvP/bTc5JAG0TO2PYq6vqD7+1gVwE0l0lCvvM7YmHRNffJF+VCPOo8qDypKK+/gJZLpeLxWK73e32+z2L2WrNrNDQxUgPJvOZyfOzckyd/X61oqtLilwfUxQNjUwh1WeGhZ4B2m6hkarE2Eo5lNL6GrrPWW8o3YhL6F5noyQqRuh+B6BE9FDo51DRXEH3OkWRFBrydQouJEDeTiE4DxUUeTuCZ6Vp5NmH51I38nSyLM86Ek7gZPkrv4A8HISicALnAvJzEJrCGSBPp6oM5O0YyNspq08SPk7QR0P+DkLzKZyyVJDedDydXz1kc9iYzU9OD9mcNBiTpredw0FDNmenIAIJ8DUIqHD3MZD9/MTt+Q2Eswq8IalwO4eazJ8eHOeZMaxyZqxtz4GRHI6BHNdrpSE4OZtWd3I57wg5r7tpRBVVpPBeAGNxNOR0Bgg2eIqVHH3eAZrPXOOQjYeWFAI+vEludzTkGs8jpK47QkGb2x0NOedFD8H4QYi0DudDQS8z5/wyEI5DCWebnKW9zwDZ56mGBBYaIVufHnLM9xESXAYGsjgfda0h17phIBzPUn9A6KvTQ871p4dgPPeQ3TkqaOl0hIE4zAuO4+js6GMgx3o4Qlmmz/Xv9mDvg9DCta4OkJoXUheSpc05ngByOpcQFnrrWrvTQy7HQDKXOfbpsJDFOZ5ONYkXsd2hNNXTK8VFN7jpALSN7X3w7JoEiulaeXA6jYas+1eSqhUW0qrXP+p/5e6D0C6274NctheRVXnDGSDrfgo/e2H5KTHVTQegffzP+7Lb0dAEDkJTOACxKZymIWu1W0zgNIQD4+80pGN0CkfdHbH1BA5AYgoHoHBN/R24Fe0ESH5Oo2/X9erj5yDU+PbpoU74O+Yhi0iop9M/9hFFwoXwcIYHUTXnuKH+t1N/ezQmsY65/yr17/nhh53O6WS7Xt8f1iUif+0LVdY+R+tRfYPgkRQeIf80qe1p1N+VovIXcLvR22sXoW0AAAAASUVORK5CYII="
   },
   {
@@ -1486,12 +1665,12 @@
   {
    "id": "com.exlon360.flowdock",
    "name": "流动Dock",
-   "version": "1.1.0-plove1",
+   "version": "1.2.0-zh1-plove1",
    "author": "Exlon360 · plove 汉化整合",
    "description": "Dock 可染色、移动、改大小，图标四向滚动，还能额外固定应用。（实验性）原名 Flow Dock。",
    "section": "🧲Dock",
-   "file": "packages/com.exlon360.flowdock-1.1.0-plove1.json",
-   "sha256": "160811f8472d005f36f047e68d4f1297a5c3f7a487371e3711beabeb6053b858",
+   "file": "packages/com.exlon360.flowdock-1.2.0-zh1-plove1.json",
+   "sha256": "189b6cedd1030317de2ce546c00a44c769ffc0089654aeee33e4a5e018ae4cd0",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+/v6S0eEAxL8AvsAAu8QAvcEAuMoAuMYAusQAs9AAtM0AtcsAtskAtcoArNoAqtsArtQArdUArNYAss8AsdAAsNEArtEppc4Ap94Apt4ApeAApOEAqdsAp9oAoeUAoOYAn+gAouMAot11mqUAm+8Ame8AmPEAnOoAm+sAnOYAlfMGeLwQGyEOAAAAAAIAAABXVd23AAADAklEQVR42q3Y63aiMBQF4ACtFluD1xAoYSRF24IzvP/bTc5JAG0TO2PYq6vqD7+1gVwE0l0lCvvM7YmHRNffJF+VCPOo8qDypKK+/gJZLpeLxWK73e32+z2L2WrNrNDQxUgPJvOZyfOzckyd/X61oqtLilwfUxQNjUwh1WeGhZ4B2m6hkarE2Eo5lNL6GrrPWW8o3YhL6F5noyQqRuh+B6BE9FDo51DRXEH3OkWRFBrydQouJEDeTiE4DxUUeTuCZ6Vp5NmH51I38nSyLM86Ek7gZPkrv4A8HISicALnAvJzEJrCGSBPp6oM5O0YyNspq08SPk7QR0P+DkLzKZyyVJDedDydXz1kc9iYzU9OD9mcNBiTpredw0FDNmenIAIJ8DUIqHD3MZD9/MTt+Q2Eswq8IalwO4eazJ8eHOeZMaxyZqxtz4GRHI6BHNdrpSE4OZtWd3I57wg5r7tpRBVVpPBeAGNxNOR0Bgg2eIqVHH3eAZrPXOOQjYeWFAI+vEludzTkGs8jpK47QkGb2x0NOedFD8H4QYi0DudDQS8z5/wyEI5DCWebnKW9zwDZ56mGBBYaIVufHnLM9xESXAYGsjgfda0h17phIBzPUn9A6KvTQ871p4dgPPeQ3TkqaOl0hIE4zAuO4+js6GMgx3o4Qlmmz/Xv9mDvg9DCta4OkJoXUheSpc05ngByOpcQFnrrWrvTQy7HQDKXOfbpsJDFOZ5ONYkXsd2hNNXTK8VFN7jpALSN7X3w7JoEiulaeXA6jYas+1eSqhUW0qrXP+p/5e6D0C6274NctheRVXnDGSDrfgo/e2H5KTHVTQegffzP+7Lb0dAEDkJTOACxKZymIWu1W0zgNIQD4+80pGN0CkfdHbH1BA5AYgoHoHBN/R24Fe0ESH5Oo2/X9erj5yDU+PbpoU74O+Yhi0iop9M/9hFFwoXwcIYHUTXnuKH+t1N/ezQmsY65/yr17/nhh53O6WS7Xt8f1iUif+0LVdY+R+tRfYPgkRQeIf80qe1p1N+VovIXcLvR22sXoW0AAAAASUVORK5CYII="
   },
   {
@@ -1550,6 +1729,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///29/eu4eI1zMsA0qsAzKkAy6sAya0AyqsAx7EAyK4AxbkAxLQAxbMAxrEAxqsAwb8Av7wAwbkAwLoAvr4Aw7YAwrcAw7UAwbdSu7wAucwAuMYAucUAt8gAtcsAtskAvMAAu8IAvb4AusMAuLpdsrIAstAAsdIAsNMAs80As8gPpboWSk0IAAAAAAIAAADMb1twAAAD8ElEQVR42q3Ya3eiMBAG4BB0u5Z2HS+1kNoWMNhuE+H//7udyYBaGM/uilOPlQ8+501CLqKab2Unoea9ShJ89cp+/6Y6+zydTvCP6ifX3d3dfVu/qB4fHx4enp+fnjabTZLCxooQARN2fnDdBWjW1WNwukDLBJarVTKALCKsMMR5ONBsxnG6PBQoXSIDACv7HZpPT8w/OgitFgCL+Tk0n56Y/3GwYG1P0PR6Z7FuJYIm1ztrLChNC41zyjXkDJ037AqnLIt8S5AZ6+Q55Aahs0BXOnmRO4JGO3lR7M6hEY4pGnUc+xFOsd2BukGeYrcrjJrcwtltX9TkJk4HjXSO0HgnQD9u4CA0/3kThyHRefwvJ0CXnefT+vwXp4WkdsVa6yxhJ4UYF/rLjnllSOyfWCmVpekmpUBxFEUaFoER8rwyJPczQpH3qND+RRfOlZccTnRhvAJkl2mc2dTSReNsqTWUQh7zjtAFhyHsHh1hZ2m84H8aiPnuHCHJYSiKMxVVEX6/wssMIaWHDkP34n2YbAjSKoqUrjX1Fn2oUD24gfPOkJQnC80gRqkKjeiQYRavI9941074k3MG9edF4lwVRg176BDCxATFrvHW9PN00EyYXwRhDu+cb2oMUzFkfaWHed7fzBtDwjxNEh5+cN6FLmLIau22A6eDxPmeMhTHEEeqalzMN0AUVUMHoX2AJCdtvwlWK409QzMmVGUHDtZeJfeiA3EYtcx5cmoHBYah0t6ZofO7g/rrmKZxVzTYuATU3kGeW3844AtRM3QI+jUb5lnq0Iro4OPY1djlNL2cc7rCNyFPBw3WVeygSB9HDZeiML8MTTUj5WkhYX0GHe5nb9dWn4r6KHvZCnkCJK3z4JqKIQBsTbjNsVnUTc4IefYMCfuF9Rk3LS87yHsXygwchi7tO+2djecxYwq+MKFEh6AL517+bruu8oU4XuwgJDtleYRoHWsTXXYCJJ3n4QiF9TBcYDfH8YvkfAQoEfLgphYFqEBpt7MMveKuFH8JeT4+EHpOhH25dGF5rm3GRVdVltHE0UZwPltouL9bR3cOQrpflTMDJ0BPydApSwCtccoW1rdV1zW/1/5rkKeFxPMG3ts4W4ud5fo6q4FDpZJNIp9brLNhwLbdOcF0JTkMyb8LikJa59/EPAz9yznqbw5By1s4nwrS5BbOp2pSWN3AaVporEOQXcF4hyCzgvEO/RRtkgWMdT7553oK7QQb4fADhAWMczqowU1nrNM+ZAnSKKd77GNxARrlnB5EFQDFNY4dPBrb0jFhK60/hvf3bln9GMbpPayzO8NMm+c9VG//Omf2F576kUV7YL/2/frWprb+ALfE49NbT7lAAAAAAElFTkSuQmCC"
   },
   {
+   "id": "com.ngd.vibrationtile",
+   "name": "振动开关磁贴",
+   "version": "1.0-zh1-plove1",
+   "author": "n-gd · plove 汉化整合",
+   "description": "把控制中心的一个现成按钮（深色模式/旋转锁定/静音模式）改成振动开关，振动开着时点亮。 ⚠️注意：会占用所选按钮原功能；关振动同时静默紧急警报的振动",
+   "section": "🎛️控制中心",
+   "file": "packages/com.ngd.vibrationtile-1.0-zh1-plove1.json",
+   "sha256": "5abdcf256aba46afe75f822a71d19890cf30468f908d45a0e81b5fac725b6df4",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///29/eu4eI1zMsA0qsAzKkAy6sAya0AyqsAx7EAyK4AxbkAxLQAxbMAxrEAxqsAwb8Av7wAwbkAwLoAvr4Aw7YAwrcAw7UAwbdSu7wAucwAuMYAucUAt8gAtcsAtskAvMAAu8IAvb4AusMAuLpdsrIAstAAsdIAsNMAs80As8gPpboWSk0IAAAAAAIAAADMb1twAAAD8ElEQVR42q3Ya3eiMBAG4BB0u5Z2HS+1kNoWMNhuE+H//7udyYBaGM/uilOPlQ8+501CLqKab2Unoea9ShJ89cp+/6Y6+zydTvCP6ifX3d3dfVu/qB4fHx4enp+fnjabTZLCxooQARN2fnDdBWjW1WNwukDLBJarVTKALCKsMMR5ONBsxnG6PBQoXSIDACv7HZpPT8w/OgitFgCL+Tk0n56Y/3GwYG1P0PR6Z7FuJYIm1ztrLChNC41zyjXkDJ037AqnLIt8S5AZ6+Q55Aahs0BXOnmRO4JGO3lR7M6hEY4pGnUc+xFOsd2BukGeYrcrjJrcwtltX9TkJk4HjXSO0HgnQD9u4CA0/3kThyHRefwvJ0CXnefT+vwXp4WkdsVa6yxhJ4UYF/rLjnllSOyfWCmVpekmpUBxFEUaFoER8rwyJPczQpH3qND+RRfOlZccTnRhvAJkl2mc2dTSReNsqTWUQh7zjtAFhyHsHh1hZ2m84H8aiPnuHCHJYSiKMxVVEX6/wssMIaWHDkP34n2YbAjSKoqUrjX1Fn2oUD24gfPOkJQnC80gRqkKjeiQYRavI9941074k3MG9edF4lwVRg176BDCxATFrvHW9PN00EyYXwRhDu+cb2oMUzFkfaWHed7fzBtDwjxNEh5+cN6FLmLIau22A6eDxPmeMhTHEEeqalzMN0AUVUMHoX2AJCdtvwlWK409QzMmVGUHDtZeJfeiA3EYtcx5cmoHBYah0t6ZofO7g/rrmKZxVzTYuATU3kGeW3844AtRM3QI+jUb5lnq0Iro4OPY1djlNL2cc7rCNyFPBw3WVeygSB9HDZeiML8MTTUj5WkhYX0GHe5nb9dWn4r6KHvZCnkCJK3z4JqKIQBsTbjNsVnUTc4IefYMCfuF9Rk3LS87yHsXygwchi7tO+2djecxYwq+MKFEh6AL517+bruu8oU4XuwgJDtleYRoHWsTXXYCJJ3n4QiF9TBcYDfH8YvkfAQoEfLgphYFqEBpt7MMveKuFH8JeT4+EHpOhH25dGF5rm3GRVdVltHE0UZwPltouL9bR3cOQrpflTMDJ0BPydApSwCtccoW1rdV1zW/1/5rkKeFxPMG3ts4W4ud5fo6q4FDpZJNIp9brLNhwLbdOcF0JTkMyb8LikJa59/EPAz9yznqbw5By1s4nwrS5BbOp2pSWN3AaVporEOQXcF4hyCzgvEO/RRtkgWMdT7553oK7QQb4fADhAWMczqowU1nrNM+ZAnSKKd77GNxARrlnB5EFQDFNY4dPBrb0jFhK60/hvf3bln9GMbpPayzO8NMm+c9VG//Omf2F576kUV7YL/2/frWprb+ALfE49NbT7lAAAAAAElFTkSuQmCC"
+  },
+  {
    "id": "com.noisyflake.magmaevo.jinsb",
    "name": "控制中心主题色",
    "version": "0.1.0-zh1-plove1",
@@ -1583,14 +1773,25 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///29/eu4eI1zMsA0qsAzKkAy6sAya0AyqsAx7EAyK4AxbkAxLQAxbMAxrEAxqsAwb8Av7wAwbkAwLoAvr4Aw7YAwrcAw7UAwbdSu7wAucwAuMYAucUAt8gAtcsAtskAvMAAu8IAvb4AusMAuLpdsrIAstAAsdIAsNMAs80As8gPpboWSk0IAAAAAAIAAADMb1twAAAD8ElEQVR42q3Ya3eiMBAG4BB0u5Z2HS+1kNoWMNhuE+H//7udyYBaGM/uilOPlQ8+501CLqKab2Unoea9ShJ89cp+/6Y6+zydTvCP6ifX3d3dfVu/qB4fHx4enp+fnjabTZLCxooQARN2fnDdBWjW1WNwukDLBJarVTKALCKsMMR5ONBsxnG6PBQoXSIDACv7HZpPT8w/OgitFgCL+Tk0n56Y/3GwYG1P0PR6Z7FuJYIm1ztrLChNC41zyjXkDJ037AqnLIt8S5AZ6+Q55Aahs0BXOnmRO4JGO3lR7M6hEY4pGnUc+xFOsd2BukGeYrcrjJrcwtltX9TkJk4HjXSO0HgnQD9u4CA0/3kThyHRefwvJ0CXnefT+vwXp4WkdsVa6yxhJ4UYF/rLjnllSOyfWCmVpekmpUBxFEUaFoER8rwyJPczQpH3qND+RRfOlZccTnRhvAJkl2mc2dTSReNsqTWUQh7zjtAFhyHsHh1hZ2m84H8aiPnuHCHJYSiKMxVVEX6/wssMIaWHDkP34n2YbAjSKoqUrjX1Fn2oUD24gfPOkJQnC80gRqkKjeiQYRavI9941074k3MG9edF4lwVRg176BDCxATFrvHW9PN00EyYXwRhDu+cb2oMUzFkfaWHed7fzBtDwjxNEh5+cN6FLmLIau22A6eDxPmeMhTHEEeqalzMN0AUVUMHoX2AJCdtvwlWK409QzMmVGUHDtZeJfeiA3EYtcx5cmoHBYah0t6ZofO7g/rrmKZxVzTYuATU3kGeW3844AtRM3QI+jUb5lnq0Iro4OPY1djlNL2cc7rCNyFPBw3WVeygSB9HDZeiML8MTTUj5WkhYX0GHe5nb9dWn4r6KHvZCnkCJK3z4JqKIQBsTbjNsVnUTc4IefYMCfuF9Rk3LS87yHsXygwchi7tO+2djecxYwq+MKFEh6AL517+bruu8oU4XuwgJDtleYRoHWsTXXYCJJ3n4QiF9TBcYDfH8YvkfAQoEfLgphYFqEBpt7MMveKuFH8JeT4+EHpOhH25dGF5rm3GRVdVltHE0UZwPltouL9bR3cOQrpflTMDJ0BPydApSwCtccoW1rdV1zW/1/5rkKeFxPMG3ts4W4ud5fo6q4FDpZJNIp9brLNhwLbdOcF0JTkMyb8LikJa59/EPAz9yznqbw5By1s4nwrS5BbOp2pSWN3AaVporEOQXcF4hyCzgvEO/RRtkgWMdT7553oK7QQb4fADhAWMczqowU1nrNM+ZAnSKKd77GNxARrlnB5EFQDFNY4dPBrb0jFhK60/hvf3bln9GMbpPayzO8NMm+c9VG//Omf2F576kUV7YL/2/frWprb+ALfE49NbT7lAAAAAAElFTkSuQmCC"
   },
   {
+   "id": "dev.nezumi.ccbuttonstyle",
+   "name": "控制中心按钮样式",
+   "version": "0.1.4-zh1-plove1",
+   "author": "nezumi0627 · plove 汉化整合",
+   "description": "控制中心按钮：改模块、圆形按钮与滑杆的背景颜色与圆角程度，染色保留玻璃或纯色替换。 同类「控制中心样式」可与 ControlCanvas 搭配（图片模块保留图片） 更新：0.1.4 上游小修（0.1.2–0.1.4），设置不变。",
+   "section": "🎛️控制中心",
+   "file": "packages/dev.nezumi.ccbuttonstyle-0.1.4-zh1-plove1.json",
+   "sha256": "07b8c4cfbe7d19ad78194795cf72850c1fe3070b1c77a109ba2272fc1a13ee8a",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///29/eu4eI1zMsA0qsAzKkAy6sAya0AyqsAx7EAyK4AxbkAxLQAxbMAxrEAxqsAwb8Av7wAwbkAwLoAvr4Aw7YAwrcAw7UAwbdSu7wAucwAuMYAucUAt8gAtcsAtskAvMAAu8IAvb4AusMAuLpdsrIAstAAsdIAsNMAs80As8gPpboWSk0IAAAAAAIAAADMb1twAAAD8ElEQVR42q3Ya3eiMBAG4BB0u5Z2HS+1kNoWMNhuE+H//7udyYBaGM/uilOPlQ8+501CLqKab2Unoea9ShJ89cp+/6Y6+zydTvCP6ifX3d3dfVu/qB4fHx4enp+fnjabTZLCxooQARN2fnDdBWjW1WNwukDLBJarVTKALCKsMMR5ONBsxnG6PBQoXSIDACv7HZpPT8w/OgitFgCL+Tk0n56Y/3GwYG1P0PR6Z7FuJYIm1ztrLChNC41zyjXkDJ037AqnLIt8S5AZ6+Q55Aahs0BXOnmRO4JGO3lR7M6hEY4pGnUc+xFOsd2BukGeYrcrjJrcwtltX9TkJk4HjXSO0HgnQD9u4CA0/3kThyHRefwvJ0CXnefT+vwXp4WkdsVa6yxhJ4UYF/rLjnllSOyfWCmVpekmpUBxFEUaFoER8rwyJPczQpH3qND+RRfOlZccTnRhvAJkl2mc2dTSReNsqTWUQh7zjtAFhyHsHh1hZ2m84H8aiPnuHCHJYSiKMxVVEX6/wssMIaWHDkP34n2YbAjSKoqUrjX1Fn2oUD24gfPOkJQnC80gRqkKjeiQYRavI9941074k3MG9edF4lwVRg176BDCxATFrvHW9PN00EyYXwRhDu+cb2oMUzFkfaWHed7fzBtDwjxNEh5+cN6FLmLIau22A6eDxPmeMhTHEEeqalzMN0AUVUMHoX2AJCdtvwlWK409QzMmVGUHDtZeJfeiA3EYtcx5cmoHBYah0t6ZofO7g/rrmKZxVzTYuATU3kGeW3844AtRM3QI+jUb5lnq0Iro4OPY1djlNL2cc7rCNyFPBw3WVeygSB9HDZeiML8MTTUj5WkhYX0GHe5nb9dWn4r6KHvZCnkCJK3z4JqKIQBsTbjNsVnUTc4IefYMCfuF9Rk3LS87yHsXygwchi7tO+2djecxYwq+MKFEh6AL517+bruu8oU4XuwgJDtleYRoHWsTXXYCJJ3n4QiF9TBcYDfH8YvkfAQoEfLgphYFqEBpt7MMveKuFH8JeT4+EHpOhH25dGF5rm3GRVdVltHE0UZwPltouL9bR3cOQrpflTMDJ0BPydApSwCtccoW1rdV1zW/1/5rkKeFxPMG3ts4W4ud5fo6q4FDpZJNIp9brLNhwLbdOcF0JTkMyb8LikJa59/EPAz9yznqbw5By1s4nwrS5BbOp2pSWN3AaVporEOQXcF4hyCzgvEO/RRtkgWMdT7553oK7QQb4fADhAWMczqowU1nrNM+ZAnSKKd77GNxARrlnB5EFQDFNY4dPBrb0jFhK60/hvf3bln9GMbpPayzO8NMm+c9VG//Omf2F576kUV7YL/2/frWprb+ALfE49NbT7lAAAAAAElFTkSuQmCC"
+  },
+  {
    "id": "dev.nezumi.controlcanvas",
    "name": "控制中心整图背景",
-   "version": "0.1.6-zh1-plove1",
+   "version": "0.1.18-zh1-plove1",
    "author": "nezumi0627 · plove 汉化整合",
    "description": "一张图片铺满所有控制中心模块，每个模块显示其下方那部分图片，像拼图拼成一幅设计；可自填图片 URL 或文件路径，空则用内置星系图。",
    "section": "🎛️控制中心",
-   "file": "packages/dev.nezumi.controlcanvas-0.1.6-zh1-plove1.json",
-   "sha256": "9720b742641b1f7de4fb81725a4ef064d29b377562531e7280bb68e58c86a512",
+   "file": "packages/dev.nezumi.controlcanvas-0.1.18-zh1-plove1.json",
+   "sha256": "e540d4c2905f074ce39fb4ebb674577bafc9b19463a5db9484aeddd8cfd9a8ff",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///29/eu4eI1zMsA0qsAzKkAy6sAya0AyqsAx7EAyK4AxbkAxLQAxbMAxrEAxqsAwb8Av7wAwbkAwLoAvr4Aw7YAwrcAw7UAwbdSu7wAucwAuMYAucUAt8gAtcsAtskAvMAAu8IAvb4AusMAuLpdsrIAstAAsdIAsNMAs80As8gPpboWSk0IAAAAAAIAAADMb1twAAAD8ElEQVR42q3Ya3eiMBAG4BB0u5Z2HS+1kNoWMNhuE+H//7udyYBaGM/uilOPlQ8+501CLqKab2Unoea9ShJ89cp+/6Y6+zydTvCP6ifX3d3dfVu/qB4fHx4enp+fnjabTZLCxooQARN2fnDdBWjW1WNwukDLBJarVTKALCKsMMR5ONBsxnG6PBQoXSIDACv7HZpPT8w/OgitFgCL+Tk0n56Y/3GwYG1P0PR6Z7FuJYIm1ztrLChNC41zyjXkDJ037AqnLIt8S5AZ6+Q55Aahs0BXOnmRO4JGO3lR7M6hEY4pGnUc+xFOsd2BukGeYrcrjJrcwtltX9TkJk4HjXSO0HgnQD9u4CA0/3kThyHRefwvJ0CXnefT+vwXp4WkdsVa6yxhJ4UYF/rLjnllSOyfWCmVpekmpUBxFEUaFoER8rwyJPczQpH3qND+RRfOlZccTnRhvAJkl2mc2dTSReNsqTWUQh7zjtAFhyHsHh1hZ2m84H8aiPnuHCHJYSiKMxVVEX6/wssMIaWHDkP34n2YbAjSKoqUrjX1Fn2oUD24gfPOkJQnC80gRqkKjeiQYRavI9941074k3MG9edF4lwVRg176BDCxATFrvHW9PN00EyYXwRhDu+cb2oMUzFkfaWHed7fzBtDwjxNEh5+cN6FLmLIau22A6eDxPmeMhTHEEeqalzMN0AUVUMHoX2AJCdtvwlWK409QzMmVGUHDtZeJfeiA3EYtcx5cmoHBYah0t6ZofO7g/rrmKZxVzTYuATU3kGeW3844AtRM3QI+jUb5lnq0Iro4OPY1djlNL2cc7rCNyFPBw3WVeygSB9HDZeiML8MTTUj5WkhYX0GHe5nb9dWn4r6KHvZCnkCJK3z4JqKIQBsTbjNsVnUTc4IefYMCfuF9Rk3LS87yHsXygwchi7tO+2djecxYwq+MKFEh6AL517+bruu8oU4XuwgJDtleYRoHWsTXXYCJJ3n4QiF9TBcYDfH8YvkfAQoEfLgphYFqEBpt7MMveKuFH8JeT4+EHpOhH25dGF5rm3GRVdVltHE0UZwPltouL9bR3cOQrpflTMDJ0BPydApSwCtccoW1rdV1zW/1/5rkKeFxPMG3ts4W4ud5fo6q4FDpZJNIp9brLNhwLbdOcF0JTkMyb8LikJa59/EPAz9yznqbw5By1s4nwrS5BbOp2pSWN3AaVporEOQXcF4hyCzgvEO/RRtkgWMdT7553oK7QQb4fADhAWMczqowU1nrNM+ZAnSKKd77GNxARrlnB5EFQDFNY4dPBrb0jFhK60/hvf3bln9GMbpPayzO8NMm+c9VG//Omf2F576kUV7YL/2/frWprb+ALfE49NbT7lAAAAAAElFTkSuQmCC"
   },
   {
@@ -1663,13 +1864,13 @@
   {
    "id": "com.leguan.jinsb.edgequickpanel",
    "name": "侧边全能效率面板",
-   "version": "1.7.3-plove1",
+   "version": "1.8.0-plove1",
    "author": "樂樂觀 · plove 汉化整合",
    "description": "侧边把手拉出效率面板：26+ 功能（深色/低电量/手电筒/勿扰/飞行模式等开关与动作）、DIY 布局与按钮顺序、按名字或 Bundle ID 打开 App 并显示真实图标、底部最近使用 App 栏、5 个自定义入口可填快捷指令。",
    "section": "👆手势",
    "only": "bar",
-   "file": "packages/com.leguan.jinsb.edgequickpanel-1.7.3-plove1.json",
-   "sha256": "1304d8dce94cc762633f37267192887881ad70a23bbe3e178cf4595d2f688c97",
+   "file": "packages/com.leguan.jinsb.edgequickpanel-1.8.0-plove1.json",
+   "sha256": "32d6a84130c7637a136ff5097c6f39b18abbc6a77c85c444e135a3284fdcd521",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
@@ -1696,6 +1897,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.exlon360.quicknotedrawer",
+   "name": "侧边速记",
+   "version": "1.0.0-zh1-plove1",
+   "author": "Exlon360 · plove 汉化整合",
+   "description": "从侧边细标签向内滑，拉出速记抽屉随手记、粘贴片段或复制全文；一份本地草稿跨会话保留。 ⚠️注意：草稿以明文存在 SpringBoard 设置里，请勿记录敏感信息；删掉全部文字即可清除草稿。 更新：首次收录（上游 1.0.0）。",
+   "section": "👆手势",
+   "file": "packages/com.exlon360.quicknotedrawer-1.0.0-zh1-plove1.json",
+   "sha256": "2463005ecccaa4bacd7f859c605c7a07310c7d9917c2e1e00391139351f79351",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "com.bsxhb.hbshot",
    "name": "区域截图HBShot",
    "version": "1.0.22-plove1",
@@ -1718,6 +1930,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.custom.doodleopen",
+   "name": "双指画形开应用",
+   "version": "1.1-zh1-plove1",
+   "author": "Custom (emiralpturkyilmaz-dot) · plove 汉化整合",
+   "description": "在主屏幕双指画形状打开应用：圆、V、倒 V、Z、L、S 各绑定一个应用（填包名）；不碰密码界面。 ⚠️实验性 同类「画形手势」勿与 Glyph 等同类手势同时启用",
+   "section": "👆手势",
+   "file": "packages/com.custom.doodleopen-1.1-zh1-plove1.json",
+   "sha256": "3afd79d3940375380d00901b6ba998daa2e438bc6f2475626c8f3acd707de713",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "com.exlon360.navbuttons",
    "name": "安卓导航键",
    "version": "1.1.0-plove1",
@@ -1731,12 +1954,12 @@
   {
    "id": "com.tweakhay.chatheads",
    "name": "悬浮聊天窗口",
-   "version": "1.8.19-plove2",
+   "version": "1.8.20-zh1-plove1",
    "author": "Trần Hữu Long · plove 汉化整合",
    "description": "一个悬浮在所有 App 之上的应用气泡。点击气泡打开悬浮窗，列出设备上的所有 App；选中某个 App 后以聊天头像式悬浮窗打开（四角圆角、拖角可改大小、可横屏、可用实体键盘输入并自动避开键盘）。",
    "section": "👆手势",
-   "file": "packages/com.tweakhay.chatheads-1.8.19-plove2.json",
-   "sha256": "d931797faf17f14c77a2a35922cb3bad01d09513d7775175704ca966c33e14d0",
+   "file": "packages/com.tweakhay.chatheads-1.8.20-zh1-plove1.json",
+   "sha256": "d9bc3728bc8fc6d2fed94309483b846b35888bbc3e99330b88eb9a58f1a51a49",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
@@ -1753,12 +1976,23 @@
   {
    "id": "com.bs.activador",
    "name": "手势动作绑定",
-   "version": "1.6.2-plove1",
+   "version": "1.7.0-zh1-plove1",
    "author": "BS, Jond_ie · 007over汉化 · plove 汉化整合",
    "description": "类似经典 Activator，为按键、主屏幕手势、状态栏和事件分配动作，基于 Jond_ie 的 Triggr Lite，GPL-3.0。",
    "section": "👆手势",
-   "file": "packages/com.bs.activador-1.6.2-plove1.json",
-   "sha256": "95ec1af67e962a00e229b7c249260f3e2a5254a8e6b55ed36d42d59fc4436d25",
+   "file": "packages/com.bs.activador-1.7.0-zh1-plove1.json",
+   "sha256": "925c7abff084fa330bc22d3a467a3b7c46cb1bf3ae60316bda2ba03286088b5d",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "com.abs571.clippa",
+   "name": "框选贴图",
+   "version": "1.0.0-plove1",
+   "author": "Muse · plove 汉化整合",
+   "description": "框选一块屏幕区域，松手就把它钉在屏幕上：拖动移动、双指捏合缩放、双击或点 × 关掉。mlgm Clippa 框选悬浮贴图的 JS 重写版——只有贴图这一部分，没有 OCR、翻译、截屏历史。点悬浮按钮开始框选。",
+   "section": "👆手势",
+   "file": "packages/com.abs571.clippa-1.0.0-plove1.json",
+   "sha256": "a51f47577072e7dd7d33d48dcbbb103be0bbdbe6a156e8f1f62899ac66928d3c",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
@@ -1795,6 +2029,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.pomona.circuit",
+   "name": "自动化连线面板",
+   "version": "0.2.0-zh1-plove1",
+   "author": "Pomona · plove 汉化整合",
+   "description": "双指按住主屏幕打开连线板：把触发、条件、动作像电路一样用手指连线，看信号跑过整条线路；可测试、删除与改值。 ⚠️实验性 同类「自动化规则」与 Context 二选一更清爽，勿叠加同一规则",
+   "section": "👆手势",
+   "file": "packages/com.pomona.circuit-0.2.0-zh1-plove1.json",
+   "sha256": "af8db9057568eeb86244b715abd3573b5de1c2595431d2f2691407974d6f0d71",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "com.bs.scrollauto",
    "name": "自动滚动",
    "version": "2.3.0-zh1-plove1",
@@ -1817,6 +2062,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
+   "id": "com.tongcore.jinsb.edgecontrol",
+   "name": "边控EdgeControl",
+   "version": "1.5.0-plove1",
+   "author": "TongCore · plove 汉化整合",
+   "description": "边缘效率面板：DIY 布局、双击/长按手势、指定 App 自动隐藏、多主题。 ⚠️注意：「清理后台」类动作会结束后台应用，未保存内容可能丢失，慎用。",
+   "section": "👆手势",
+   "only": "bar",
+   "file": "packages/com.tongcore.jinsb.edgecontrol-1.5.0-plove1.json",
+   "sha256": "ea3ab70a11c529fee9b12aa4450d521ce64a590499d48152866fdf482b15fad1",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
+  },
+  {
    "id": "com.tongcore.jinsb.edgeplay",
    "name": "边播迷你播放器",
    "version": "1.4.0-plove1",
@@ -1831,12 +2088,12 @@
   {
    "id": "com.evan.cornermenu",
    "name": "边角弧形菜单",
-   "version": "0.11-plove1",
+   "version": "0.15-plove1",
    "author": "Evan · plove 汉化整合",
    "description": "液态玻璃边角弧形菜单：从边角滑出弧形按钮（主页、锁屏、控制中心、通知、截图、手电、播放、上个应用、Siri、静音），可动态添加应用、浮窗拖动排序。⚠️注意：管理面板的「粘贴添加」会读取剪贴板文本解析 Bundle ID，仅在你点按时读取。",
    "section": "👆手势",
-   "file": "packages/com.evan.cornermenu-0.11-plove1.json",
-   "sha256": "75347bcc430ad6864704fb2b2d54902d6793cc8ad39a1701bde35d2f9311e9a1",
+   "file": "packages/com.evan.cornermenu-0.15-plove1.json",
+   "sha256": "ceff4cc7d68599800e7d2e267eb810b0517f64359096bd38d12af1aef388b7e1",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX9/PX10cj/nE7nrqD/lFL/lU7/l0uslpD/kF3/kFj/k1P/klX/kVWkj4j/imv/iWT/i2P/iGf/hmr/h2j/jV7/jlz/jln/jF//i2H+i1X9iWD/f3r/gHb/gXP/gHT/fXr/fnj/hG7/g2//gXH/hGz9g2b/eYH/e3//e33/fHv/d4f/eIP/dYr/b4qBSDkAAAAJ+ddYAAADf0lEQVR42q3Y23aqMBAGYA620q1GTh4ArVVIaauG93+7PZMEhTJAl/FfXnDDt4ZJDCFW1Qq/XOucr+eyhN+v5DoZb99pNa5/rheVH5kz5hNSfkG+IYcPzG73vofk+yIgIazl0pRqCOsA6HDIIDtwdsrZH08F70B3pFHQp6ynlPUcDgdVjqwHnu10Oh7ZsXDa0CMOQMWRhbwJPeoUYVhLlmrP5fqQA1DIoriGShMnjFhUaujR50IniqKABQq6l/OYE7AlQ+hq6gRLtnRa0KPO0l/GCBk7IG0Aeobjbyvr+gRn62+ZpVtk5EBS6znOxleQqRNryLgeDRk7mzi+QybOxkPIvJ5N7K1q6C9O0evcoT84RcF7HYASCY07oGS22+esEDqPO0VxzFzbsiyb087KWwN07nfe5Tt159qoYGwJdZx1DVGOVHbZHUHHcql61mvvLbHKnnoyt2nY7nQhYGUWnBHO+u0OdR0b4k7hfuTwhSOE4IIHpHODOv3Z5XCfrEFCgkMiFjBGO3OAesYr59AjvL1QEAsjzlhKOzMNUeOe1/NQQxE40OyUcmqInD+Z3MTAFoZJiEHkVGKEM1cQWU9m3yJHTV7I/hPOfDYDqG8+L4SOrEjo3ldV4hPOP4C+Sso55aILJRCREo6C6P/pEcPq1sCoMeb7Ptv4pKOgwXUsChXkw7inrs0SyploqOsU/B45s1NIwuDKpeqZTByr/P4i6nHt9qi5tyvL9Va/HQ1R65jbCN69UJfTBSTxuo6GiPVZiNaoVaKeAKIShPMiIWqd/9Ujkd6SrAkHoUNG73vlAg3rWKAgf1svzyvCQegjG3l/KWhLzx/tvLxKqM/hfLlMNRQPOgDl/fUw18WZbWlo0NEQ6cAG2tWrtl2l8bCDUH9/uBALNQklNOQANNRnGGy5mgl4tGEHoPfd4L4X/hxTmIbeiIPQ8L7Fl6+S1WrEAWhs/5OIJPVGHQmN7A89b/S5btDwfiz+gwNQ/hTHsVi+N3ccgCqEjOt5ha+jAl8YZg4EoPj0BAchpzB2oEX4ccyKY2hYz6v6XC+YmQOt1gcIIdPr84NODVVxyEwdfcjCA2bo1Mc+MUhGzu0gysGTiQfG/dXpHI2Bs4UP+C1+7OjIfeZM7lsm3f+Xo8adOKwLfNxFYT23dWwOwXLI/2mDaUPYdc/HJH7SjAM/meZTOe07/wNUDf1pDVDjywAAAABJRU5ErkJggg=="
   },
   {
@@ -1907,6 +2164,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
+   "id": "io.github.jangcuber.jinsb.t9dialer",
+   "name": "T9拨号搜索",
+   "version": "0.1.0-zh2-plove1",
+   "author": "jangcuber · plove 汉化整合",
+   "description": "电话键盘显示韩文首音并可搜索手动登记的收藏联系人，未经真机验证。",
+   "section": "⚙️系统",
+   "app": "com.apple.mobilephone",
+   "file": "packages/io.github.jangcuber.jinsb.t9dialer-0.1.0-zh2-plove1.json",
+   "sha256": "aa8aa5691e10ae589ea131bf84b651aa7897ddfd659a9d19e34f47c76978aea6",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
+  },
+  {
    "id": "com.xiaochen.jinsbkeepalive",
    "name": "jinsb保活",
    "version": "1.1.1-plove1",
@@ -1951,6 +2220,17 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
+   "id": "lol.two1.milkysidebar",
+   "name": "侧边小窗面板",
+   "version": "4.7-plove1",
+   "author": "21-Eryi · plove 汉化整合",
+   "description": "右侧小白条左划展开液态玻璃面板：已开小窗置顶可关闭、最近与收藏应用，应用内也有效；长按白条上下移位，面板左侧白条右划收回。 ⚠️注意：须先开启 MilkyWay 并保活，否则面板无小窗可管 同类「侧边快速切换」与 PullOver 类二选一，勿同时启用",
+   "section": "⚙️系统",
+   "file": "packages/lol.two1.milkysidebar-4.7-plove1.json",
+   "sha256": "effa181c35cef43de03cae20812fbd18e46a0aa4a3554c8edfb5ceaa1968c41b",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
+  },
+  {
    "id": "com.port.force120",
    "name": "全局强制120Hz",
    "version": "1.0-zh1-plove1",
@@ -1977,23 +2257,23 @@
   {
    "id": "com.pornsawas.fakelocation",
    "name": "分App虚拟定位",
-   "version": "1.0.0-plove1",
+   "version": "3.0.0-zh1-plove1",
    "author": "กุมารทอง · 007over汉化 · plove 汉化整合",
    "description": "按应用伪造 GPS 定位，内置选应用与地图选点；只对选定应用生效，也可选全机模式。⚠️定位伪造类，有封号风险，地图搜索词会发给 OpenStreetMap 查询坐标（不发送真实位置）。",
    "section": "⚙️系统",
-   "file": "packages/com.pornsawas.fakelocation-1.0.0-plove1.json",
-   "sha256": "219c697cbcc31eb02a82076091771f51f09bcab12270460fa59a1b900c1bf783",
+   "file": "packages/com.pornsawas.fakelocation-3.0.0-zh1-plove1.json",
+   "sha256": "e0edec225c9418fc3fa41e43dc9b34640d58fb7a54e673e40b0fea3d01b142d0",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
    "id": "com.lengleng.floatingwindow",
    "name": "分屏小窗冷冷版",
-   "version": "1.0.29-plove1",
+   "version": "1.0.38-plove1",
    "author": "冷冷 · plove 汉化整合",
    "description": "应用按勾选顺序排成磨砂小窗网格（四列六行可翻页），长按侧边竖条移动，停留图标可全屏跳转。（与「悬浮窗专业版」同类，勿同时启用）",
    "section": "⚙️系统",
-   "file": "packages/com.lengleng.floatingwindow-1.0.29-plove1.json",
-   "sha256": "bdab099ad157cd7f87d4200f49a1c5edac1d62cd976a1e41cec7f50ba822263e",
+   "file": "packages/com.lengleng.floatingwindow-1.0.38-plove1.json",
+   "sha256": "c0561e8c03dfaa45c6c36c768dcaa7a3aad9d25f6ba819f8b3229aeb2a0cdfa4",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
@@ -2066,12 +2346,12 @@
   {
    "id": "com.nightvibes33.cranelite",
    "name": "应用多开容器",
-   "version": "1.0.14-plove1",
+   "version": "1.0.15-zh1-plove1",
    "author": "ZYN · 007over汉化 · plove 汉化整合",
    "description": "给每个应用多个本地数据容器：长按图标点「容器」即可新建、切换、重置或删除，相当于应用多开/多账号。依赖钥匙串、iCloud 或设备登录的应用无法隔离账号。⚠️注意。",
    "section": "⚙️系统",
-   "file": "packages/com.nightvibes33.cranelite-1.0.14-plove1.json",
-   "sha256": "871cf50b8015021a65b2d8fac99fb076763191424033142bcd2277d554d1bbc0",
+   "file": "packages/com.nightvibes33.cranelite-1.0.15-zh1-plove1.json",
+   "sha256": "f9307ff7e718e6df2a5032da62688024f4313a818c9b30716a98f8b1af73dd36",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
@@ -2099,12 +2379,12 @@
   {
    "id": "com.bs.touch",
    "name": "录屏触摸指示",
-   "version": "1.6.0-zh1-plove1",
+   "version": "1.7.0-zh1-plove1",
    "author": "BS · plove 汉化整合",
    "description": "录屏时在每个触摸点下方显示液态玻璃圆圈，方便演示操作过程；支持多指，松手淡出。平时不录屏时不显示、不耗电。某些系统受保护图层上可能不显示。",
    "section": "⚙️系统",
-   "file": "packages/com.bs.touch-1.6.0-zh1-plove1.json",
-   "sha256": "eee268c65b733e56b1be393fcdb21bea44a9a4cb317ac0ce1fad7aaf5b8b0363",
+   "file": "packages/com.bs.touch-1.7.0-zh1-plove1.json",
+   "sha256": "50da06358c259c286f17f0881c8c1dd17f072b118346342406cfdfa50e76f140",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
@@ -2132,23 +2412,34 @@
   {
    "id": "com.johnherry.floatwindow",
    "name": "悬浮窗专业版",
-   "version": "2.9.5-zh1-plove1",
+   "version": "3.0.0-zh1-plove1",
    "author": "John Herry · plove 汉化整合",
    "description": "iOS 悬浮应用窗口，通过 jinsb 2.x 在 SpringBoard 内运行。无需越狱，与 jinsb 内置 MilkyWay 相互独立。原作 John Herry；此版本加入可调边栏、拖动修复、更新检查。（与「分屏小窗冷冷版」同类，勿同时启用）",
    "section": "⚙️系统",
-   "file": "packages/com.johnherry.floatwindow-2.9.5-zh1-plove1.json",
-   "sha256": "f44313c8d4ce5442fe0a207b2dae042cbaa5efd432a6e01e4a80648fed8e51d1",
+   "file": "packages/com.johnherry.floatwindow-3.0.0-zh1-plove1.json",
+   "sha256": "28a0ed038b72dc1aee2ded322ce21137226c458dbdc4402ab3aabcbf52373353",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
    "id": "local.floatwindow.fan",
    "name": "悬浮窗扇形菜单",
-   "version": "1.0.0-plove1",
+   "version": "1.2.2-plove1",
    "author": "John Herry · 007over 汉化 · 扇形交互参考 xiaochen 的 ArcWin · plove 汉化整合",
    "description": "角落斜滑唤出扇形菜单，滑到图标松手打开小窗。（仅 Duo 测过；与悬浮窗专业版/分屏小窗勿同时启用）",
    "section": "⚙️系统",
-   "file": "packages/local.floatwindow.fan-1.0.0-plove1.json",
-   "sha256": "29de865291edd609e8b0ccd370132d120d7cfc09b1dad87b1b4cb2055bc7c1a4",
+   "file": "packages/local.floatwindow.fan-1.2.2-plove1.json",
+   "sha256": "2142ed04317b27c48d0bd77931c85fb70109480848a080258854dd7e478d2408",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.xiaochen.flymewindow",
+   "name": "扇形小窗ArcWin",
+   "version": "1.4.4-plove1",
+   "author": "xiaochen · plove 汉化整合",
+   "description": "关闭静音省电与横屏全适配版：修复关闭抖音/视频小窗后后台继续发声耗电，横屏游戏小窗与气泡自动跟转正屏，魅族 4+1 扇形菜单，全边框 120Hz 自由缩放拉大全屏。 ⚠️注意：需配合开启 jinsb 自带 MilkyWay 同类「小窗」勿同时启用",
+   "section": "⚙️系统",
+   "file": "packages/com.xiaochen.flymewindow-1.4.4-plove1.json",
+   "sha256": "a3cfd76df1f74442a356d39735335a867d03cad3c005f9058ef53387d4450353",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
@@ -2274,6 +2565,17 @@
    "section": "⚙️系统",
    "file": "packages/com.jxyytf.edgeglow-1.1-zh1-plove1.json",
    "sha256": "8b8acd90fd1cf8f30a59fdfdbfa27089aff0bf9ef0a959c983d0dd96e11b54e0",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.mingzi.jinsb.notify-autoallow",
+   "name": "通知自动允许",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "让 SpringBoard 把未决定/被拒绝的通知授权状态视为已允许，避免首次请求时的授权弹窗并正常显示横幅。移植自 NotificationAutoAllow-roothide 与 AllowNotification 的状态拦截部分。",
+   "section": "⚙️系统",
+   "file": "packages/com.mingzi.jinsb.notify-autoallow-1.0-plove1.json",
+   "sha256": "5d58cdf28a1c5786a8450fc26ee38c1ad21fbe93d47859e5e55f6a8f8a8a7a60",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////p7O+4u8F3fpRocpFocY5kcY1lb41kboxjbYxjbYpibIpha4lgaohgaodfaohfaYhfaYdeaYhdaIdeaIZdZ4VcZoRbZYNXZoZbZ39aZIJaY4JYYoBbXoZXYX9WYH9WYH5VX3xUXnxTXXtTXHpSXHpRW3lMXHZRWXpPWXdOWHZOVnNKVXM3PVAAAGgAAAAxz6OBAAAEMUlEQVR42q3YC3OjIBAAYIWoebZp4uOChPiIXhW4/P9/dwtoYyqZ9srtTGY6nck3ywILwbs9xBmHQfhF7Pd7+IT88Zve5O9wMUYAEUXREmINsdlstjp2Ly+7N4g4jl/TbfLLCikAL6YRDQHcarUauR0EJBXvVmmanWbQeaIM+UT3nDYGUcaQUJIkaRLvkvT8CIWTRL7pJClklCTZdQqFk0H9iwNxINc75OAQcqDnEcIuDiFHigfoh/UZnDwn1ECuDkAnBeF/nvdPDqUp+wNQuHB1aM6uALk7lOVMQdjZYWlx8wL3fBjLq4P3+h+cghWtF/4Hp2AlM5CjU7DKQK5OURjI2SnvkJtjoGDh7HxA33TIM6csDfSd/pwRRrc5sTvVA/TcSTN6SRcY+ajIrU5V1gBFi+cOJJNR+hZghHwPAl1ym1NVd2jmAJLmNF4qQyM6kNWpDWR1sni9mBq+jxA6YVQSi1NXDUBLm7NBCoFQQ0KBlOOBKguL8wHNx7XDOOYcvi8B8rGUXEjRwS6vmMWpawPZ6pwJqQMZB0NukZ4yxXx2mjs0m68D9KnomGHf8+GI4KpUPma2+oDT1O27F64j6/pJVRIYeQiG1yDt8Da3O00zQNZ1qLKBQkN9a+0AKHK70w6QfT3H/KQKLQXDA8jIE2eAlk/211ujBNyoOmGVWFU8cQy0WT7b73GLIKMSHLi5wOrEa7BsDoSGbM7QfNby5uth9YlaCCho7I6GVtZxqQaUHoVEMCzJt0FwxXrqWqvTcS/criz5xMgE7DW1UYbtpoofVRZnhOZ9jCFvGmrHYi719AmLY6C1pc7kxR+3vFpOSO9XvWGQZPN8DLSx9ecLVnteb3r17RtnfUsvAUJS0pnTtb2BbOdFCgj2ERdUZSTV7CdtBf8UbOZ0nYHs504nAt1CMg1ValmipBdink/Xa2i3tZ9fWaoKjgKmocJsGFxfLA5AwgtftvZzsNKt6KZbG5Il7QNV/qC1OH3Hhc7I6sBcq1YkcgMVF6Ez7E3beHD63kDPHNWKunyoUVFWrcpR1BZHQ287i0Nhwk6q1ecF+YA6jXf13IE58PYKmjkBwpAOhwY0QrCe6wJDkl09d0Zodt/Is0pKQYnqPxSpVaiP00pAkte5wwfIcm8hJafZcD+s9XFm9gUXbTN3DBTvbfefnHycO7UQfakdOC4qSz4QA/TFPQoKVdnW890ZoK/uY7b+85iPgs7J0dnRUJC+OjuiF9y7JavU1RGdgF9HydHZgQDonB3dHQnQn2zn6vRC/zg+ZIljPsJAN4CcHfOAkB9cnF6MDwi3Mzm4OL/vjyxXciRuzvjsc6UZ+WF9fn96iMpJmv9g3gWfPY2dGLsM1qUYf2LU0zOju/d6iL4b5mv+WFdeSEkN8MyYjqmfMI8QBN+ze7yrz/s7Vx/OHwojxPun58O/CSH0I0bi8CMAAAAASUVORK5CYII="
   },
   {
@@ -2463,6 +2765,30 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
   },
   {
+   "id": "com.yan.autoscroll.wechat",
+   "name": "微信自动滚动",
+   "version": "1.0.1-plove1",
+   "author": "Yan · plove 汉化整合",
+   "description": "微信自动滑动：手指上滑一下，页面按滑动速度一直滚下去，触摸屏幕停下。在 jinsb 的 Apps 页注入微信后生效，关掉微信需重新注入。 同类：与全系统自动滚动 Scroll automático 同类，按需选一；三件套（支付宝/抖音/微信）各注入对应应用，可分别启用",
+   "section": "💬微信",
+   "app": "com.tencent.xin",
+   "file": "packages/com.yan.autoscroll.wechat-1.0.1-plove1.json",
+   "sha256": "67a8a7418d4ff8b0bbb766aefd1e33fe7e79bd1a9e7d0246a175488829cf0116",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
+  },
+  {
+   "id": "cn.cat.wxtts.host",
+   "name": "微信语音助手",
+   "version": "0.24-plove1",
+   "author": "cat · plove 汉化整合",
+   "description": "配合文字转语音插件准备并核对临时语音消息，不执行发送；需保持 jinsb 运行。",
+   "section": "💬微信",
+   "app": "com.tencent.xin",
+   "file": "packages/cn.cat.wxtts.host-0.24-plove1.json",
+   "sha256": "f7e2f91490b46b56726d4e046b183cf38a6ff13ee8bc89f9aa4564adfa62882a",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
+  },
+  {
    "id": "my.source.wechatvoiceforward",
    "name": "微信语音转发",
    "version": "2.0-plove1",
@@ -2472,6 +2798,18 @@
    "app": "com.tencent.xin",
    "file": "packages/my.source.wechatvoiceforward-2.0-plove1.json",
    "sha256": "76078c3105af94bfea67f27bf4f6e0cbc3d3de2bc34f2b900e322d728da61ab2",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.fufu523.wcfixglassinputicon",
+   "name": "微信输入栏图标修复",
+   "version": "1.1-plove1",
+   "author": "huami1314 原作，JS 重写 · plove 汉化整合",
+   "description": "修复微信液态玻璃界面切后台回来后输入栏语音/表情/加号图标消失（原作 huami1314，微信 8.0.81 测试）。",
+   "section": "💬微信",
+   "app": "com.tencent.xin",
+   "file": "packages/com.fufu523.wcfixglassinputicon-1.1-plove1.json",
+   "sha256": "b6c64e721ed4b1ec3515b0ffda7497891d2a832e85f6c0cbb462fced25b4be23",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
   },
   {
@@ -2496,6 +2834,18 @@
    "file": "packages/cn.yy.antirevoke-3.3-plove1.json",
    "sha256": "759dae43863133c7606e71370eaab76ec2f087e1f414e1b807750dfad956565a",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+///6+vrV8OKvzb4sxHIiwmshwWogwGoewWoevmkdvWgcvGgcuGQVxl4au2cbumcaumcXumcZuWYYuGYUuWQXt2UWtmUVtWQUtGQRtWMes2gSsmMRsWIQsGIPr2EOrmENrWAKrmEMrGALq18Iq18fqmoKql8JqV4IqF4FqF4Gpl0BqVcUoWAsXkYHCQcAAAD9LtgCAAAEZ0lEQVR42q3Y63arKBQAYATSmLZJ40hU4iWaa4Og7/92swFzU87Majl7tYn94dfNZSOC+pdoaUjDeyxthJ+OCNvXO9HT9fvsFm8Q8/l8YeP9w8Rqtfpar9exjdVmFTMnpAE6e7ZuiWkLwlomIohVmCRpNIHaJ+U1n4U1NAL5rP+BgIQ2m02SRBHbtK8Qm81mP3QASlLGMvkMsadG/cRJ0yQaJOTnpFkWZewGLX0ckHI5QL/sn8HJ4cdCnk6e87zR0PLH4z5y8pwVS4DYzNfJecEA8nfyghcaot5Owcoehf75FAUvwxvk5ZRFxRH9Cw5Aewt5OgYK/4JTlhbydqoH5OdU5Q6gt5m3c4d8naqy0B+cmMXa2XDOE+3AZOFuZ2ehN7fDCFlzyGZGCKVpkmaU0m3sdHZVDdD8zelEC4wwZYxThPC24RUnKMCUu5zdzkLO/tEAwoQuaICIgqRmGMGFzBxObaHQ5cRf5r4AkgDoBNdbjALVWWjk1Lv9Hi0XoWu8oCGIdB0gcoBUgIKuZaXDeYFeHUZxQPpeI2qATvDdU7LdTZ26fkCvTrwhAXTMafYEUZ2VHoBq4uwf0GgeckpOPYwSeYLsn/AxlOmTs6/PAzSez/FMdvDfUfACmW5SnZo4+/0ATesikoIikwImyPwSjJSBlKzGzmGAXPUVMTNsGtIRYBXg7qQhwYbyejgWel+46pTD9MEw/Jj0XQfN7JQeM0iyE3ycj4U+PxYOJ9EFAdOPQpdstxQGC2Oi9MB1h2LiHA4WcqwbpkACQgmGuY2hRRhT0prWHsqJc7bQ+9RJYhzoEpES7qV6KnZKYWWgupw458NlgMbrGCf4REyN6haqASK62hSfOufzAI2ddG7mIyLtSt+rM1JVQwLd/5I7nKOFpvvVOFGmHe3HDeoOuodg5ETpyMdAqw/H+lxIM4/aOYxXZyBKqJnXtcO5HL8tNF3nE5YaiJqS19MyoOZacodzg1zPiyy7Q8rUKtVtDU5t6XC+DfS1cj13LAQ3Y1288NlDA+GbXh0OQFf0uV65n18mI6hUPXzggAfDb6Wx830RFnI+BzV0gl5RNCCdcTpipntzGDvf3xZyOrlZOmDZlpx2PUxMfamXKCImjjBQvHI6BoKalby4gKBXAdmYgVOH/ch5QK7nu+lsJXlZ5hQTCQ6vrwRmkmjGjrgOkHOfAMtZp2pwaqozUwcOw3UhnSwnzg1y7zcyBUkwvTznQinBKz3ujTAJjZwBitz7lkLKS273Y0KUt3nYiMvUuUPu/Q9n/LaPKh914cjnDv3vPspVp8+OhTaRt2OgMIm8HYAa1CehtyOOAt6O0sjbgYwAapLI39HQMo08HYD0q2jPU+brCPu6nrDMxxHaMZDMIh/nKuT9SAMkD0c8DlnkTfq1czv2kRnjv+xnMTqIyqDYfzx/wGknR2MNvCw/Wztr7a11PprQ1nWIo7inMzqs2xXw6lK9GmcbF0edXkX7h1M/3cJo/18x5NLCbzM6PvwXMhHg5mmbqBUAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.potato.douyinsaver",
+   "name": "抖音一键保存",
+   "version": "1.0-plove1",
+   "author": "potato · plove 汉化整合",
+   "description": "注入抖音，悬浮按钮一键把当前视频或图集存进相册，可选图集保存范围，并可同时保存实况/动图的视频。 ⚠️注意：请保持 jinsb 的 Stay without jinsb 开启；仅保存自己有权使用的内容。 同类：与抖音双击存相册 DYYY 同为抖音保存类，按需选一",
+   "section": "🎵抖音",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.potato.douyinsaver-1.0-plove1.json",
+   "sha256": "51b6f46a20b89c65c34f8fc6d30f99225f16d1532784daeb445e121c8a3cf20b",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////29/nGyNNyoL5olbdembmEhqt6hqx0irB3hqxrkLNnk7VujLEby9skwtUxuc8rvNI4tMtAr8hSo8BVoL5YnbtKp8NOpMBEqsW2XZG6WY6tYpSwX5Oia5ukaJipZJfKTYbEUoq+VYzTR4LgPX6OeaSRdaKVcp+Df6mAeZucbZyTb5lYSWQPDRECAAcAAAALDiFoAAADcUlEQVR42q3Y61LqMBAA4DTB9Aqco1QFLai0SGhq3//tzm7ScJGNx6HZGWfkR7/Z3DYX1l/EbAoxg/iDMZ/P/0LcP9t4gFgsyrK8gxDl5Zfs7P+pU4wzd8y9gR4fn57OnHyST7KChKZD0NAjQOgsjDPBEFlRJFfQz8xVPnmeZegkSXkJ3ewksTqHbnbSWA4SG+nEsdwrB41y9nsrnUE3OhgWGu80O4QCOE3DAJoFcCAl1gdxHDTaASiM81mxEM7nJ0KzaQDncGBB8jk4aLxjoQDOgQVxqqpiQfKpqg0L46wN5HfKc6dI05R21muAzravb47gnIuTAz+FlLHHAcibD2csEqd2CcYYlz7HQnS7AOKdzjPYCB2ktPI4BvL0j4GyPOMRNCpNAYq09jgvG2YTosbLQrCfYhu5gZSWtPO6ZP5xNxDnRaG46R4L0c4AUc7EQAr+YPpER4h0DEQ7AjoGvo4wRJJyMJSDCGe5HKCrfESmsEFc667rVCyl6h1E5rNcMc+6KLS2ww+h4lh13dA02rEQeY6a5AZKcEbjfFYOIvNZrZg7R12vUwOlkkMH4Yy2kM9ZsWffesfpwyV0ujLzSB0hyvl4Z7QDkMDZAxT0EY7fAHkcCxH5wPDD1/Bl18Hykjh+CGnVtKRjICofkw183muF3cO5+jIQtJR2APL1D6bEO2UKh+p6kxE2kpOOha7rqoi4nUdD/VG6lZghFIKmpRyA6Posut5AWH8UrAuolgBJ/dX3mnDeLETU+bTTAyShhzATWHuRhpneUs7bG3t4oveLNDWQNEaDKyXC4ccNg3K2zLvvWGgvlcY8dNuYeeRxAFrQTjpA0M1atS3MQwttPM4AXZ/nIWwfDQXocIJIZ8tKsl3SzmzI6LS/DxDhOIjYl2OlLbQ71R+zHfkchOj9fSiQR2ddme3I52zZne+cIDkujFP9qWDB9frV41iIPm/ovruoYy1Mal8+NUITz7lFqW/1ufW2q65rhtfc/55/jvugp10O+qXz8oNTsxKu3QGcmgmExjs16zMRwoHbUZB8ECpCOFu8ryXjHZNRH8Qx1/UkGe8YSKRynLN1TxpQEcc49emRBTadkY579tmNdY4PUZuRztnT2M7eu4d7nK9ueJjLxzq12x3vX79zPK9+2MIKoY2Nl6U9Hq7ebTjHSh+XX/4DFSTxoG1e0LQAAAAASUVORK5CYII="
   },
   {
    "id": "com.dyyy.lite",
@@ -2536,13 +2886,13 @@
   {
    "id": "com.beibei.douyin.doubletapcomment",
    "name": "抖音双击评论",
-   "version": "1.0-plove1",
+   "version": "1.8-plove1",
    "author": "贝贝 · plove 汉化整合",
    "description": "双击抖音视频直接打开评论区，不再双击点赞；关掉开关恢复点赞。注入抖音后生效。",
    "section": "🎵抖音",
    "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.beibei.douyin.doubletapcomment-1.0-plove1.json",
-   "sha256": "f14a0a0ce4add31362a600f753d667d4cde612d72b314f9f004afe7b9d79f6c5",
+   "file": "packages/com.beibei.douyin.doubletapcomment-1.8-plove1.json",
+   "sha256": "2e0f0ccaae3aa904626eb88cd7a9fba8a22b29f7801e96354bd9947ddbcd1959",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////29/nGyNNyoL5olbdembmEhqt6hqx0irB3hqxrkLNnk7VujLEby9skwtUxuc8rvNI4tMtAr8hSo8BVoL5YnbtKp8NOpMBEqsW2XZG6WY6tYpSwX5Oia5ukaJipZJfKTYbEUoq+VYzTR4LgPX6OeaSRdaKVcp+Df6mAeZucbZyTb5lYSWQPDRECAAcAAAALDiFoAAADcUlEQVR42q3Y61LqMBAA4DTB9Aqco1QFLai0SGhq3//tzm7ScJGNx6HZGWfkR7/Z3DYX1l/EbAoxg/iDMZ/P/0LcP9t4gFgsyrK8gxDl5Zfs7P+pU4wzd8y9gR4fn57OnHyST7KChKZD0NAjQOgsjDPBEFlRJFfQz8xVPnmeZegkSXkJ3ewksTqHbnbSWA4SG+nEsdwrB41y9nsrnUE3OhgWGu80O4QCOE3DAJoFcCAl1gdxHDTaASiM81mxEM7nJ0KzaQDncGBB8jk4aLxjoQDOgQVxqqpiQfKpqg0L46wN5HfKc6dI05R21muAzravb47gnIuTAz+FlLHHAcibD2csEqd2CcYYlz7HQnS7AOKdzjPYCB2ktPI4BvL0j4GyPOMRNCpNAYq09jgvG2YTosbLQrCfYhu5gZSWtPO6ZP5xNxDnRaG46R4L0c4AUc7EQAr+YPpER4h0DEQ7AjoGvo4wRJJyMJSDCGe5HKCrfESmsEFc667rVCyl6h1E5rNcMc+6KLS2ww+h4lh13dA02rEQeY6a5AZKcEbjfFYOIvNZrZg7R12vUwOlkkMH4Yy2kM9ZsWffesfpwyV0ujLzSB0hyvl4Z7QDkMDZAxT0EY7fAHkcCxH5wPDD1/Bl18Hykjh+CGnVtKRjICofkw183muF3cO5+jIQtJR2APL1D6bEO2UKh+p6kxE2kpOOha7rqoi4nUdD/VG6lZghFIKmpRyA6Posut5AWH8UrAuolgBJ/dX3mnDeLETU+bTTAyShhzATWHuRhpneUs7bG3t4oveLNDWQNEaDKyXC4ccNg3K2zLvvWGgvlcY8dNuYeeRxAFrQTjpA0M1atS3MQwttPM4AXZ/nIWwfDQXocIJIZ8tKsl3SzmzI6LS/DxDhOIjYl2OlLbQ71R+zHfkchOj9fSiQR2ddme3I52zZne+cIDkujFP9qWDB9frV41iIPm/ovruoYy1Mal8+NUITz7lFqW/1ufW2q65rhtfc/55/jvugp10O+qXz8oNTsxKu3QGcmgmExjs16zMRwoHbUZB8ECpCOFu8ryXjHZNRH8Qx1/UkGe8YSKRynLN1TxpQEcc49emRBTadkY579tmNdY4PUZuRztnT2M7eu4d7nK9ueJjLxzq12x3vX79zPK9+2MIKoY2Nl6U9Hq7ebTjHSh+XX/4DFSTxoG1e0LQAAAAASUVORK5CYII="
   },
   {
@@ -2579,6 +2929,18 @@
    "app": "com.ss.iphone.ugc.Aweme",
    "file": "packages/com.lebang.douyinclean-2.3.2-plove1.json",
    "sha256": "0297fcae4f4f6b6615cd440a9518d656753f4cb8d1f9456d24089d540aefb2a1",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////29/nGyNNyoL5olbdembmEhqt6hqx0irB3hqxrkLNnk7VujLEby9skwtUxuc8rvNI4tMtAr8hSo8BVoL5YnbtKp8NOpMBEqsW2XZG6WY6tYpSwX5Oia5ukaJipZJfKTYbEUoq+VYzTR4LgPX6OeaSRdaKVcp+Df6mAeZucbZyTb5lYSWQPDRECAAcAAAALDiFoAAADcUlEQVR42q3Y61LqMBAA4DTB9Aqco1QFLai0SGhq3//tzm7ScJGNx6HZGWfkR7/Z3DYX1l/EbAoxg/iDMZ/P/0LcP9t4gFgsyrK8gxDl5Zfs7P+pU4wzd8y9gR4fn57OnHyST7KChKZD0NAjQOgsjDPBEFlRJFfQz8xVPnmeZegkSXkJ3ewksTqHbnbSWA4SG+nEsdwrB41y9nsrnUE3OhgWGu80O4QCOE3DAJoFcCAl1gdxHDTaASiM81mxEM7nJ0KzaQDncGBB8jk4aLxjoQDOgQVxqqpiQfKpqg0L46wN5HfKc6dI05R21muAzravb47gnIuTAz+FlLHHAcibD2csEqd2CcYYlz7HQnS7AOKdzjPYCB2ktPI4BvL0j4GyPOMRNCpNAYq09jgvG2YTosbLQrCfYhu5gZSWtPO6ZP5xNxDnRaG46R4L0c4AUc7EQAr+YPpER4h0DEQ7AjoGvo4wRJJyMJSDCGe5HKCrfESmsEFc667rVCyl6h1E5rNcMc+6KLS2ww+h4lh13dA02rEQeY6a5AZKcEbjfFYOIvNZrZg7R12vUwOlkkMH4Yy2kM9ZsWffesfpwyV0ujLzSB0hyvl4Z7QDkMDZAxT0EY7fAHkcCxH5wPDD1/Bl18Hykjh+CGnVtKRjICofkw183muF3cO5+jIQtJR2APL1D6bEO2UKh+p6kxE2kpOOha7rqoi4nUdD/VG6lZghFIKmpRyA6Posut5AWH8UrAuolgBJ/dX3mnDeLETU+bTTAyShhzATWHuRhpneUs7bG3t4oveLNDWQNEaDKyXC4ccNg3K2zLvvWGgvlcY8dNuYeeRxAFrQTjpA0M1atS3MQwttPM4AXZ/nIWwfDQXocIJIZ8tKsl3SzmzI6LS/DxDhOIjYl2OlLbQ71R+zHfkchOj9fSiQR2ddme3I52zZne+cIDkujFP9qWDB9frV41iIPm/ovruoYy1Mal8+NUITz7lFqW/1ufW2q65rhtfc/55/jvugp10O+qXz8oNTsxKu3QGcmgmExjs16zMRwoHbUZB8ECpCOFu8ryXjHZNRH8Qx1/UkGe8YSKRynLN1TxpQEcc49emRBTadkY579tmNdY4PUZuRztnT2M7eu4d7nK9ueJjLxzq12x3vX79zPK9+2MIKoY2Nl6U9Hq7ebTjHSh+XX/4DFSTxoG1e0LQAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.yan.autoscroll.douyin",
+   "name": "抖音自动滚动",
+   "version": "1.0.1-plove1",
+   "author": "Yan · plove 汉化整合",
+   "description": "抖音自动滑动：手指上滑一下，页面按滑动速度一直滚下去，触摸屏幕停下。在 jinsb 的 Apps 页注入抖音后生效，关掉抖音需重新注入。 同类：与全系统自动滚动 Scroll automático 同类，按需选一；三件套（支付宝/抖音/微信）各注入对应应用，可分别启用",
+   "section": "🎵抖音",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.yan.autoscroll.douyin-1.0.1-plove1.json",
+   "sha256": "a04b9b84c19c7bc074b5104b24ce9ec6960ba006c64c73f1aefbe12e245b9311",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////29/nGyNNyoL5olbdembmEhqt6hqx0irB3hqxrkLNnk7VujLEby9skwtUxuc8rvNI4tMtAr8hSo8BVoL5YnbtKp8NOpMBEqsW2XZG6WY6tYpSwX5Oia5ukaJipZJfKTYbEUoq+VYzTR4LgPX6OeaSRdaKVcp+Df6mAeZucbZyTb5lYSWQPDRECAAcAAAALDiFoAAADcUlEQVR42q3Y61LqMBAA4DTB9Aqco1QFLai0SGhq3//tzm7ScJGNx6HZGWfkR7/Z3DYX1l/EbAoxg/iDMZ/P/0LcP9t4gFgsyrK8gxDl5Zfs7P+pU4wzd8y9gR4fn57OnHyST7KChKZD0NAjQOgsjDPBEFlRJFfQz8xVPnmeZegkSXkJ3ewksTqHbnbSWA4SG+nEsdwrB41y9nsrnUE3OhgWGu80O4QCOE3DAJoFcCAl1gdxHDTaASiM81mxEM7nJ0KzaQDncGBB8jk4aLxjoQDOgQVxqqpiQfKpqg0L46wN5HfKc6dI05R21muAzravb47gnIuTAz+FlLHHAcibD2csEqd2CcYYlz7HQnS7AOKdzjPYCB2ktPI4BvL0j4GyPOMRNCpNAYq09jgvG2YTosbLQrCfYhu5gZSWtPO6ZP5xNxDnRaG46R4L0c4AUc7EQAr+YPpER4h0DEQ7AjoGvo4wRJJyMJSDCGe5HKCrfESmsEFc667rVCyl6h1E5rNcMc+6KLS2ww+h4lh13dA02rEQeY6a5AZKcEbjfFYOIvNZrZg7R12vUwOlkkMH4Yy2kM9ZsWffesfpwyV0ujLzSB0hyvl4Z7QDkMDZAxT0EY7fAHkcCxH5wPDD1/Bl18Hykjh+CGnVtKRjICofkw183muF3cO5+jIQtJR2APL1D6bEO2UKh+p6kxE2kpOOha7rqoi4nUdD/VG6lZghFIKmpRyA6Posut5AWH8UrAuolgBJ/dX3mnDeLETU+bTTAyShhzATWHuRhpneUs7bG3t4oveLNDWQNEaDKyXC4ccNg3K2zLvvWGgvlcY8dNuYeeRxAFrQTjpA0M1atS3MQwttPM4AXZ/nIWwfDQXocIJIZ8tKsl3SzmzI6LS/DxDhOIjYl2OlLbQ71R+zHfkchOj9fSiQR2ddme3I52zZne+cIDkujFP9qWDB9frV41iIPm/ovruoYy1Mal8+NUITz7lFqW/1ufW2q65rhtfc/55/jvugp10O+qXz8oNTsxKu3QGcmgmExjs16zMRwoHbUZB8ECpCOFu8ryXjHZNRH8Qx1/UkGe8YSKRynLN1TxpQEcc49emRBTadkY579tmNdY4PUZuRztnT2M7eu4d7nK9ueJjLxzq12x3vX79zPK9+2MIKoY2Nl6U9Hq7ebTjHSh+XX/4DFSTxoG1e0LQAAAAASUVORK5CYII="
   },
   {
@@ -2630,6 +2992,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
+   "id": "com.mingzi.jinsb.yiqizuoye",
+   "name": "一起作业去广告",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "去除一起作业的开屏与首页广告。合并了 yiqizuoye-noads 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.17zuoye.homework）",
+   "section": "🇨🇳国产App",
+   "app": "com.17zuoye.homework",
+   "file": "packages/com.mingzi.jinsb.yiqizuoye-1.0-plove1.json",
+   "sha256": "b21e24718869c75a3eb6aec003414c865f33b0af10f78933ddc2bdbfbc9ac565",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
    "id": "com.jq.qimaolite",
    "name": "七猫小说净化",
    "version": "1.5.11-zh1-plove1",
@@ -2654,6 +3028,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
+   "id": "com.mingzi.jinsb.nosplash.gdmobile",
+   "name": "中国移动广东去开屏",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "中国移动广东 App 开屏广告拦截（NoSplashAd 拆分）。（目标应用：com.gdmobile.gmcchh）",
+   "section": "🇨🇳国产App",
+   "app": "com.gdmobile.gmcchh",
+   "file": "packages/com.mingzi.jinsb.nosplash.gdmobile-1.0-plove1.json",
+   "sha256": "77fc322970d3f961882409fefd803899eac48b348b9937447c3b8ff7ec057cf9",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
    "id": "com.ajie.cask3.jd",
    "name": "京东滚动动画",
    "version": "1.0.6-plove1",
@@ -2666,6 +3052,18 @@
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
+   "id": "com.mingzi.jinsb.dada",
+   "name": "京东秒送骑士去广告",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "去除京东秒送骑士的开屏广告与 iMax 推送弹窗广告。移植自 roothide 版 com.apelin.dadastaffnoads。（目标应用：com.dada.staff）",
+   "section": "🇨🇳国产App",
+   "app": "com.dada.staff",
+   "file": "packages/com.mingzi.jinsb.dada-1.0-plove1.json",
+   "sha256": "520b52988221888359dde01f609332701082c41a828ead628571083596d30926",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
    "id": "com.ajie.cask3.toutiao",
    "name": "今日头条滚动动画",
    "version": "1.0.6-zh1-plove1",
@@ -2675,6 +3073,30 @@
    "app": "com.ss.iphone.article.News",
    "file": "packages/com.ajie.cask3.toutiao-1.0.6-zh1-plove1.json",
    "sha256": "410c44a9995327e43be0ae300982daed9bf1c97ebc6f4ae3580b59dc00a5a095",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "com.ajie.cask3.wework",
+   "name": "企业微信滚动动画",
+   "version": "1.0.6-zh1-plove1",
+   "author": "Ryan Nair、kyuuriq197 · plove 汉化整合",
+   "description": "企业微信列表上下滑动时选项跳动动画，16 种样式。jinsb 一次最多注入 3 个 App，App 关掉失效。测试版，未真机验证；不用 UITableView 的页面可能没效果。 ⚠️实验性 与同 App 的其他 Cask 滚动动画功能相同，二选一",
+   "section": "🇨🇳国产App",
+   "app": "com.tencent.wework",
+   "file": "packages/com.ajie.cask3.wework-1.0.6-zh1-plove1.json",
+   "sha256": "048c52f58fe553f80563feaf9bc8fe4c169e2e204ce2035aa52379f3450125db",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "com.mingzi.jinsb.pear-noad",
+   "name": "创维智慧云去广告",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "去除创维智慧云的开屏、Banner、插屏广告及广告落地页/电商跳转。移植自 Pear。",
+   "section": "🇨🇳国产App",
+   "app": "com.skyworthdigital.picamera",
+   "file": "packages/com.mingzi.jinsb.pear-noad-1.0-plove1.json",
+   "sha256": "fe24bd0a66194c5cd65f474b30307cecd5246a00a3f1b0aefc6f3367084e48f1",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
@@ -2807,6 +3229,18 @@
    "app": "com.alipay.iphoneclient",
    "file": "packages/com.ajie.cask3.alipay-1.0.6-plove1.json",
    "sha256": "187a3226faece66589d08a03befde160b37e14737c85d8e31dccb477f928cc5e",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "com.mingzi.jinsb.escanu-noad",
+   "name": "易视看去广告",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "拦截易视看（ESCanu）的开屏广告、弹窗广告与第三方广告 SDK 展示入口。移植自 escanu-noad。",
+   "section": "🇨🇳国产App",
+   "app": "com.lieju.escanu",
+   "file": "packages/com.mingzi.jinsb.escanu-noad-1.0-plove1.json",
+   "sha256": "eaf093d78fcef0000e4fb78b9dd9e3eab1981bc6324423bcd2b3258207e6f6d0",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
@@ -3011,6 +3445,18 @@
    "app": "com.taobao.travel",
    "file": "packages/com.mingzi.jinsb.fliggy-1.0-plove1.json",
    "sha256": "47fd15b164358b1e720d0f06b751afd13c745ac229ae8ccd32f95fb1f9c976d7",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "com.mingzi.jinsb.drive",
+   "name": "驾校一点通去广告",
+   "version": "1.0-plove1",
+   "author": "mingzi88066 · plove 汉化整合",
+   "description": "去除驾校一点通的开屏广告（含启动期、热启动与回前台）。合并了 DriveADBlock 与 NoSplashAd 中针对该 App 的规则。（目标应用：com.jiaxiao.driveAPP）",
+   "section": "🇨🇳国产App",
+   "app": "com.jiaxiao.driveAPP",
+   "file": "packages/com.mingzi.jinsb.drive-1.0-plove1.json",
+   "sha256": "5b0f7dc926ff204b9942eb4fc03dde37b634d188287b7a2e1a42e7f9594ba055",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX////6+fb1wKf/jS//iC7GkHf/fjP/gS3/fi3/hSz/gyz/fyiYf3X/eTL/eS//ey7/djP/dTD/di//cTb/cTH/bzH/bjL/bDL/ci/icTf/aTT/ZzP/ajH/ZTT/ZDX/YjT/YDX/XzX/XTb/XDX/Wzb/WDf/VUH/VTj/Uzj/Vjb/UTn/STbPWihZOSoAAAIAAADlPDlWAAADn0lEQVR42q3Y6ZKiMBAAYA5BWVFxOESIjorHzAjL+7/ddudAID1VW4b+QTlW8U2b0J0Qqx3E/fFLHMcR34d3Wr3Pzx8VXzzg/u/b7XbFqC6Xy/l8Pp1OnxjHY3koDiUJPXuOyOLG43q98EAEGEjmgFEWRVkWTIPuL+ZHZfN9G+ZzEvlwqYQoimy3uw+h51tOwXbZrupD7zoAxVKyzByIOKsU5Jk4WRZlSwmZOVmWpAJ6Pk2cNE2TJEdoAifKnwgZOwmmZLUTOPl224MMnHwFGT0mcLZRHltTOBBMZmTqfOQCMnYkZOooyNxZc2iCfNbrpfX4ekzgSMjcERDloKQ72BJJR0G6U8Tnii88EioZhu+xlHI2GwHpv6uKbccvRMRd+LblZFQ+EiLGp4oty3LGYeOXUUo4CD1uxDif4Z/bYT0Kz7Jsr84JR0DEfHGoaQioafaE00HjeRdQzeQgMxbbts8chGrCWSD0TT4/HNrzkfE8D65g+Bzab3VnsQCIdATkqSF2pCggwuHQlXieBVTXDYQDw940uJr2oJHzgkZ1ISHYubCCz18K5cGcDho5c4TI+pJQVuxgmBFK4jRJBRTp+cznCF2IOpXQjs8XQr7jM5nRSnM6SK93Ccm6sMM9XNxcQGvCERDVNwTky1mzHdu2nQ7SHQFR/UdmtIfnGTPyvKb920hId/78WVpHuo+NoNCGIqt70DAfDpGOhLIsTiI+2GB0Y6Q5EjoTfZXJjKAfilmDZ9GTs7bRnYBDJ6I/d1CaqumHPxWk5RMEAMmN+Kg/y+qHSPmn3LEdBWlOD9L6/KBobVW6HTR2FKQ5fcgLw9ATVwWNnVngWkdy/WK96n9FyKGFnk/AoU9iHeyNEUQuQ2S00B2R0ZFYTzkUeuNlpAcN8uEQdDF9XUZIX44ENNecYDbjELG+M58vGA01RnPC4dCB2CcwqPuwrfM07wI2U64DtYuQ5giI2m9Edds2rN+e4Xn24ct6MyfyURCxb2F1nW/zYX9e7OsPOh+Ejr/sf6Kttu5swKAcBf3HPmpN1oVyOHSZwJm5bmDFh2ICBzJqy8zccV14O0LG2EGoKidwEHqWmbmDUCsYQ4e/ruMRh6nDoSWLzRx1gNBWO1zA3nbc1yFLlUWJmaOOfSr5+v628zqIgnI3cXpHY7hWrKJ+H+POvFuVkQgGxosZHtZF2xU01A/1wtPtNEU6Mp9g1rUgN/jl1A9/oZ/ny9+jl4rLhnf+Ay2N2KvuuS5wAAAAAElFTkSuQmCC"
   },
   {
@@ -3309,6 +3755,18 @@
    "section": "🎮娱乐",
    "file": "packages/com.ting.live2dpet-0.5.2-zh1-plove2.json",
    "sha256": "f27743c78fa62c29ee2e547e5fdf328a145920adaa5698de27f5a694902ef887",
+   "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+/f7gxODqYtHBXtrzUcbkUtbWUuDEUfT1UL3yUMDvUMPtUMXrUMfpUMnnUMvkUM7mUM3eUNXfUNPgUNLjUNDhUNHcUNbbUNfdUNXaUNjYUNrUUN7VUN3XUNzSUODTUN/PUOPOUOTNUObRUOHLUOfKUOjJUOnIUOvGUOzFUO7DUPC/UPO8UPbcSdN9LYIAAAA5uo42AAADp0lEQVR42q3YW3uiMBAGYJKYgD0JKloQauuhbquB///vdiYJFOukdjfOjd7wPl/Ogag9q1N8On14a7fbqb7E+ZPR4P/x5Op4PH7awsf/HKDeofb73Wbz9vb6uoVSW1VtSQiFOEYl7stAh4OVdsBgvRoJMq1W1foCQqVL0+X5GOSBNDuXB5mXl5f1agVYnZxDp0Grfu2sqkqpUg+hLs6/OnVdd1IU6JSlKnQHBTllIZe6h0KcYrlcWCjYkYspQvo/xv08z0I+a4CC24VQ2kMhznMmpwjFwY6Bdqc42MlkLqNjeJ5sKmcyuoUzw0S3cAz0cQp3HBQHO7mcA3SMg518bqEbOAPoF07tdxD6jH/lVD/lmU86iHTeho5SjDGPM0k7yOdYaK0UZyyC4gXpTNLUQp52ccZVb9gCiXAAekLI1z8DgHVlAhFODxEOQqyBGh7xDZnHQp++8cIkLUACkgj4ERqKzvM0ivzjrgBqGuglbCIvlbQbPek8WoieP9xCVcVMMnq8nGMhzzzEIG2jagvpH5wOIh0DsVaoujadru24P9MOQr51oQwE66K0EA4743pKOgh5nDX2tWiqutS2aUutodcY6Tw4iFyn2EUMR54jJLj5hX+SyPPwYCDSMYPupvNwajNBOQ6i9g1VNQzmNM5s5iamm+NaXjr3AL0fPPuYblqczIXpo4ZzmNamf3LCMdC7735YCxB4sbQQ/IXjQso5lcdC3v3ZdA63icyQcbsdXuYxkM8puV21DtJmyZHtstDee17gk00PSSOxCeHcj+5G0W6/8TjcOjJzUM7NHkk4FvLlUdZZZF2i3EW6dO4M5DsHmW0X3A8tBMOeYyTxdOEYSAFEO8w5DsLhwkhCp98dC71tKAemDUxrzbsV0hrI7nXpd+cLunQYx/6RmRD2FGnNuKecibYZfXfGozFA5D1BFQ00K3vOdNNEJkZu5s8T8Bd5xh1E3TdEY/d5KWfQOJwF7tzRhAMF0PaVcIqlXHb3wxkeZ5N5v89TToLQlftPnjc4ZNQ87B0HXblHzWHJT350kqSDrt3HrjpJApC6hZNEcqtu4Yyidq3CnVECb0cvKjxPgtAGDoxgByFdqXAHX0Xbda1CncS+rlc3cAykSxXmdBBIMsS5+/rIogsZlqf/7AP3MRnk9B+iEtjCsgBn8GlsavZDU3jAp6m5hzsG7glf5aDRgDn/WJcv4N00d+9Ng/3wcZDHJHLrNBl7vvpBCflVeJ/3Fq7Ts/oLKmH8GwlpEJgAAAAASUVORK5CYII="
+  },
+  {
+   "id": "com.nmt3325.coverflow",
+   "name": "专辑封面流",
+   "version": "1.0.1-zh1-plove1",
+   "author": "nmt3325 · plove 汉化整合",
+   "description": "Apple Music 里的经典 3D Cover Flow：横屏自动进入，真 3D 透视、地板倒影、惯性滚动，点封面翻到曲目列表，播放控制与快速定位专辑一应俱全。 ⚠️注意：需注入 Apple Music；资料库无专辑时显示为空。",
+   "section": "🎮娱乐",
+   "app": "com.apple.Music",
+   "file": "packages/com.nmt3325.coverflow-1.0.1-zh1-plove1.json",
+   "sha256": "be6c829bf550d84ff237e081d84d2b71b0dd9cf4400009a12f2ee0208cb9ceaa",
    "iconData": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAAAkFBMVEX+/f7gxODqYtHBXtrzUcbkUtbWUuDEUfT1UL3yUMDvUMPtUMXrUMfpUMnnUMvkUM7mUM3eUNXfUNPgUNLjUNDhUNHcUNbbUNfdUNXaUNjYUNrUUN7VUN3XUNzSUODTUN/PUOPOUOTNUObRUOHLUOfKUOjJUOnIUOvGUOzFUO7DUPC/UPO8UPbcSdN9LYIAAAA5uo42AAADp0lEQVR42q3YW3uiMBAGYJKYgD0JKloQauuhbquB///vdiYJFOukdjfOjd7wPl/Ogag9q1N8On14a7fbqb7E+ZPR4P/x5Op4PH7awsf/HKDeofb73Wbz9vb6uoVSW1VtSQiFOEYl7stAh4OVdsBgvRoJMq1W1foCQqVL0+X5GOSBNDuXB5mXl5f1agVYnZxDp0Grfu2sqkqpUg+hLs6/OnVdd1IU6JSlKnQHBTllIZe6h0KcYrlcWCjYkYspQvo/xv08z0I+a4CC24VQ2kMhznMmpwjFwY6Bdqc42MlkLqNjeJ5sKmcyuoUzw0S3cAz0cQp3HBQHO7mcA3SMg518bqEbOAPoF07tdxD6jH/lVD/lmU86iHTeho5SjDGPM0k7yOdYaK0UZyyC4gXpTNLUQp52ccZVb9gCiXAAekLI1z8DgHVlAhFODxEOQqyBGh7xDZnHQp++8cIkLUACkgj4ERqKzvM0ivzjrgBqGuglbCIvlbQbPek8WoieP9xCVcVMMnq8nGMhzzzEIG2jagvpH5wOIh0DsVaoujadru24P9MOQr51oQwE66K0EA4743pKOgh5nDX2tWiqutS2aUutodcY6Tw4iFyn2EUMR54jJLj5hX+SyPPwYCDSMYPupvNwajNBOQ6i9g1VNQzmNM5s5iamm+NaXjr3AL0fPPuYblqczIXpo4ZzmNamf3LCMdC7735YCxB4sbQQ/IXjQso5lcdC3v3ZdA63icyQcbsdXuYxkM8puV21DtJmyZHtstDee17gk00PSSOxCeHcj+5G0W6/8TjcOjJzUM7NHkk4FvLlUdZZZF2i3EW6dO4M5DsHmW0X3A8tBMOeYyTxdOEYSAFEO8w5DsLhwkhCp98dC71tKAemDUxrzbsV0hrI7nXpd+cLunQYx/6RmRD2FGnNuKecibYZfXfGozFA5D1BFQ00K3vOdNNEJkZu5s8T8Bd5xh1E3TdEY/d5KWfQOJwF7tzRhAMF0PaVcIqlXHb3wxkeZ5N5v89TToLQlftPnjc4ZNQ87B0HXblHzWHJT350kqSDrt3HrjpJApC6hZNEcqtu4Yyidq3CnVECb0cvKjxPgtAGDoxgByFdqXAHX0Xbda1CncS+rlc3cAykSxXmdBBIMsS5+/rIogsZlqf/7AP3MRnk9B+iEtjCsgBn8GlsavZDU3jAp6m5hzsG7glf5aDRgDn/WJcv4N00d+9Ng/3wcZDHJHLrNBl7vvpBCflVeJ/3Fq7Ts/oLKmH8GwlpEJgAAAAASUVORK5CYII="
   },
   {
